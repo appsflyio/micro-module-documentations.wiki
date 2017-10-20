@@ -8,7 +8,7 @@
     * [Search City](#15-search-city)
     * [Check Availability](#16-check-availability)
     * [Create Itinerary](#17-create-itinerary)
-    * [Book Itinerary](#18-book-itinerary)
+    * [Book Itinerary](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Activities-Book-Itinerary-API)
     * [Retrieve Trip](#19-retrieve-trip)
   
 2. [Local Eatout](#local-eatout)
