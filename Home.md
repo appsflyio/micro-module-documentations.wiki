@@ -15,7 +15,7 @@
     * [City List](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Eatout-City-List-API)
     * [Collections List](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Eatout-Collection-List-API)
     * [Restaurants List](#23-restaurants-list)
-    * [Eatout Details](#24-eatout-details)
+    * [Eatout Details](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Eatouts-Eatout-Details-API)
     * [Search City](#25-search-city)
     * [Check Availability](#26-check-availability)
     * [Create Itinerary](#27-create-itinerary)
