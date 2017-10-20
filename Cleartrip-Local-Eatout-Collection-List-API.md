@@ -33,7 +33,7 @@
     "collectionName": "$COLLECTION_NAME",
     "collectionId": $COLLECTION_ID,
     "cityId": $CITY_ID
-  }
+  },
   ...
 ]
 ```
