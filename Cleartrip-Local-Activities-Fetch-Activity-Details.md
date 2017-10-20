@@ -1,4 +1,4 @@
-# 1.4 Activity Details
+## 1.4 Fetch Activity Details
 
 ## Intent
 `fetch_activity_details`
