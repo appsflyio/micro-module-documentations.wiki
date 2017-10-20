@@ -4,7 +4,7 @@
     * [City List](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Activities---City-List-API)
     * [Collections List](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Activities---Collection-List-API)
     * [Activity List](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Activities---Activity-List)
-    * [Activity Details](#14-activity-details)
+    * [Activity Details](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Activities-Activity-Details)
     * [Search City](#15-search-city)
     * [Check Availability](#16-check-availability)
     * [Create Itinerary](#17-create-itinerary)
