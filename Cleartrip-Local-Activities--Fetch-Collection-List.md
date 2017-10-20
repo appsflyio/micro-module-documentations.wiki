@@ -1,4 +1,4 @@
-#  1.2 Collections List
+##  1.2 Fetch Collections List
 
 ##  Intent
 `fetch_activities_collections`
