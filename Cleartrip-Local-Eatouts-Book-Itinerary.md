@@ -1,4 +1,4 @@
-# 2.8 Book Itinerary
+## 2.8 Book Itinerary
 
 ## Intent
 `confirm_eatout_booking`
