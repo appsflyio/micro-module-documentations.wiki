@@ -19,10 +19,10 @@
 | KEY | DESCRIPTION |
 | ---|--- |
 | IMAGE |Image Image link we can use by adding "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base url|
-| COUNT | Number of activities available for this collections |
-| COLLECTION_NAME| Name of the collection |
-| COLLECTION_ID | Collection id of the collection |
-| CITY_ID | Id of the city |
+| COUNT | Number of activities available for the relative collection |
+| COLLECTION_NAME| Name of the activity collection |
+| COLLECTION_ID | Collection ID of the activity collection |
+| CITY_ID | Cleartrip city ID |
 
 #### Response Body 
 ```
