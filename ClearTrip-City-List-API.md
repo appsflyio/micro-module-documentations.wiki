@@ -11,9 +11,9 @@ fetching_cities_list
 ### Response Body
 ```
 [
-"CITY_NAME": {
+    {
         "cityName": $cityName,
-    }...
+    },...
 ]
 ```
 
