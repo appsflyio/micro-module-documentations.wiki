@@ -20,11 +20,11 @@
 ## Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
-| DATE | Available dates for the activity |
-| ADT_PRICE | Adult price for an activity |
-| CHD_PRICE | Child price for an activity |
-| MIN_QUANTITY| Minimum count of people for an activity|
-| MAX_QUANTITY | Maximum count of people for an activity|
+| DATE | Available dates for an eatout |
+| ADT_PRICE | Adult price for an eatout |
+| CHD_PRICE | Child price for an eatout |
+| MIN_QUANTITY| Minimum count of people for an eatout|
+| MAX_QUANTITY | Maximum count of people for an eatout|
 
 ## Response Body
 ```
