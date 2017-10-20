@@ -18,25 +18,25 @@
 | KEY | DESCRIPTION |
 | ---|--- |
 | TRIP | JSON object with the trip's details |
-| TRIP.ACTIVITY | Number of the activities selected |
+| TRIP.ACTIVITY | Number of the eatouts selected |
 | TRIP.BOOKING_STATUS | Status of Booking.(Pass/Fail)(P/F) |
 | TRIP.CREATED_AT | Time of booking |
-| TRIP.CURRENCY | The currency in which the prices of activities are displayed |
-| TRIP.END_DATE_TIME | Activities end date and time |
+| TRIP.CURRENCY | The currency in which the prices of eatouts are displayed |
+| TRIP.END_DATE_TIME | Eatouts end date and time |
 | TRIP.EXPRESS_CHECKOUT | Express Checkout availability.Returns null if not available|
 | TRIP.HAS_WALLET_PROMOTION | Wallet promotion availability.Returns null if not available |
-| TRIP.HOTEL | Number of hotels for the activity(if exists) |
+| TRIP.HOTEL | Number of hotels for the eatout(if exists) |
 | TRIP.ITINERARY_ID | Cleartrip ID for generated itinerary ID |
-| TRIP.START_DATE_TIME | Activity start date and time |
+| TRIP.START_DATE_TIME | Eatout start date and time |
 | TRIP.TRIP_KEY | Cleartrip Key for the trip |
 | TRIP.TRIP_NAME | Name of the trip  |
 | TRIP.TRIP_REF | Cleartrip Reference for the trip  |
 | TRIP.TRIP_TYPE | Type of the trip  |
 | TRIP.CONTACT_DETAILS |  Contact details Provided at itinerary creation  |
 | TRIP.TRAVELLERS_DETAILS | List of the Travellers  |
-| TRIP.ACTIVITIES_BOOKINGS | List of the Activity Locations  |
-| TRIP.ACTIVITIES_BOOKINGS.ACTIVITY_INFOS | List of activity Booking related information  |
-| TRIP.ACTIVITIES_BOOKINGS.ACTIVITY_ORGANISER_DETAILS | List of details about organiser of the activity  |
+| TRIP.ACTIVITIES_BOOKINGS | List of the eatout locations  |
+| TRIP.ACTIVITIES_BOOKINGS.ACTIVITY_INFOS | List of eatout Booking related information  |
+| TRIP.ACTIVITIES_BOOKINGS.ACTIVITY_ORGANISER_DETAILS | List of details about organiser of the eatout  |
 
 ## Response Body
 ```
