@@ -7,8 +7,8 @@
 
 | KEYWORD | DESCRIPTION |
 | ---|--- |
-| CITY_ID | Cleartrip City ID for a city  |
-| COLLECTION_ID | Cleartrip Relative Collection ID  |    
+| CITY_ID | Cleartrip ID for a city  |
+| COLLECTION_ID | Cleartrip ID for a Collection  |    
 
 ## Payload
 ```
@@ -21,13 +21,13 @@
 
 | KEY | DESCRIPTION |
 | ---|--- |
-| IMAGE| Image link we can use by adding "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base url |
+| IMAGE| URL path of the image (Image can be obtained by adding "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base url)|
 | PRICE | Activity price in requested currency format |
 | NAME | Name of the activity |
-| ACTIVITY_ID | Id of activity |
-| VARIATION_ID | Id of variant |
-| CITY_ID | Id of the city |
-| LOCALITY | locality name of activity |
+| ACTIVITY_ID |Cleartrip ID for an activity |
+| VARIATION_ID | Cleartrip ID for a variant |
+| CITY_ID | Cleartrip ID for a city |
+| LOCALITY | locality name of the activity |
 
 ## Response Body 
 ```
