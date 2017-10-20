@@ -21,7 +21,7 @@
 
 | KEY | DESCRIPTION |
 | ---|--- |
-| IMAGE|Image Image link we can use by adding "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base url |
+| IMAGE| Image link we can use by adding "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base url |
 | PRICE | Activity price in requested currency format |
 | NAME | Name of the activity |
 | ACTIVITY_ID | Id of activity |
