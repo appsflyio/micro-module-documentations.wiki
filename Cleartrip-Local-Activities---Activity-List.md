@@ -40,7 +40,8 @@
     "variationId": $VARIATION_ID,
     "cityid": "$CITY_ID",
     "locality": "$LOCALITY"
-  },...  
+  },
+  ...  
 ]
 ```
 
