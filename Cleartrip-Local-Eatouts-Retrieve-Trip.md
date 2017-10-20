@@ -1,4 +1,4 @@
-# 2.9 Retrieve Trip
+## 2.9 Retrieve Trip
 
 ## Intent
 `fetch_booking_details`
