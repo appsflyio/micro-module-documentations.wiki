@@ -28,6 +28,7 @@
 [
 "CITY_NAME": {
         "cityName": $cityName
-    },...
+    },
+    ...
 ]
  ```
