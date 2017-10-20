@@ -6,12 +6,12 @@
 ## Request Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
-| cityName | Name of city |
+| CITYNAME | Name of city |
 
 ## Payload
 ```
 {
-	"cityName":"$cityName"   
+	"cityName":"$CITYNAME"   
 }
 ```
 
