@@ -37,7 +37,7 @@
 | ADDRESS.ADDRESS_TYPE |  Address type (activity address or pickup address of this activity)|875
 | ADDRESS.ADDRESS2 | Secondary Address if activity exists in more than one place  |
 | ADDRESS.CITY | City of an activity |
-| ADDRESS.ADDRESS1 | Primary address of ab activity |
+| ADDRESS.ADDRESS1 | Primary address of an activity |
 | ADDRESS.LATITUDE | Latitude of the location of an activity  |
 | ADDRESS.STATE | State pertaining to the activity|
 | ADDRESS.LONGITUDE | Longitude of the location of an activity  |
