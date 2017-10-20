@@ -2,7 +2,7 @@
 
 ## Intent
 
-`get_available_slots_activities`
+`check_activity_available_slots`
 
 ## Request Params Description
 
