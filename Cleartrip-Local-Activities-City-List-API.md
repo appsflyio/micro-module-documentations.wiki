@@ -13,7 +13,8 @@ fetching_cities_list
 [
     {
         "cityName": $cityName,
-    },...
+    },
+    ...
 ]
 ```
 
