@@ -3,7 +3,7 @@
 1. [Local Activities](#local-activities)
     * [City List](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Activities---City-List-API)
     * [Collections List](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Activities---Activity-List)
-    * [Activity List](#13-activity-list)
+    * [Activity List](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Activities---Activity-List)
     * [Activity Details](#14-activity-details)
     * [Search City](#15-search-city)
     * [Check Availability](#16-check-availability)
