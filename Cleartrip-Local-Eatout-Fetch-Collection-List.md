@@ -1,4 +1,4 @@
-# 2.2 Collections List
+# 2.2 Fetch Collections List
 
 ## Intent
 `fetch_eatout_collections`
