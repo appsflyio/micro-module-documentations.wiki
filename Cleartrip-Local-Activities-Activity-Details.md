@@ -86,73 +86,78 @@
 	"activityId": $ACTIVITY_ID,
   	"activityName": "$ACTIVITY_NAME",
 	"inclusions": [
-        		"$INCLUSIONS",...
+        		"$INCLUSIONS",
+                      ...
 		      ],
         "address": {
         	   "country": "$COUNTRY",
-       		   "address_type": "${ADDRESS_TYPE}",
-        	   "address2": "${ADDRESS2},
-        	   "city": "${CITY}",
-        	   "address1": "${ADDRESS1}",
-        	   "pin_code": "${PINCODE]",
-                   "latitude": "${LATITUDE}",
-                   "state": "${STATE}",
-                   "longitude": "${LONGITUDE}",
-        	   "city_id": ${CITY_ID},
-                   "locality_name": "${LOCALITY_NAME}"
+       		   "address_type": "$ADDRESS_TYPE",
+        	   "address2": "$ADDRESS2,
+        	   "city": "$CITY",
+        	   "address1": "$ADDRESS1",
+        	   "pin_code": "$PINCODE",
+                   "latitude": "$LATITUDE",
+                   "state": "$STATE",
+                   "longitude": "$LONGITUDE",
+        	   "city_id": $CITY_ID,
+                   "locality_name": "$LOCALITY_NAME"
     },
-    "childAgeRestriction": "${CHILD_AGE_RESTRICTION}",
-    "description": "${DESCRIPTION}"
-    "singleLineDescription": "${SINGLE_LINE_DESCRIPTION]",
+    "childAgeRestriction": "$CHILD_AGE_RESTRICTION",
+    "description": "$DESCRIPTION"
+    "singleLineDescription": "$SINGLE_LINE_DESCRIPTION",
     "ratings": {
         "bad": [],
-        "review": ${REVIEW},
-        "avg_rating": ${AVG_RATING},
-        "ratings_count": ${RATINGS_COUNT},
+        "review": $REVIEW,
+        "avg_rating": $AVG_RATING,
+        "ratings_count": $RATINGS_COUNT,
         "good": [],
-        "reviews_count": ${REVIEW_COUNT}
+        "reviews_count": $REVIEW_COUNT
     },
-     "publishedTime": "${PUBLISHED_TIME}",
-    "meetingPoint": ${MEETING_POINT},
-    "pickUpPoints": ${PICKUP_POINTS},
-    "open_activity": ${OPEN_ACTIVITY},
+     "publishedTime": "$PUBLISHED_TIME",
+    "meetingPoint": $MEETING_POINT,
+    "pickUpPoints": $PICKUP_POINTS,
+    "open_activity": $OPEN_ACTIVITY,
     "dressCode": [
-    	${DRESSCODE}...],
+    	${DRESS_CODE}
+        ...,
+    ],
     "rates": [
         {
             "cheapest_rates": {
-                "adt": ${ADT},
-                "unit": ${UNIT},
-                "chd": ${CHD}
+                "adt": $ADT,
+                "unit": $UNIT,
+                "chd": $CHD
             },
             "is_unit_type": false,
             "cancellation": [
                 {
-                    "charge_type": "${CHARGE_TYPE}",
-                    "rate_id": ${RATE_ID},
-                    "lead_hour": ${LEAD_HOUR},
-                    "value": ${VALUE}
-                }...,
+                    "charge_type": "$CHARGE_TYPE",
+                    "rate_id": $RATE_ID,
+                    "lead_hour": $LEAD_HOUR,
+                    "value": $VALUE
+                }
+              ...,
             ],
-            "rate_id": ${RATE_ID},
-            "about": [${ABOUT}],
-            "prices": [${PRICES}],
+            "rate_id": $RATE_ID,
+            "about": [$ABOUT],
+            "prices": [$PRICES],
             "when": {
-                "duration": "${DURATION}",
-                "isAvailableToday": ${IS_AVALIABLE_TODAY},
-                "expand": ${EXPAND},
-                "timings": "${TIMINGS}"
+                "duration": "$DURATION",
+                "isAvailableToday": $IS_AVALIABLE_TODAY,
+                "expand": $EXPAND,
+                "timings": "$TIMINGS"
             },
-            "inclusions": [${INCLUSIONS}],
-            "rate_name": "{${RATE_NAME}}",
-            "order": ${ORDER}
+            "inclusions": [$INCLUSIONS],
+            "rate_name": "{$RATE_NAME}",
+            "order": $ORDER
         }
     ],
-    "highlights": [${HIGHLIGHTS}...,
+    "highlights": [$HIGHLIGHTS
+        ...,
     ],
-    "minPrice": ${MIN_PRICE},
-    "variationId": ${VARIATION_ID},
-    "groupActivity": ${GROUP_ACTIVITY}    
+    "minPrice": $MIN_PRICE,
+    "variationId": $VARIATION_ID,
+    "groupActivity": $GROUP_ACTIVITY    
 }
 ```
 
