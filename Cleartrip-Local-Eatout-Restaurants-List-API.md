@@ -56,8 +56,8 @@
         "variationId": $VARIATION_ID
       }
     ]
-  }
- ....,
+  },
+ ....
 ]
 ```
 
