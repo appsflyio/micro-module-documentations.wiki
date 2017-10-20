@@ -1,8 +1,8 @@
-# 1.6 Check Availability
+# 2.6 Check Availability
 
 ## Intent
 
-`check_activity_available_slots`
+`check_eatout_available_slots`
 
 ## Request Params Description
 
