@@ -1,7 +1,7 @@
 # 1.3 Activity List
 
 ## Intent
-`fetch_activity`
+`fetching_activities`
 
 ## Request Params Description
 
@@ -13,11 +13,12 @@
 ## Payload
 ```
 {
-  	"cityId":"${CITY_ID},
-  	"collectionId":"${COLLECTION_ID}"
+  	"cityId":"$CITY_ID,
+  	"collectionId":"$COLLECTION_ID"
 }
 ```
 ## Response Params Description
+
 | KEY | DESCRIPTION |
 | ---|--- |
 | IMAGE|Image Image link we can use by adding "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base url |
@@ -32,14 +33,14 @@
 ```
 [
    {
-    "image": "${IMAGE}",
-    "price": ${PRICE},
-    "name": "${NAME}",
-    "activityId": ${ACTIVITY_ID},
-    "variationId": ${VARIATION_ID},
-    "cityid": "${CITY_ID}",
-    "locality": "${LOCALITY}"
-  }...  
+    "image": "$IMAGE",
+    "price": $PRICE,
+    "name": "$NAME",
+    "activityId": $ACTIVITY_ID,
+    "variationId": $VARIATION_ID,
+    "cityid": "$CITY_ID",
+    "locality": "$LOCALITY"
+  },...  
 ]
 ```
 
