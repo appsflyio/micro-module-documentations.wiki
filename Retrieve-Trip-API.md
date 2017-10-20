@@ -17,25 +17,25 @@
 ### Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
-| TRIP | JSON object with all trip details |
-| TRIP.ACTIVITY | Number of the activity |
-| TRIP.BOOKING_STATUS | Status of Booking. Either P or F |
-| TRIP.CREATED_AT | Booking created time |
-| TRIP.CURRENCY | The currency in which the prices of activites are displayed |
-| TRIP.END_DATE_TIME | Activity end date and time |
-| TRIP.EXPRESS_CHECKOUT | Express Checkout if avaliable else null|
-| TRIP.HAS_WALLET_PROMOTION | Wallet promotion if available else null |
-| TRIP.HOTEL | Number of hotel for the activity |
-| TRIP.ITINERARY_ID | Itinerary Id of the actvity |
+| TRIP | JSON object with the trip's details |
+| TRIP.ACTIVITY | Number of the activities selected |
+| TRIP.BOOKING_STATUS | Status of Booking.(Pass/Fail)(P/F) |
+| TRIP.CREATED_AT | Time of booking |
+| TRIP.CURRENCY | The currency in which the prices of activities are displayed |
+| TRIP.END_DATE_TIME | Activities end date and time |
+| TRIP.EXPRESS_CHECKOUT | Express Checkout availability.Returns null if not available|
+| TRIP.HAS_WALLET_PROMOTION | Wallet promotion availability.Returns null if not available |
+| TRIP.HOTEL | Number of hotels for the activity(if exists) |
+| TRIP.ITINERARY_ID | Cleartrip ID for generated itinerary ID |
 | TRIP.START_DATE_TIME | Activity start date and time |
-| TRIP.TRIP_KEY | Key of the trip |
+| TRIP.TRIP_KEY | Cleartrip Key for the trip |
 | TRIP.TRIP_NAME | Name of the trip  |
-| TRIP.TRIP_REF | Reference of the trip  |
+| TRIP.TRIP_REF | Cleartrip Reference for the trip  |
 | TRIP.TRIP_TYPE | Type of the trip  |
-| TRIP.CONTACT_DETAILS | List of the contact details given in previous bookin itinerary  |
+| TRIP.CONTACT_DETAILS |  Contact details Provided at itinerary creation  |
 | TRIP.TRAVELLERS_DETAILS | List of the Travellers  |
-| TRIP.ACTIVITIES_BOOKINGS | List of the Activity Location which is already booked  |
-| TRIP.ACTIVITIES_BOOKINGS.ACTIVITY_INFOS | List of activity booking status, voucher number, etc  |
+| TRIP.ACTIVITIES_BOOKINGS | List of the Activity Locations  |
+| TRIP.ACTIVITIES_BOOKINGS.ACTIVITY_INFOS | List of activity Booking related information  |
 | TRIP.ACTIVITIES_BOOKINGS.ACTIVITY_ORGANISER_DETAILS | List of details about organiser of the activity  |
 
 ### Response Body
