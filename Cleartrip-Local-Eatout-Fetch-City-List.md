@@ -1,4 +1,4 @@
-## Fetch City List
+## 2.1 Fetch City List
 
 ## Intent
 fetching_cities_list
