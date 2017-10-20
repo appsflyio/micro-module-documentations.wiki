@@ -12,7 +12,7 @@
     * [Retrieve Trip](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Activities-Retrieve-Trip-API)
   
 2. [Local Eatout](#local-eatout)
-    * [City List](#21-city-list)
+    * [City List](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Eatout-City-List-API)
     * [Collections List](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Eatout-Collection-List-API)
     * [Restaurants List](#23-restaurants-list)
     * [Eatout Details](#24-eatout-details)
