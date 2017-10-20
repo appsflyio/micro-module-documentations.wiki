@@ -37,7 +37,8 @@
         "min": $MIN_COUNT,
         "max": $MAX_COUNT",
         "timeSlots": [$TIMESLOTS]..]
-    }...,
+    },
+    ...
 ]
  ```
 ## Error messages
