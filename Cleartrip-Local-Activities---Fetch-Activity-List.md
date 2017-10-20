@@ -1,4 +1,4 @@
-# 1.3 Activity List
+## 1.3 Fetch Activity List
 
 ## Intent
 `fetching_activities`
