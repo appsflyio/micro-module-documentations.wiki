@@ -1,7 +1,7 @@
 #  1.2 Collections List
 
 ##  Intent
-`fetching_activities_collections`
+`fetch_collections_activities`
 
 ## Request Params Description
 | KEY | DESCRIPTION |
