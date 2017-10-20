@@ -1,4 +1,4 @@
-# 2.6 Check Availability
+## 2.6 Check Availability
 
 ## Intent
 
