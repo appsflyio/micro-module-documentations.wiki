@@ -13,7 +13,7 @@
   
 2. [Local Eatout](#local-eatout)
     * [City List](#21-city-list)
-    * [Collections List](#22-collections-list)
+    * [Collections List](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Eatout-Collection-List-API)
     * [Restaurants List](#23-restaurants-list)
     * [Eatout Details](#24-eatout-details)
     * [Search City](#25-search-city)
