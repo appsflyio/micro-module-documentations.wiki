@@ -20,26 +20,26 @@
 ## Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
-| DATE | Available dates for an activity |
+| DATE | Available dates for the activity |
 | ADT_PRICE | Adult price for an activity |
 | CHD_PRICE | Child price for an activity |
-| MIN | Minimum count of people for an activity|
-| MAX | Maximum count of people for an activity|
-| TIMESLOTS | List of time slot on different date for an activity|
+| MIN_QUANTITY| Minimum count of people for an activity|
+| MAX_QUANTITY | Maximum count of people for an activity|
 
 ## Response Body
 ```
 [
- {
-        "date": "$DATE",
-        "adult_price": "$ADT_PRICE",
-        "child_price": "$CHD_PRICE",
-        "min": $MIN_COUNT,
-        "max": $MAX_COUNT",
-        "timeSlots": [$TIMESLOTS]..]
-    }...,
+{
+        "date": "${DATE}",
+        "adultPrice": "${ADT_PRICE}",
+        "childPrice": ${CHD_PRICE},
+        "minQuantity": ${MIN_QUANTITY},
+	"maxQuantity": ${MAX_QUANTITY}
+    }
+  ...,
 ]
  ```
+
 ## Error messages
 Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
 
