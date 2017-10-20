@@ -27,43 +27,43 @@
 | KEY | DESCRIPTION |
 | ---|--- |
 | ISGSTAPPLICABLE | True or false (true represent GST applicable and false represent GST not applicable) |
-| IMAGES | URL path of image for this activity or variant |
-| IMAGES.IMAGE | URL path for this activity or variant |
-| ACTIVITY_ID | Cleartrip ID for an activity |
+| IMAGES | URL path of image for this eatout or variant |
+| IMAGES.IMAGE | URL path for this eatout or variant |
+| ACTIVITY_ID | Cleartrip ID for an eatout |
 | CUISINE | Name of cuisine |
 | INCLUSIONS | List of inclusions  |
-| ADDRESS | Activity Address Information Object |
-| ADDRESS.COUNTRY | Country Name of the activity |
-| ADDRESS.ADDRESS_TYPE |  Address type (activity address or pickup address of this activity)|875
-| ADDRESS.ADDRESS2 | Secondary Address if activity exists in more than one place  |
-| ADDRESS.CITY | City of an activity |
-| ADDRESS.ADDRESS1 | Primary address of an activity |
-| ADDRESS.LATITUDE | Latitude of the location of an activity  |
-| ADDRESS.STATE | State pertaining to the activity|
-| ADDRESS.LONGITUDE | Longitude of the location of an activity  |
-| ADDRESS.LOCALITY_NAME | locality name of an activity   |
-| ONE_LINE_DESCRIPTION | One line description of an activity or variant |
-| DRESSCODE | Dress code for an activity |
+| ADDRESS | Restaurant Address Information Object |
+| ADDRESS.COUNTRY | Country Name of the restaurant |
+| ADDRESS.ADDRESS_TYPE |  Address type (Restaurant address or pickup address of this restaurant)|875
+| ADDRESS.ADDRESS2 | Secondary Address if restaurant exists in more than one place  |
+| ADDRESS.CITY | City of an restaurant |
+| ADDRESS.ADDRESS1 | Primary address of an restaurant |
+| ADDRESS.LATITUDE | Latitude of the location of an restaurant  |
+| ADDRESS.STATE | State pertaining to the restaurant|
+| ADDRESS.LONGITUDE | Longitude of the location of an restaurant  |
+| ADDRESS.LOCALITY_NAME | locality name of an restaurant |
+| ONE_LINE_DESCRIPTION | One line description of an restaurant or variant |
+| DRESS_CODE | Dress code for an restaurant |
 | IS_VEG | True or false (true represent veg and false represent nonveg) |
 | IS_NON_VEG | True or false (true represent nonveg and false represent veg) |
-| MIN_PRICE | Minimun price of an activity |
+| MIN_PRICE | Minimun price of an eatout |
 | VARIATION_ID |Cleartrip ID for a variation(null if no variation exists) |
 | EATOUT_NAME | Name of Eatout |
-| RATES | List of all rates available for this activity or variant |
+| RATES | List of all rates available for this eatout or variant |
 | RATES.CHEAPEST_RATES | This is cheapest price we will use to show on ui for adult(adt) , child(chd) and group(un
-| RATES.IS_UNIT_TYPE | True or false, true represent this activity is a group activity |
+| RATES.IS_UNIT_TYPE | True or false, true represents existence of any unit type besides adults or children |
 | RATES.RATE_ID | Id of rates |
 | RATES.CANCELLATION | List of cancellation policy available |
 | RATES.CANCELLATION.CHARGE_TYPE | 1 or 2, 1 represents flat cancellation charge in a given currency and 2 represent flat cancellation in percentage. |
 | RATES.CANCELLATION.LEAD_HOUR | Refund Time slots (From 0 to given hour value) |
 | RATES.CANCELLATION.VALUE | Cancellation value depends on charge_type currency or percentage |
-| RATES.PRICES | List of pricing available for an activity (weekday and weekends price) |
+| RATES.PRICES | List of pricing available for an eatout (weekday and weekends price) |
 | RATES.WHEN | List of time and duration|
-| RATES.WHEN.DURATION | Duration of the activity |
-| RATES.WHEN.IS_AVALIABLE_TODAY | True or false (true represents activity is available for the current date and false represent activity is not available) |
-| RATES.WHEN.EXPAND|True or false (true represents activity timings are flexible and false represents activity timings are not flexible  |
-| RATES.WHEN.TIMINGS | Timings of an activity |
-| RATES.INCLUSIONS | Inclusions for an activity |
+| RATES.WHEN.DURATION | Duration of the eatout |
+| RATES.WHEN.IS_AVALIABLE_TODAY | True or false (true represents restaurant is available for the current date and false represent restaurant is not available) |
+| RATES.WHEN.EXPAND|True or false (true represents eatout timings are flexible and false represents eatout timings are not flexible  |
+| RATES.WHEN.TIMINGS | Timings of an eatout |
+| RATES.INCLUSIONS | Inclusions for an eatout |
 | RATES.RATE_NAME | Name of the rates |
 
 ## Response Body 
