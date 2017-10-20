@@ -6,13 +6,13 @@ fetching_cities_list
 ### Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
-| cityName | Name of city |
+| CITYNAME | Name of city |
 
 ### Response Body
 ```
 [
     {
-        "cityName": $cityName,
+        "cityName": $CITYNAME,
     },
     ...
 ]
