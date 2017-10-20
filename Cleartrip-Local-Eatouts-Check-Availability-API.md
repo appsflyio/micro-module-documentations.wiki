@@ -35,8 +35,8 @@
         "childPrice": $CHD_PRICE,
         "minQuantity": $MIN_QUANTITY,
 	"maxQuantity": $MAX_QUANTITY
-    }
-  ...,
+    },
+    ...
 ]
  ```
 
