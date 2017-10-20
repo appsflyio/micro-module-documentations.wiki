@@ -19,7 +19,7 @@
     * [Local Eatout Search City](https://github.com/appsflyio/micro-module-documentations/wiki/cleartrip-Local-Eatouts-Search-City)
     * [Local Eatout Check Availability](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Eatouts-Check-Availability)
     * [Local Eatout Create Itinerary](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Eatouts-Create-Intinerary)
-    * [Local Eatout Book Itinerary]https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Eatouts-Book-Itinerary)
+    * [Local Eatout Book Itinerary](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Eatouts-Book-Itinerary)
     * [Local Eatout Retrieve Trip](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Eatouts-Retrieve-Trip)
 
 --------------------------------------------------------------------------------
