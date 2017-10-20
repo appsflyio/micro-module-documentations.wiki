@@ -47,7 +47,7 @@
 ## Error messages
 Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
 
-| Error message | Description |
-| ---|--- |
-| Please specify the city | city-id is missing.|
-| Please specify the collection-id | collection-id is a required field.|
+| Status | Error message | Description |
+| ---| ---|--- |
+|300| Please specify the city | city-id is missing.|
+|400| Please specify the collection-id | collection-id is a required field.|
