@@ -21,7 +21,7 @@
 
 | KEY | DESCRIPTION |
 | ---|--- |
-| IMAGE| URL path of the image (Image can be obtained by adding "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base url)|
+| IMAGE| URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base url)|
 | PRICE | Activity price in requested currency format |
 | NAME | Name of the activity |
 | ACTIVITY_ID |Cleartrip ID for an activity |
