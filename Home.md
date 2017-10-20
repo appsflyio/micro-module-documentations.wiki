@@ -20,7 +20,7 @@
     * [Check Availability](#26-check-availability)
     * [Create Itinerary](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Eatouts-Create-Intinerary)
     * [Book Itinerary](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Eatouts-Book-Itinerary-API)
-    * [Retrieve Trip](#29-retrieve-trip)
+    * [Retrieve Trip](https://github.com/appsflyio/micro-module-documentations/wiki/Cleartrip-Local-Eatouts-Retrieve-Trip-API)
 
 --------------------------------------------------------------------------------
 You can find Integration Details [Integration Doc](https://github.com/appsflyio/devkit-javautils)
