@@ -24,7 +24,7 @@
 | COLLECTION_ID | Cleartrip ID for a collection  |
 | CITY_ID | Cleartrip ID for a city |
 
-#### Response Body 
+## Response Body 
 ```
 [
  {
@@ -37,7 +37,7 @@
 ]
 ```
 
-### Error messages
+## Error messages
 Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
 
 |Status | Error message | Description |
