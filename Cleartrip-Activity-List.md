@@ -1,23 +1,23 @@
-### 1.3 Activity List
+# 1.3 Activity List
 
-#### Intent
+## Intent
 `fetch_activity`
 
-#### Request Params Description
+## Request Params Description
 
 | KEYWORD | DESCRIPTION |
 | ---|--- |
 | CITY_ID | City ID  |
 | COLLECTION_ID | Collection ID from collection list API |    
 
-### Payload
+## Payload
 ```
 {
   	"cityId":"${CITY_ID},
   	"collectionId":"${COLLECTION_ID}"
 }
 ```
-### Response Params Description
+## Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
 | IMAGE|Image Image link we can use by adding "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base url |
@@ -28,7 +28,7 @@
 | CITY_ID | Id of the city |
 | LOCALITY | locality name of activity |
 
-### Response Body 
+## Response Body 
 ```
 [
    {
@@ -43,7 +43,7 @@
 ]
 ```
 
-### Error messages
+## Error messages
 Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
 
 | Error message | Description |
