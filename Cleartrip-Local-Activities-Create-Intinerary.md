@@ -1,10 +1,10 @@
-### 1.7 Create Itinerary
+# 1.7 Create Itinerary
 
-#### Intent
+## Intent
 
 `create_activity_itinerary`
 
-#### Request Params Description
+## Request Params Description
 
 | KEYWORD | DESCRIPTION |
 | ---|--- |
@@ -13,24 +13,24 @@
 | ITINERARYDATA.ACTIVITY_ID | Cleartrip ID for the activity |
 | ITINERARYDATA.PRICING | Pricing type (adults / children / units) |
 | NO_OF_CHILDREN/ NO_OF_ADULTS / NO_OF_UNITS | No of (adults / children / units) |
-| ITINERARYDATA.RATEID | Cleartrip ID for rate (In response of activity Details) |
+| ITINERARYDATA.RATE_ID | Cleartrip ID for rate (In response of activity Details) |
 | ITINERARYDATA.VARIANTID |Cleartrip ID for the variant  |
 | ITINERARYDATA.SCR | Currency of country ex -  INR (India) |
 | ITINERARYDATA.SCT | City initials ex - IN (India) |
 
-### Payload
+## Payload
 ```
 {
   "itineraryData":{
-  		 "date":"${DATE}",
-		 "activityId":${ACTIVITY_ID},
-		 "pricing":"${PRICING}",
-		 "rateId":${RATEID},
-		 "variantId":${VARIANTID},
-		 "scr":"${SCR}",
-		 "sct":"${SCT}",
-		 "noOfChildren":${NO_OF_CHILDREN},
-		 "noOfAdults":${NO_OF_ADULTS}
+  		 "date":"$DATE",
+		 "activityId":$ACTIVITY_ID,
+		 "pricing":"$PRICING",
+		 "rateId":$RATE_ID,
+		 "variantId":$VARIANTID,
+		 "scr":"$SCR",
+		 "sct":"$SCT",
+		 "noOfChildren":$NO_OF_CHILDREN,
+		 "noOfAdults":$NO_OF_ADULTS
   	}
 }
 ```
@@ -49,30 +49,30 @@
 | DISPLAY_NAMES | Display name for this activity |
 
 
-### Response Body
+## Response Body
 ```
 {
-	bf : "${BF}",
-	ItineraryId : "${ITINERARY_ID}",
-	tot : "${TOT}",
-	end_time : "${END_TIME}",
-	start_time : "${START_TIME}",
-	tt : "${TT}",
-	dur_m : "${DUR_M}",
-	dur_d : "${DUR_D}",
-	dur_h : "${DUR_H}",
-	crc : "${CRC}",
-	displayNames : "${DISPLAY_NAMES}"
+	bf : "$BF",
+	ItineraryId : "$ITINERARY_ID",
+	tot : "$TOT",
+	end_time : "$END_TIME",
+	start_time : "$START_TIME",
+	tt : "$TT",
+	dur_m : "$DUR_M",
+	dur_d : "$DUR_D",
+	dur_h : "$DUR_H",
+	crc : "$CRC",
+	displayNames : "$DISPLAY_NAMES"
 }
  ```
 
-### Error messages
+## Error messages
 Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
 
-| Error message | Description |
-| ---|--- |
-| Please specify the date | Date is required |
-| Please specify the activity id | Missing activity id |
-| Please specify the pricing | Missing pricing |
-| Please specify the rate id | Missing rate id |
-| Please specify the variant id | Missing variant id |
+| Status| Error message | Description |
+| --- | ---|--- |
+| 400 | Please specify the date | Date is required |
+| 400 | Please specify the activity id | Missing activity id |
+| 400 | Please specify the pricing | Missing pricing |
+| 400 | Please specify the rate id | Missing rate id |
+| 400 | Please specify the variant id | Missing variant id |
