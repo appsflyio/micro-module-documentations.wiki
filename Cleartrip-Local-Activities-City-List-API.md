@@ -6,7 +6,7 @@ fetching_cities_list
 ### Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
-| CITY_NAME | Name of city |
+| cityName | Name of city |
 
 ### Response Body
 ```
