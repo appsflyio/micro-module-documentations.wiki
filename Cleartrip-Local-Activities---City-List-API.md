@@ -1,14 +1,14 @@
 # City List
 
-### Intent
+## Intent
 fetching_cities_list
 
-### Response Params Description
+## Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
 | CITYNAME | Name of city |
 
-### Response Body
+## Response Body
 ```
 [
     {
