@@ -50,5 +50,5 @@ Some error messages, you might get for an invalid search request. The HTTP respo
 
 | Status | Error message | Description |
 | ---| ---|--- |
-|300| Please specify the city | city-id is missing.|
+|400| Please specify the city | city-id is missing.|
 |400| Please specify the collection-id | collection-id is a required field.|
