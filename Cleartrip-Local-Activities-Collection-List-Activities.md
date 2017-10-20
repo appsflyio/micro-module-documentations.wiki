@@ -1,21 +1,21 @@
-### 1.2 Collections List
+#  1.2 Collections List
 
-#### Intent
-`fetch_collections`
+##  Intent
+`fetching_activities_collections`
 
-#### Request Params Description
+## Request Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
-| CITY_NAME | Name of city |
+| cityName | Name of city |
 
-#### Payload
+## Payload
 ```
 {
-	"cityName":"${CITY_NAME}"   
+	"cityName":"$cityName"   
 }
 ```
 
-#### Response Params Description
+## Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
 | IMAGE |Image Image link we can use by adding "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base url|
@@ -28,12 +28,12 @@
 ```
 [
  {
-    "image": "${IMAGE}",
-    "count": ${COUNT},
-    "collectionName": "${COLLECTION_NAME}",
-    "collectionId": ${COLLECTION_ID},
-    "cityId": ${CITY_ID}
-  }...
+    "image": "$IMAGE",
+    "count": $COUNT,
+    "collectionName": "$COLLECTION_NAME",
+    "collectionId": $COLLECTION_ID,
+    "cityId": $CITY_ID
+  },...
 ]
 ```
 
