@@ -1,9 +1,9 @@
-### 1.8 Book Itinerary
+# 1.8 Book Itinerary
 
-#### Intent
+## Intent
 `confirm_activity_booking`
 
-#### Request Params Description
+## Request Params Description
 | KEYWORD | DESCRIPTION |
 | ---|--- |
 | USER_DETAILS | Object containing User Details |
@@ -14,39 +14,39 @@
 | MOBILE_NUMBER | User's mobile number. SMS Confirmation will be sent to this mobile number |
 | BOOKING_REF |Booking reference for the Current Booking |
 
-#### Payload
+## Payload
 ```
 {
   "user_details":{
-  	 	"title" : "${TITLE}",
-		"firstName": "${FIRST_NAME}",
-		"lastName" : "${LAST_NAME}",
-		"userName" : "${USER_NAME}",
-		"mobileNumber" : "${MOBILE_NUMBER}",
-		"bookingRef" : "${BOOKING_REF}"
+  	 	"title" : "$TITLE",
+		"firstName": "$FIRST_NAME",
+		"lastName" : "$LAST_NAME",
+		"userName" : "$USER_NAME",
+		"mobileNumber" : "$MOBILE_NUMBER",
+		"bookingRef" : "$BOOKING_REF"
   }
   
 }
 ```
-### Response Params Description
+## Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
 | trip_ID | Cleartrip ID for The trip |
-|voucher_no| Cleartrip voucher number|
+| voucher_no| Cleartrip voucher number|
 
-### Response Body
+## Response Body
 ```
 {“success”:
  	{
-	“trip_id”:“${TRIP_ID}”,
-	“voucher_no”:“${VOUCHER_NO}”
+	“trip_id”:“$TRIP_ID”,
+	“voucher_no”:“$VOUCHER_NO”
 	}
 }
 ```
 
-### Error messages
+## Error messages
 Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
 
 |Status| Error message | Description |
 | ---| ---|--- |
-|400| Booking failed | Booking failed |
+| 400 | Booking failed | Booking failed |
