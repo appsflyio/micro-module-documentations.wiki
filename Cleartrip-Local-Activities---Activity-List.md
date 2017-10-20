@@ -7,8 +7,8 @@
 
 | KEYWORD | DESCRIPTION |
 | ---|--- |
-| CITY_ID | City ID  |
-| COLLECTION_ID | Collection ID from collection list API |    
+| CITY_ID | Cleartrip City ID for a city  |
+| COLLECTION_ID | Cleartrip Relative Collection ID  |    
 
 ## Payload
 ```
