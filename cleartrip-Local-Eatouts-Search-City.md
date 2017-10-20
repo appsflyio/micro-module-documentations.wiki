@@ -1,4 +1,4 @@
-# 2.5 Search City
+## 2.5 Search City
 
 ## Intent
 `search_city`
