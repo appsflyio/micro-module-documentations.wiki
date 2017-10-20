@@ -30,11 +30,11 @@
 ```
 [
 {
-        "date": "${DATE}",
-        "adultPrice": "${ADT_PRICE}",
-        "childPrice": ${CHD_PRICE},
-        "minQuantity": ${MIN_QUANTITY},
-	"maxQuantity": ${MAX_QUANTITY}
+        "date": "$DATE",
+        "adultPrice": "$ADT_PRICE",
+        "childPrice": $CHD_PRICE,
+        "minQuantity": $MIN_QUANTITY,
+	"maxQuantity": $MAX_QUANTITY
     }
   ...,
 ]
