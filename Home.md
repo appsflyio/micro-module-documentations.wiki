@@ -1,1 +1,26 @@
-Welcome to the micro-module-documentations wiki!
+# ClearTrip Micro Services
+
+1. [Local Activities](#local-activities)
+    * [City List](#11-city-list)
+    * [Collections List](#12-collections-list)
+    * [Activity List](#13-activity-list)
+    * [Activity Details](#14-activity-details)
+    * [Search City](#15-search-city)
+    * [Check Availability](#16-check-availability)
+    * [Create Itinerary](#17-create-itinerary)
+    * [Book Itinerary](#18-book-itinerary)
+    * [Retrieve Trip](#19-retrieve-trip)
+  
+2. [Local Eatout](#local-eatout)
+    * [City List](#21-city-list)
+    * [Collections List](#22-collections-list)
+    * [Restaurants List](#23-restaurants-list)
+    * [Eatout Details](#24-eatout-details)
+    * [Search City](#25-search-city)
+    * [Check Availability](#26-check-availability)
+    * [Create Itinerary](#27-create-itinerary)
+    * [Book Itinerary](#28-book-itinerary)
+    * [Retrieve Trip](#29-retrieve-trip)
+
+--------------------------------------------------------------------------------
+You can find Integration Details [Integration Doc](https://github.com/appsflyio/devkit-javautils)
