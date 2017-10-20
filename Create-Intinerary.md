@@ -2,21 +2,21 @@
 
 #### Intent
 
-`create_itinerary`
+`create_activity_itinerary`
 
 #### Request Params Description
 
 | KEYWORD | DESCRIPTION |
 | ---|--- |
-| ITINERARY_DATA | Object with Itinerary Data |
-| ITINERARYDATA.DATE | Date  |
-| ITINERARYDATA.ACTIVITY_ID | Activity ID |
-| ITINERARYDATA.PRICING | Pricing type |
-| NO_OF_CHILDREN/ NO_OF_ADULTS / NO_OF_UNITS | No of adults / children / units |
-| ITINERARYDATA.RATEID | rate_id |
-| ITINERARYDATA.VARIANTID | Variant ID  |
-| ITINERARYDATA.SCR | Currency of city ex -  INR (india) |
-| ITINERARYDATA.SCT | City initials ex - IN (india) |
+| ITINERARY_DATA | Object with required itinerary data |
+| ITINERARYDATA.DATE | Date of the activity  |
+| ITINERARYDATA.ACTIVITY_ID | Cleartrip ID for the activity |
+| ITINERARYDATA.PRICING | Pricing type (adults / children / units) |
+| NO_OF_CHILDREN/ NO_OF_ADULTS / NO_OF_UNITS | No of (adults / children / units) |
+| ITINERARYDATA.RATEID | Cleartrip ID for rate (In response of activity Details) |
+| ITINERARYDATA.VARIANTID |Cleartrip ID for the variant  |
+| ITINERARYDATA.SCR | Currency of country ex -  INR (India) |
+| ITINERARYDATA.SCT | City initials ex - IN (India) |
 
 ### Payload
 ```
@@ -37,12 +37,12 @@
 ### Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
-| CRC | Currency in which the activity price are display. |
-| DUR_H | Activity duration in hour |
+| CRC | Currency in which the activity price is displayed |
+| DUR_H | Activity duration in hours |
 | DUR_M | Activity duration in mins |
-| DUR_D | activity duration in day |
+| DUR_D | Activity duration in days |
 | TT | Total tax on this activity |
-| ITINERARY_ID | Itinerary id of this activity |
+| ITINERARY_ID | Cleartrip ID for itinerary generated |
 | START_TIME | Start time of this activity |
 | END_TIME | End time of this activity |
 | TOT | Total price of this activity |
