@@ -1,4 +1,4 @@
-# 2.4 Eatout Details
+## 2.4 Fetch Eatout Details
 
 ## Intent
 `fetch_eatout_details`
