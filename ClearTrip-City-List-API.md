@@ -9,6 +9,7 @@ fetching_cities_list
 | CITY_NAME | Name of city |
 
 ### Response Body
+```
 [
 "CITY_NAME": {
 
@@ -16,5 +17,5 @@ fetching_cities_list
 
     }...
 ]
-
+```
 
