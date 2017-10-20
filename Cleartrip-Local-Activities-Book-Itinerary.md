@@ -1,4 +1,4 @@
-# 1.8 Book Itinerary
+## 1.8 Book Itinerary
 
 ## Intent
 `confirm_activity_booking`
