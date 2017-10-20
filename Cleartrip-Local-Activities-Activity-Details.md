@@ -7,8 +7,8 @@
 
 | KEYWORD | DESCRIPTION |
 | ---|--- |
-| CITY_ID |Cleartrip ID for a City  |
-| VARIATION_ID | Cleartrip ID for a variant |  
+| cityId |Cleartrip ID for a City  |
+| variationId | Cleartrip ID for a variant |  
 
 ## Payload
 ```
