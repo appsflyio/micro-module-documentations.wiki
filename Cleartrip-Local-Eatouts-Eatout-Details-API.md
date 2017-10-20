@@ -78,7 +78,7 @@
     "activityId": $ACTIVITY_ID,
     "cuisine": [
         "$CUISINE"
-         ...,
+         ...
       ],
     "oneLineDescription": "$ONE_LINE_DESCRIPTION",
     "inclusions": [$INCLUSIONS],
@@ -86,7 +86,7 @@
     "isNonVeg": $IS_NON_VEG,
     "highlights": [
      $HIGHLIGHTS
-      ...,
+      ...
      ]
     "minPrice": $MINPRICE,
     "rates": [
