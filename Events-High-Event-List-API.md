@@ -28,11 +28,15 @@
 | IMG_URL | Primary Event Image URL |
 | UPCOMING_OCCURENCE | List of all upcoming occurrences for the event |
 | UPCOMING_OCCURENCE.OCCURRENCE_ID | EventsHigh ID for an upcoming event |
-| UPCOMING_OCCURENCE.DATE | Date of an upcoming occurrence of event |
-| UPCOMING_OCCURENCE.START_TIME | Start time  upcoming occurrence of event |
-| UPCOMING_OCCURENCE.START_TIME | Start time  upcoming occurrence of event |
-| UPCOMING_OCCURENCE.START_TIME | Start time  upcoming occurrence of event |
-
+| UPCOMING_OCCURENCE.DATE | Date of an upcoming occurrence of the event |
+| UPCOMING_OCCURENCE.START_TIME | Start time an upcoming occurrence of the event |
+| UPCOMING_OCCURENCE.END_TIME | End time an upcoming occurrence of the event |
+| UPCOMING_OCCURENCE.SINGLE_OCCURENCE | Count of single occurrence of the event |
+| UPCOMING_OCCURENCE.TIME_ZONE | Name of the time zone |
+| UPCOMING_OCCURENCE.ENABLE_TICKETING | True or False (True represents ticket can be enable and false represents ticket cannot be enable) |
+| URL | URL gives complete details about the event|
+| URL | URL gives complete details about the event|
+| URL | URL gives complete details about the event|
 ## Response Body 
 ```
 {
@@ -53,23 +57,20 @@
         "timezone": "$TIMEZONE",
         "enable_ticketing": $ENABLE_TICKETING
       },
-     "url": "$URL",
+     "url":"$URL",
      "cats": [
       "$CATS",
       ...  
     ],
     "venue": {
-      "name": "Outside bangalore",
-      "address": "Kudremukh",
-      "lat": 0.0,
-      "lon": 0.0,
-      "city": "Bangalore"
+      "name": "$NAME",
+      "address": "$ADDRESS",
+      "lat": $LATITUDE,
+      "lon": $LONGITUDE,
+      "city": "$CITY"
     },
       ...
      ]
-
-
-  
   ]
 ...  
 }
