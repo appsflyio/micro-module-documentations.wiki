@@ -1,4 +1,4 @@
-## 1.1 Check Inventory
+## 1.2 Check Inventory
 
 ## Intent
 `inventory_check`
@@ -7,21 +7,21 @@
 
 | KEYWORD | DESCRIPTION |
 | ---|--- |
-| EventID | Unique identifier for an event|
-| Price | Final price of the ticket as visible to the user. If the ticket price is discounted, it should be equal to the discounted price as given in the Event JSON. Otherwise, this should be exactly same as ticket-original-price.|
-| Original Price| The actual, non-discounted price of the ticket|
-| Quantity| Quantity of the ticket selected. Must be non-zero.|
-| Timestamp| Timestamp (in milliseconds) representing the start time of the event occurrence for which the ticket was purchased.|
+| EVENTID | Unique identifier for an event|
+| PRICE | Final price of the ticket as visible to the user. If the ticket price is discounted, it should be equal to the discounted price as given in the Event JSON. Otherwise, this should be exactly same as ticket-original-price.|
+| ORIGINALPRICE| The actual, non-discounted price of the ticket|
+| QUANTITY| Quantity of the ticket selected. Must be non-zero.|
+| TIMESTAMP| Timestamp (in milliseconds) representing the start time of the event occurrence for which the ticket was purchased.|
 
 
 ## Payload
 ```
 {
-  	"eventID" : "$EventID",
-        "price" : "$Price",
-        "originalPrice" : "$originalPrice",
-        "quantity" : "$Quantity",
-        "timestamp" : "$Timestamp",
+  	"eventID" : "$EVENTID",
+        "price" : "$PRICE",
+        "originalPrice" : "$ORIGINALPRICE",
+        "quantity" : "$QUANTITY",
+        "timestamp" : "$TIMESTAMP",
 
 }
 ```
