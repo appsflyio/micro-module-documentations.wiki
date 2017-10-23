@@ -31,8 +31,8 @@
 ## Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
-| trip_ID | Cleartrip ID for The trip |
-| voucher_no| Cleartrip voucher number|
+| TRIP_ID | Cleartrip ID for The trip |
+| VOUCHER_NO| Cleartrip voucher number|
 
 ## Response Body
 ```
