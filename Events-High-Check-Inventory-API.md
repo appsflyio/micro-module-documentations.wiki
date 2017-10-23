@@ -9,7 +9,7 @@
 | ---|--- |
 | EVENTID | Unique identifier for an event|
 | PRICE | Final price of the ticket as visible to the user. If the ticket price is discounted, it should be equal to the discounted price as given in the Event JSON. Otherwise, this should be exactly same as ticket-original-price.|
-| ORIGINALPRICE| The actual, non-discounted price of the ticket|
+| ORIGINAL_PRICE| The actual, non-discounted price of the ticket|
 | QUANTITY| Quantity of the ticket selected. Must be non-zero.|
 | TIMESTAMP| Timestamp (in milliseconds) representing the start time of the event occurrence for which the ticket was purchased.|
 
@@ -19,7 +19,7 @@
 {
   	"eventID" : "$EVENTID",
         "price" : "$PRICE",
-        "originalPrice" : "$ORIGINALPRICE",
+        "originalPrice" : "$ORIGINAL_PRICE",
         "quantity" : "$QUANTITY",
         "timestamp" : "$TIMESTAMP",
 
