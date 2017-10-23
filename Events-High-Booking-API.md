@@ -89,3 +89,4 @@ Some error messages, you might get for an invalid search request. The HTTP respo
 | Status | Error message | Description |
 | ---| ---|--- |
 | 400 | Please specify the event id | Event id is missing.|
+| 500 | Internal Server Error |
