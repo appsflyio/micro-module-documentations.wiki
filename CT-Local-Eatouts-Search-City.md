@@ -26,7 +26,8 @@
 ```
 [
 "CITY_NAME": {
-        "cityName": $cityName
+        ttd : $TTD,
+
     },
     ...
 ]
