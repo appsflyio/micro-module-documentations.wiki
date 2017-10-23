@@ -78,8 +78,8 @@
     "eid": "$EID",
     "paymentURL": "$PAYMENT_URL",
     "ticketURL": "$TICKET_URL",
-    "specialFees": {$SPECIAL_FEES},
-    "specialFeesUSD": {$SPECIAL_FEES_USD}
+    "specialFees": $SPECIAL_FEES,
+    "specialFeesUSD": $SPECIAL_FEES_USD
 }
 ```
 
