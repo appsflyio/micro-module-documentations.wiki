@@ -11,8 +11,7 @@
 | Price | Final price of the ticket as visible to the user. If the ticket price is discounted, it should be equal to the discounted price as given in the Event JSON. Otherwise, this should be exactly same as ticket-original-price.|
 | Original Price| The actual, non-discounted price of the ticket|
 | Quantity| Quantity of the ticket selected. Must be non-zero.|
-| Timestamp| Timestamp (in milliseconds) representing the start time of the event occurrence for which the ticket 
- was purchased.|
+| Timestamp| Timestamp (in milliseconds) representing the start time of the event occurrence for which the ticket was purchased.|
 
 
 ## Payload
