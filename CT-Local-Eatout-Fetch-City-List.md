@@ -11,10 +11,8 @@ fetching_cities_list
 ## Response Body
 ```
 [
-    "CITY_NAME": {
-        "ttd": $TTD,
-        "count": $COUNT,
-        "fnb": $FNB
+    {
+        "cityName": $CITYNAME,
     },
     ...
 ]
