@@ -13,13 +13,13 @@ Context Required:Lat and Long, categories.
 | ---|--- |
 | LAT | Latitude value of the location|
 | LONG | Longitude value of the location|
-| CATEGORIES | ???|
+| CATEGORIES | Category name|
 
 ```
 {
     "lat" : "$LAT",
     "long" : "$LONG",
-    "categories" : "$CATEGORIES",
+    "categories" : "All",
      
 }
 ```
