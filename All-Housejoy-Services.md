@@ -14,12 +14,16 @@ Context Required:Lat and Long, categories.
 | LAT | Latitude value of the location|
 | LONG | Longitude value of the location|
 | CATEGORIES | Category name|
+| USERNAME | User's name (optional)|
+| ADDRESS | User's address (optional)|
 
 ```
 {
     "lat" : "$LAT",
     "long" : "$LONG",
     "categories" : "All",
+    "username" : "$USERNAME",
+    "address" : "$ADDRESS",
      
 }
 ```
