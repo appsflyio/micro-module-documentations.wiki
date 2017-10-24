@@ -26,8 +26,9 @@
 ```
 [
 "CITY_NAME": {
-        ttd : $TTD,
-
+        "ttd": $TTD,
+        "count": $COUNT,
+        "fnb": $FNB
     },
     ...
 ]
