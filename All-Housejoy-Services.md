@@ -17,7 +17,7 @@ Context Required:Lat and Long, categories.
 
 ```
 {
-  	"lat" : "$LAT",
+    "lat" : "$LAT",
     "long" : "$LONG",
     "categories" : "$CATEGORIES",
      
