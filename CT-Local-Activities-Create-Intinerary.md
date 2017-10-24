@@ -21,7 +21,7 @@
 ## Payload
 ```
 {
-  "itineraryData":{
+  "$ITINERARYDATA":{
   		 "date":"$DATE",
 		 "activityId":$ACTIVITY_ID,
 		 "pricing":"$PRICING",
