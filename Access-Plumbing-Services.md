@@ -21,7 +21,7 @@ Context Required:Lat and Long, categories
 {
     "lat" : "$LAT",
     "long" : "$LONG",
-    "categories" : "plumbing",
+    "categories" : "Plumbing",
     "username" : "$USERNAME",
     "address" : "$ADDRESS",
      
