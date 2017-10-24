@@ -17,7 +17,7 @@
 ## Payload
 ```
 {
-  "user_details":{
+  "$USER_DETAILS":{
   	 	"title" : "$TITLE",
 		"firstName": "$FIRST_NAME",
 		"lastName" : "$LAST_NAME",
