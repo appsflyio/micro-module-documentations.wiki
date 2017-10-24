@@ -23,7 +23,7 @@ Context Required:Lat and Long, categories
 {
     "lat" : "$LAT",
     "long" : "$LONG",
-    "categories" : "beauty",
+    "categories" : "Beauty",
     "username" : "$USERNAME",
     "address" : "$ADDRESS",
      
