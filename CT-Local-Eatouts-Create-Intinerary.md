@@ -8,7 +8,7 @@
 
 | KEYWORD | DESCRIPTION |
 | ---|--- |
-| ITINERARY_DATA | Object with required itinerary data |
+| ITINERARYDATA | Object with required itinerary data |
 | ITINERARYDATA.DATE | Date of the activity  |
 | ITINERARYDATA.ACTIVITY_ID | Cleartrip ID for the activity |
 | ITINERARYDATA.PRICING | Pricing type (adults / children / units) |
@@ -21,7 +21,7 @@
 ## Payload
 ```
 {
-  "itineraryData":{
+  "$ITINERARYDATA":{
   		 "date":"$DATE",
 		 "activityId":$ACTIVITY_ID,
 		 "pricing":"$PRICING",
