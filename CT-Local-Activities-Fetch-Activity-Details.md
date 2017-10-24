@@ -7,8 +7,8 @@
 
 | KEYWORD | DESCRIPTION |
 | ---|--- |
-| cityId |Cleartrip ID for a City  |
-| variationId | Cleartrip ID for a variant |  
+| CITY_ID | Cleartrip ID for a City  |
+| VARIATION_ID | Cleartrip ID for a variant |  
 
 ## Payload
 ```
@@ -128,7 +128,7 @@
                 "unit": $UNIT,
                 "chd": $CHD
             },
-            "is_unit_type": false,
+            "is_unit_type": $IS_UNIT_TYPE,
             "cancellation": [
                 {
                     "charge_type": "$CHARGE_TYPE",
