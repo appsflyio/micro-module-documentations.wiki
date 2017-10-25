@@ -27,7 +27,7 @@ Context Required:Lat and Long, categories.
     "username" : "$USERNAME",
     "mobile" : "$MOBILE",
     "email" : "$EMAIL",
-    "address" : "$ADDRESS",
+    "address" : "$ADDRESS"
      
 }
 ```
