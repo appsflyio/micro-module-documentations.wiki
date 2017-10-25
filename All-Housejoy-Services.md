@@ -9,13 +9,15 @@ Context Required:Lat and Long, categories.
 
 ## Data Description
 
-| KEYWORD | DESCRIPTION |
+| KEYWORD | DESCRIPTION | OPTIONAL
 | ---|--- |
-| LAT | Latitude value of the location|
-| LONG | Longitude value of the location|
-| CATEGORIES | Category name|
-| USERNAME | User's name (optional)|
-| ADDRESS | User's address (optional)|
+| LAT | Latitude value of the location| No
+| LONG | Longitude value of the location| No
+| CATEGORIES | Category name| No
+| USERNAME | User's name| Yes
+| MOBILE | User's mobile number| Yes
+| EMAIL | User's Email ID| Yes
+| ADDRESS | User's address| Yes
 
 ```
 {
@@ -23,6 +25,8 @@ Context Required:Lat and Long, categories.
     "long" : "$LONG",
     "categories" : "All",
     "username" : "$USERNAME",
+    "mobile" : "$MOBILE",
+    "email" : "$EMAIL",
     "address" : "$ADDRESS",
      
 }
