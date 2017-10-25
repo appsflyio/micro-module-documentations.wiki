@@ -10,7 +10,7 @@ Context Required:Lat and Long, categories.
 ## Data Description
 
 | KEYWORD | DESCRIPTION | OPTIONAL
-| ---|--- |
+| ---|---|--- |
 | LAT | Latitude value of the location| No
 | LONG | Longitude value of the location| No
 | CATEGORIES | Category name| No
