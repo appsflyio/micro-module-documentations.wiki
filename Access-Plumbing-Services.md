@@ -15,7 +15,7 @@ Context Required:Lat and Long, categories
 | LONG | Longitude value of the location| No
 | CATEGORIES | Category name| No
 | USERNAME | User's name| Yes
-| MOBILE | User's mobile number| Yes
+| PHONE | User's phone number| Yes
 | EMAIL | User's Email ID| Yes
 | ADDRESS | User's address| Yes
 
@@ -25,7 +25,7 @@ Context Required:Lat and Long, categories
     "long" : "$LONG",
     "categories" : "Plumbing",
     "username" : "$USERNAME",
-    "mobile" : "$MOBILE",
+    "phone" : "$PHONE",
     "email" : "$EMAIL",
     "address" : "$ADDRESS"
      
