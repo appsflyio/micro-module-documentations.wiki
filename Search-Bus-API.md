@@ -1,19 +1,23 @@
-## 1.1 Fetch Events List
+## 1.2 Search Bus 
 
 ## Intent
-`fetching_events`
+`search_bus`
 
 ## Request Params Description
 
 | KEYWORD | DESCRIPTION |
 | ---|--- |
-| CITY | city name to get list of events|
+| FROM_CITY_ID | Travelyaari ID for from city|
+| TO_CITY_ID | Travelyaari ID for to city|
+| JOURNEYDATE | Date of journey |
 
 
 ## Payload
 ```
 {
-  	"city" : "$CITY"
+     "fromCityId": $FROM_CITY_ID,
+     "toCityId" :$TO_CITY_ID,
+     "journeyDate" : "$JOURNEYDATE"
 }
 ```
 ## Response Params Description
