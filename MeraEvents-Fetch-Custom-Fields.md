@@ -1,7 +1,7 @@
-## 1.1 Fetch Event Details
+## 1.1 Fetch Custom Fields
 
 ## Intent
-`fetch_event_details`
+`fetch_custom_fields`
 
 ## Request Params Description
 
@@ -12,24 +12,27 @@
 ## Payload
 ```
 {
-    "eventId": $eventId
+    orderId = $orderId
   }
 ```
 ## Response Params Description
 
 | KEY | DESCRIPTION |
 | ---|--- |
-| IMAGE| URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or 
+| id | Meraevents Id for an event |
+| ticketName | Name of the ticket |
+| formFields | Custom Fields of a user for an event |
+| customFieldValues  | Custom field Values |
+| messages | Status Messages |
 
 ## Response Body 
 ```
-
+customFields {
+id : $id
+ticketName : $ticketName
+formFields : $formFields
+customFieldValues  : $customFieldValues
+messages : $messages
+}
 ```
 
-## Error messages
-Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
-
-| Status | Error message | Description |
-| ---| ---|--- |
-|400| Please specify the city | city-id is missing.|
-|400| Please specify the collection-id | collection-id is a required field.|
