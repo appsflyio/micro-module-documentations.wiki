@@ -24,85 +24,95 @@
 
 | KEY | DESCRIPTION |
 | ---|--- |
-| EVENTS | Lists of all the events |
-| ID | EventsHigh ID for an event |
-| CITY | Event City |
-| TITLE | Event Title |
-| DESCRIPTION | Event Description |
-| IMG_URL | Primary Event Image URL |
-| UPCOMING_OCCURENCE | List of all upcoming occurrences for the event |
-| UPCOMING_OCCURENCE.OCCURRENCE_ID | EventsHigh ID for an upcoming event |
-| UPCOMING_OCCURENCE.DATE | Date of an upcoming occurrence of the event |
-| UPCOMING_OCCURENCE.START_TIME | Start time an upcoming occurrence of the event |
-| UPCOMING_OCCURENCE.END_TIME | End time an upcoming occurrence of the event |
-| UPCOMING_OCCURENCE.SINGLE_OCCURENCE | Count of single occurrence of the event |
-| UPCOMING_OCCURENCE.TIME_ZONE | Name of the time zone |
-| UPCOMING_OCCURENCE.ENABLE_TICKETING | True or False (True represents ticket can be enable and false represents ticket cannot be enable) |
-| URL | URL gives complete details about the event|
-| CATS | JSON Array of list of categories associated with this event |
-| VENUE | Event Venue JSON Object. Includes venue name, address, latitude, longitude, and city|
-| PRICE | A JSON Array of different pricing tiers for an event |
-| PRICE.ID | EventsHigh ID of one of the occurrence |
-| PRICE.EID | EventsHigh ID of an event |
-| PRICE.NAME | Name of the price tier |
-| PRICE.CURRENCY | Currency of price. Default is INR |
-| PRICE.VALUE | The ticket price value |
-| PRICE.DISCOUNT_PCT | The discount percentage. Default is 0 |
-| PRICE.DISCOUNT_VALUE | If discount_pct>0, this represents the new ticket price value. |
-| PRICE.VALIDITY_START | This price tier is valid from this specified start date |
-| PRICE.VALIDITY_END | This price tier is valid till this specified end date |
-| PRICE.NOTE | A more descriptive note about the price tier. It is mandatory to display the note when available.|
-| PRICE.CAPACITY | Total capacity for this price tier. 0 means capacity is unbounded. Note: capacity does not mean remaining inventory, it means total capacity available |
-| PRICE.IS_MULTI | Ignore this field |
-| PRICE.IS_INDIVIDUAL | Ignore this field |
-| PRICE.DATE | The next upcoming date when this price tier is applicable  |
-| PRICE.TIME | The next upcoming time when this price tier is applicable |
-| PRICE.ALL_OCCURRENCE | The total occurrences for this event for which this price tier is applicable. Same as price.occurrences.size() |
-| PRICE.TIME | The next upcoming time when this price tier is applicable |
-| PRICE.OCCURRENCES | List of all date/time occurrences of this event for which this price tier is applicable. |
-| BOOKING_URL | Ticketing end point for this event for users to buy tickets |
-| BOOKING_ENQUIRY_URL | Any Booking related enquiry for this event for users to buy tickets |
-
+| NON_REFUNDABLE | True or False (True represents ticket amount is non refundable)|
+| COMPANY_ID | Travelyaari ID for the bus company |
+| ROUTE_BUS_ID | Travelyaari ID for the bus |
+| BUS_TYPE | Type of the bus |
+| BUS_TYPE.AXLE | Type of the axle |
+| BUS_TYPE.AXEL | Type of the axel  |
+| BUS_TYPE.IS_AC | True or false ( True represents AC bus ) |
+| BUS_TYPE.MAKE | Make type of the bus |
+| BUS_TYPE.AXEL | Type of the axel  |
+| PICKUPS | Object gives the information of about the pickups |
+| PICKUPS.PICKUP_TIME | Time of the pickup |
+| PICKUPS.PICKUP_AREA | Area/Location of the pickup |
+| PICKUPS.PICKUP_NAME | Name of the pickup place |
+| PICKUPS.PICKUP_CODE | Unique code for the pickup place |
+| DROPOFFS | Object gives the information of about the dropoffs |
+| DROPOFFS.DROP_OFF_NAME | Name of the destination |
+| DROPOFFS.DROP_OFF_TIME | Time to reach destination |
+| DROPOFFS.DROP_OFF_CODE | Code of destination |
+| AMENITIES | Array of available code of the amenities which will be mapped with amenities given |
+| BUS_STATUS | Object with seats available , base fare etc   |
+| BUS_STATUS.AVAILABILITY | Available seats in the bus |
+| BUS_STATUS.BASE_FARES | Array of bus fares |
+| BUS_STATUS.BASE_FARES | Array of bus fares |
+| BUS_STATUS.BASE_FARES | Array of bus fares |
+| BUS_STATUS.BASE_FARES | Array of bus fares |
+| BUS_STATUS.BASE_FARES | Array of bus fares |
 
 ## Response Body 
 ```
 {
-  [
-    "id": "$ID",
-      "city": "$CITY",
-      "title": "$TITLE",
-      "description": "$DESCRIPTION",
-      "img_url": "$IMG_URL",
-      "upcoming_occurrences": [
-      {
-        "occurrence_id": $OCCURRENCE_ID,
-        "date": "$DATE",
-        "start_time": "$START_TIME",
-        "end_time": "$END_TIME",
-        "end_date": "$END_DATE",
-        "single_occurrence": $SINGLE_OCCURANCE,
-        "timezone": "$TIMEZONE",
-        "enable_ticketing": $ENABLE_TICKETING
-      },
-     ...
-     ],
-     "url":"$URL",
-     "cats": [
-      "$CATS",
-      ...  
-    ],
-    "venue": {
-      "name": "$NAME",
-      "address": "$ADDRESS",
-      "lat": $LATITUDE,
-      "lon": $LONGITUDE,
-      "city": "$CITY"
-    },
-    "price": [
-                {
-                    "id": $ID,
-                    "eid": "$EID",
-                    "name": "$NAME",
-                    "currency": "$CURRENCY",
-                    "value": $VALUE,
-                    "discount_pct": 
+        "buses": [
+            {
+                "NonRefundable": $NON_REFUNDABLE,
+                "MTicket": true,
+                "CompanyId": $COMPANY_ID,
+                "ProvCompId": $PROV_COMP_ID,
+                "ProvId": $PROV_ID,
+                "RouteBusId": $ROUTE_BUS_ID,
+                "BusType": {
+                    "IsAC": "$IS_AC",
+                    "Seating": "$SEATING",
+                    "Make": "$MAKE",
+                    "Axle": "$AXLE",
+                    "Axel": "$AXEL"
+                },
+                "Pickups": [
+                    {
+                        "PickupTime": "$PICKUP_TIME",
+                        "PickupArea": "$PICKUP_AREA",
+                        "PickupName": "$PICKUP_NAME",
+                        "PickupCode": "$PICKUP_CODE"
+                    }...,               
+                ],
+                "Dropoffs": [
+                    {
+                        "DropoffTime": "$DROP_OFF_TIME",
+                        "DropoffName": "$DROP_OFF_NAME",
+                        "DropoffCode": "$DROP_OFF_CODE"
+                    } ...,
+                ],
+                "Canc": [
+                    {
+                        "Amt": 0,
+                        "Pct": 100,
+                        "Mins": 0
+                    }
+                ],
+                "Amenities": [$AMENITIES],
+                "BusStatus": {
+                    "Availability": $AVAILABILITY,
+                    "RouteBusId": $ROUTE_BUS_ID,
+                    "BaseFares": [$BASE_FARES],
+                    "TotalTax": $TOTAL_MAX
+                },
+                "DisplayBusType": "$DISPLAY_BUS_TYPE",
+                "Visibility": true,
+                "CommPct": 10,
+                "DiscountAmt": $DISCOUNT_AMT,
+                "CompanySuffix": "$COMPANY_SUFFIX",
+                "ToName": "$TO_NAME",
+                "FromName": "$FROM_NAME",
+                "ChartCode": "$CHART_CODE",
+                "Duration": "$DURATION",
+                "BusLabel": "$BUS_LABEL",
+                "CompanyName": "$COMPANY_NAME",
+                "ArrTime": "$ARRIVAL_TIME",
+                "DeptTime": "$DEPARTURE_TIME",
+                "TripId": "$TRIP_ID"
+            }
+        ],
+        "amenities": [$AMENITIES]
+    }
