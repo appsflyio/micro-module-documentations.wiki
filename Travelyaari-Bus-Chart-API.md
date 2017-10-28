@@ -77,7 +77,96 @@
 | CHART_LAYOUT.INFO.LOWER | Object gives the maximum number of columns and rows in the lower deck |
 | CHART_LAYOUT.INFO.LAYOUT_NAME | Name of the layout name |
 | CHART_LAYOUT.LAYOUT | Object containing the lower and upper deck information |
-| CHART_LAYOUT.LAYOUT.LOWER | Object which has all the informati
+| CHART_LAYOUT.LAYOUT.LOWER | Object which has all the information about the lower deck |
+| CHART_LAYOUT.LAYOUT.LOWER.SEQ_NO | Sequence number of the lower deck seat |
+| CHART_LAYOUT.LAYOUT.LOWER.ROW | Row of the lower deck  |
+| CHART_LAYOUT.LAYOUT.LOWER.COL | Column of the lower deck |
+| CHART_LAYOUT.LAYOUT.LOWER.WIDTH | Width of the lower deck |
+| CHART_LAYOUT.LAYOUT.LOWER.HEIGHT | Height of the lower deck |
+| CHART_LAYOUT.LAYOUT.LOWER.SEAT_TYPE | Type of the seat. Seat Type can be 1.Seating 2.Sleeper 3.Semi Sleeper |
+| CHART_LAYOUT.LAYOUT.UPPER | Object which has all the information about the upper deck |
+| CHART_LAYOUT.LAYOUT.UPPER.SEQ_NO | Sequence number of the lower deck seat |
+| CHART_LAYOUT.LAYOUT.UPPER.ROW | Row of the lower deck  |
+| CHART_LAYOUT.LAYOUT.UPPER.COL | Column of the lower deck |
+| CHART_LAYOUT.LAYOUT.UPPER.WIDTH | Width of the lower deck |
+| CHART_LAYOUT.LAYOUT.UPPER.HEIGHT | Height of the lower deck |
+| CHART_LAYOUT.LAYOUT.UPPER.SEAT_TYPE | Type of the seat. Seat Type can be 1.Seating 2.Sleeper 3.Semi Sleeper |
+| CHART_SEATS | Contains all seat_no of the Layout. ChartSeats is an array. A seat’s seat_no which is string, can be get using seq_no like this seat_no = ChartLayout.ChartSeats[seq_no] |
+| SEAT_STATUS.STATUS | Status of the seats it can be 
+0: Not Available 
+1: Available for all
+2: Available only for male
+3: Available only for female
+-2: Booked by male
+-3: Booked by female|
+
+
+
+  "chartSeats": {
+      "Seats": [
+        $SEATS...,
+      ]
+    },
+    "seatsStatus": {
+      "Status": [
+         $SEAT_STATUS...,
+      ],
+      "Fares": [
+        [
+          $TOTAL_FARE,
+          $BASE_FARE,
+          0,
+          0,
+          0,
+          0
+        ]...,
+      ],
+      "UniqFares": [
+        $UNIQ_FARES
+      ],
+      "profiler": "$PROFILWR"
+    },
+    "pickups": [
+      {
+        "Contact": "$CONTACT",
+        "Landmark": "$LANDMARK",
+        "Address": "$ADDRESS",
+        "PickupTime": "$PICKUP_TIME",
+        "PickupArea": "$PICKUP_AREA",
+        "PickupName": "$PICKUP_NAME",
+        "PickupCode": "$PICKUP_CODE"
+      }...,
+    ],
+    "dropoffs": [
+      {
+        "Contact": "$CONTACT",
+        "Landmark": "$LANDMARK",
+        "Address": "$ADDRESS",
+        "DropoffTime": "$DROPOFF_TIME",
+        "DropoffArea": "$DROPOFF_AREA",
+        "DropoffName": "$DROPOFF_NAME",
+        "DropoffCode": "$DROPOFF_CODE"
+      }
+    ],
+    "availSeats": {
+      "Upper": $UPPER,
+      "Lower": $LOWER
+    }
+  }
+]
+
+
+
+ contains all seat_no of the Layout. ChartSeats is an array. A seat’s seat_no which is string, can be get using seq_no like this
+
+
+
+| CHART_LAYOUT.LAYOUT.UPPER | Object which has all the information about the upper deck |
+
+
+
+
+
 [
   {
     "chartLayout": {
@@ -122,362 +211,53 @@
     },
     "chartSeats": {
       "Seats": [
-        "L22",
-        "L3",
-        "L4",
-        "L24",
-        "L7",
-        "L8",
-        "L26",
-        "L11",
-        "L12",
-        "L28",
-        "L15",
-        "L16",
-        "L30",
-        "L19",
-        "L20",
-        "U21",
-        "U1",
-        "U2",
-        "U23",
-        "U5",
-        "U6",
-        "U25",
-        "U9",
-        "U10",
-        "U27",
-        "U13",
-        "U14",
-        "U29",
-        "U17",
-        "U18"
+        $SEATS...,
       ]
     },
     "seatsStatus": {
       "Status": [
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        0,
-        1,
-        1,
-        0,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        0,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1
+         $SEAT_STATUS...,
       ],
       "Fares": [
         [
-          620,
-          620,
+          $TOTAL_FARE,
+          $BASE_FARE,
           0,
           0,
           0,
           0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          620,
-          620,
-          0,
-          0,
-          0,
-          0
-        ]
+        ]...,
       ],
       "UniqFares": [
-        620
+        $UNIQ_FARES
       ],
-      "profiler": "1683"
+      "profiler": "$PROFILWR"
     },
     "pickups": [
       {
-        "Contact": "080-25525699,25526055",
-        "Landmark": "Opp Mas Residency, Hosur Main Road",
-        "Address": "Madiwala,Koramangala,Bangalore.",
-        "PickupTime": "2017-10-31 21:30:00",
-        "PickupArea": "",
-        "PickupName": "MADIWALA(KPN)",
-        "PickupCode": "9"
-      },
-      {
-        "Contact": "08025252748",
-        "Landmark": "Near R.T.O Office,Opp canara Bank,",
-        "Address": "No 33/2 33 PKN Building 1 STG,Bangalore.",
-        "PickupTime": "2017-10-31 21:45:00",
-        "PickupArea": "",
-        "PickupName": "INDIRA NAGAR(KPN)",
-        "PickupCode": "12"
-      },
-      {
-        "Contact": "080-42085298 , 9343349199",
-        "Landmark": "Opp Wipro& Oxford college,Near shell Petrol bunk",
-        "Address": "No 54,64,Garecababi talai,Bangalore.",
-        "PickupTime": "2017-10-31 22:15:00",
-        "PickupArea": "",
-        "PickupName": "BOMMANAHALLI(KPN)",
-        "PickupCode": "10"
-      },
-      {
-        "Contact": "080-42150124,9148903539",
-        "Landmark": "Mangutha timper building",
-        "Address": "First cross,Vidya Nager,Opp SKF,Hosur main road",
-        "PickupTime": "2017-10-31 22:30:00",
-        "PickupArea": "",
-        "PickupName": "BOMMACHANDRA(KPN)",
-        "PickupCode": "244"
-      }
+        "Contact": "$CONTACT",
+        "Landmark": "$LANDMARK",
+        "Address": "$ADDRESS",
+        "PickupTime": "$PICKUP_TIME",
+        "PickupArea": "$PICKUP_AREA",
+        "PickupName": "$PICKUP_NAME",
+        "PickupCode": "$PICKUP_CODE"
+      }...,
     ],
     "dropoffs": [
-      
+      {
+        "Contact": "$CONTACT",
+        "Landmark": "$LANDMARK",
+        "Address": "$ADDRESS",
+        "DropoffTime": "$DROPOFF_TIME",
+        "DropoffArea": "$DROPOFF_AREA",
+        "DropoffName": "$DROPOFF_NAME",
+        "DropoffCode": "$DROPOFF_CODE"
+      }
     ],
     "availSeats": {
-      "Upper": 14,
-      "Lower": 9
+      "Upper": $UPPER,
+      "Lower": $LOWER
     }
   }
 ]
