@@ -53,7 +53,7 @@
 | tags | tags for search  |
 | bookMarked | Bookmarked value |
 | location | Location of an event |
-| availableTickets | Available Tickets value |
+| availableTickets | Array containing Available Tickets  |
 
 ## Response Body 
 ```
