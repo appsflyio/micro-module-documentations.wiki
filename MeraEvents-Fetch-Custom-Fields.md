@@ -7,13 +7,13 @@
 
 | KEYWORD | DESCRIPTION |
 | ---|--- |
-| eventId | MeraEvents ID for a event  |   
+| orderId | MeraEvents ID for an order  |   
 
 ## Payload
 ```
 {
     orderId = $orderId
-  }
+}
 ```
 ## Response Params Description
 
