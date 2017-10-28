@@ -129,8 +129,8 @@
 ## Error messages
 Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
 
-|Status| Error message | Description |
-|---| ---|--- |
+| Status | Error message | Description |
+| --- | --- |--- |
 | 400 | fromId is missing | From Id is not passed in the request |
 | 400 | toId is missing |  To Id is not passed in the request |
 | 400 | journeyDate is missing | JourneyDate is not passed in the request |
