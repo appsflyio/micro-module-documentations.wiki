@@ -1,7 +1,7 @@
 ## 1.1 Fetch City List
 
 ## Intent
-`fetching_cities`
+`fetching_cities_list`
 
 ## Request Params Description
 
