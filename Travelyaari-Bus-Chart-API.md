@@ -7,35 +7,35 @@
 
 | KEYWORD | DESCRIPTION |
 | ---|--- |
-| FROMCITYID | pick-up city name|
-| TOCITYID | destination city name|
-| JOURNEYDATE | date of the journey|
-| ROUTEBUSID | route Id of bus|
+| FROM_CITY_ID | pick-up city name|
+| TO_CITY_ID | destination city name|
+| JOURNEY_DATE | date of the journey|
+| ROUTE_BUS_ID | route Id of bus|
 
 ## Payload
 ```
 {
-  	"fromCityId" : "$FROMCITYID",
-        "toCityId" : "$TOCITYID",
-        "journeyDate" : "$JOURNEYDATE",
-        "routeBusId" : "$ROUTEBUSID",
+  	"fromCityId" : "$FROM_CITY_ID",
+        "toCityId" : "$TO_CITY_ID",
+        "journeyDate" : "$JOURNEY_DATE",
+        "routeBusId" : "$ROUTE_BUS_ID",
 }
 ```
 ## Response Params Description
 
 | KEY | DESCRIPTION |
 | ---|--- |
-| EVENTS | Lists of all the events |
-| ID | EventsHigh ID for an event |
-| CITY | Event City |
-| TITLE | Event Title |
-| DESCRIPTION | Event Description |
-| IMG_URL | Primary Event Image URL |
-| UPCOMING_OCCURENCE | List of all upcoming occurrences for the event |
-| UPCOMING_OCCURENCE.OCCURRENCE_ID | EventsHigh ID for an upcoming event |
-| UPCOMING_OCCURENCE.DATE | Date of an upcoming occurrence of the event |
-| UPCOMING_OCCURENCE.START_TIME | Start time an upcoming occurrence of the event |
-| UPCOMING_OCCURENCE.END_TIME | End time an upcoming occurrence of the event |
+| CHART_LAYOUT | Object which the information about the layout of the seats available |
+| CHART_LAYOUT.INFO | Object gives the information about the total count of the seats and layout|
+| CHART_LAYOUT.INFO.TOTAL_SEMI_SLEEPER | Total number of the semi sleeper seats |
+| CHART_LAYOUT.INFO.TOTAL_SLEEPER | Total number of the sleeper seats |
+| CHART_LAYOUT.INFO.TOTAL_SEATER | Total number of the seaters |
+| CHART_LAYOUT.INFO.TOTAL_SEATES  | Total number of the seates |
+| CHART_LAYOUT.INFO.DECKS | Total number of decks available |
+| CHART_LAYOUT.INFO.LOWER | Object gives the maximum number of columns and rows in the lower deck |
+| CHART_LAYOUT.INFO.LAYOUT_NAME | Name of the layout name |
+| CHART_LAYOUT.LAYOUT | Object containing the lower and upper deck information |
+| CHART_LAYOUT.LAYOUT.LOWER | Object which has all the information about lower deck seats available |
 | UPCOMING_OCCURENCE.SINGLE_OCCURENCE | Count of single occurrence of the event |
 | UPCOMING_OCCURENCE.TIME_ZONE | Name of the time zone |
 | UPCOMING_OCCURENCE.ENABLE_TICKETING | True or False (True represents ticket can be enable and false represents ticket cannot be enable) |
@@ -67,94 +67,420 @@
 
 ## Response Body 
 ```
-{
-  [
-    "id": "$ID",
-      "city": "$CITY",
-      "title": "$TITLE",
-      "description": "$DESCRIPTION",
-      "img_url": "$IMG_URL",
-      "upcoming_occurrences": [
-      {
-        "occurrence_id": $OCCURRENCE_ID,
-        "date": "$DATE",
-        "start_time": "$START_TIME",
-        "end_time": "$END_TIME",
-        "end_date": "$END_DATE",
-        "single_occurrence": $SINGLE_OCCURANCE,
-        "timezone": "$TIMEZONE",
-        "enable_ticketing": $ENABLE_TICKETING
+| CHART_LAYOUT | Object which the information about the layout of the seats available |
+| CHART_LAYOUT.INFO | Object gives the information about the total count of the seats and layout|
+| CHART_LAYOUT.INFO.TOTAL_SEMI_SLEEPER | Total number of the semi sleeper seats |
+| CHART_LAYOUT.INFO.TOTAL_SLEEPER | Total number of the sleeper seats |
+| CHART_LAYOUT.INFO.TOTAL_SEATER | Total number of the seaters |
+| CHART_LAYOUT.INFO.TOTAL_SEATES  | Total number of the seates |
+| CHART_LAYOUT.INFO.DECKS | Total number of decks available |
+| CHART_LAYOUT.INFO.LOWER | Object gives the maximum number of columns and rows in the lower deck |
+| CHART_LAYOUT.INFO.LAYOUT_NAME | Name of the layout name |
+| CHART_LAYOUT.LAYOUT | Object containing the lower and upper deck information |
+| CHART_LAYOUT.LAYOUT.LOWER | Object which has all the informati
+[
+  {
+    "chartLayout": {
+      "Info": {
+        "TotalSleeper": $TOTAL_SLEEPER ,
+        "TotalSemiSleeper": $TOTAL_SEMI_SLEEPER
+        "TotalSeater": $TOTAL_SEATER,
+        "TotalSeats": $TOTAL_SEATES,
+        "Decks": $DECKS,
+        "Lower": {
+          "MaxRows": $MAX_ROWS,
+          "MaxCols": $MAX_COLUMNS
+        },
+        "Upper": {
+          "MaxRows": $MAX_ROWS,
+          "MaxCols": $MAX_COLUMNS
+        },
+        "LayoutName": "$LAYOUT_NAME"
       },
-     ...
-     ],
-     "url":"$URL",
-     "cats": [
-      "$CATS",
-      ...  
-    ],
-    "venue": {
-      "name": "$NAME",
-      "address": "$ADDRESS",
-      "lat": $LATITUDE,
-      "lon": $LONGITUDE,
-      "city": "$CITY"
-    },
-    "price": [
-                {
-                    "id": $ID,
-                    "eid": "$EID",
-                    "name": "$NAME",
-                    "currency": "$CURRENCY",
-                    "value": $VALUE,
-                    "discount_pct": $DISCOUNT_PCT,
-                    "discount_value": $DISCOUNT_VALUE,
-                    "validity_start": $VALIDITY_START,
-                    "validity_end": $VALIDITY_END,
-                    "note": "$NOTE",
-                    "capacity": $CAPACITY,
-                    "min_quantity": $MIN_QUANTITY,
-                    "is_multi": $IN_MULTI,
-                    "is_individual": $IS_INDIVIDUAL,
-                    "date": "$DATE",
-                    "time": "$TIME",
-                    "all_occurrences": $ALL_OCCURRENCES,
-                    "rank": $RANK,
-                    "occurrence_id": $OCCURRENCE_ID,
-                    "end_date": "$END_DATE",
-                    "end_time": "$END_TIME",
-                    "donation_ticket": $DONATION_TICKET,
-                    "extra_data": {},
-                    "group_id": "$GROUP_ID",
-                    "group_name": "$GROUP_NAME",
-                    "group_note": "$GROUP_NOTE",
-                    "group_icon": "$GROUP_ICON",
-                    "is_valid": "$IS_VALID",
-                    "tax": {
-                        "taxes": []
-                    },
-                    "occurrences": [
-                        {
-                            "date": "$DATE",
-                            "time": "$TIME",
-                            "end_date": "$END_DATE",
-                            "end_time": "$END_TIME",
-                            "occurrence_id": $OCCURRENCE_ID,
-                            "group_id": "$GROUP_ID",
-                            "is_valid": "$IS_VALID",
-                            "id": $ID
-                        }, 
-                      ...
-                     ]
-                  "convenience_fees": $CONVENIENCE_FEES,
-                    "cgst": $CGST,
-                    "sgst": $SGST
-                 }
-            "booking_url": "$BOOKING_URL",
-            "booking_enquiry_url": "$BOOKING_ENQUIRY_URL""
+      "Layout": {
+        "Lower": [
+          [
+            $SEQ_NO,
+            $ROW,
+            $COL,
+            $WIDTH,
+            $HEIGHT,
+            $SEAT_TYPE
+          ] ...,
         ],
-       ...
-   }
-
+        "Upper": [
+          [
+            $SEQ_NO,
+            $ROW,
+            $COL,
+            $WIDTH,
+            $HEIGHT,
+            $SEAT_TYPE
+          ]..,
+        ]
+      }
+    },
+    "chartSeats": {
+      "Seats": [
+        "L22",
+        "L3",
+        "L4",
+        "L24",
+        "L7",
+        "L8",
+        "L26",
+        "L11",
+        "L12",
+        "L28",
+        "L15",
+        "L16",
+        "L30",
+        "L19",
+        "L20",
+        "U21",
+        "U1",
+        "U2",
+        "U23",
+        "U5",
+        "U6",
+        "U25",
+        "U9",
+        "U10",
+        "U27",
+        "U13",
+        "U14",
+        "U29",
+        "U17",
+        "U18"
+      ]
+    },
+    "seatsStatus": {
+      "Status": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "Fares": [
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          620,
+          620,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "UniqFares": [
+        620
+      ],
+      "profiler": "1683"
+    },
+    "pickups": [
+      {
+        "Contact": "080-25525699,25526055",
+        "Landmark": "Opp Mas Residency, Hosur Main Road",
+        "Address": "Madiwala,Koramangala,Bangalore.",
+        "PickupTime": "2017-10-31 21:30:00",
+        "PickupArea": "",
+        "PickupName": "MADIWALA(KPN)",
+        "PickupCode": "9"
+      },
+      {
+        "Contact": "08025252748",
+        "Landmark": "Near R.T.O Office,Opp canara Bank,",
+        "Address": "No 33/2 33 PKN Building 1 STG,Bangalore.",
+        "PickupTime": "2017-10-31 21:45:00",
+        "PickupArea": "",
+        "PickupName": "INDIRA NAGAR(KPN)",
+        "PickupCode": "12"
+      },
+      {
+        "Contact": "080-42085298 , 9343349199",
+        "Landmark": "Opp Wipro& Oxford college,Near shell Petrol bunk",
+        "Address": "No 54,64,Garecababi talai,Bangalore.",
+        "PickupTime": "2017-10-31 22:15:00",
+        "PickupArea": "",
+        "PickupName": "BOMMANAHALLI(KPN)",
+        "PickupCode": "10"
+      },
+      {
+        "Contact": "080-42150124,9148903539",
+        "Landmark": "Mangutha timper building",
+        "Address": "First cross,Vidya Nager,Opp SKF,Hosur main road",
+        "PickupTime": "2017-10-31 22:30:00",
+        "PickupArea": "",
+        "PickupName": "BOMMACHANDRA(KPN)",
+        "PickupCode": "244"
+      }
+    ],
+    "dropoffs": [
+      
+    ],
+    "availSeats": {
+      "Upper": 14,
+      "Lower": 9
+    }
+  }
+]
 ```
 
 ## Error messages
