@@ -46,10 +46,19 @@
 | BUS_STATUS | Object with seats available , base fare etc   |
 | BUS_STATUS.AVAILABILITY | Available seats in the bus |
 | BUS_STATUS.BASE_FARES | Array of bus fares |
-| BUS_STATUS.BASE_FARES | Array of bus fares |
-| BUS_STATUS.BASE_FARES | Array of bus fares |
-| BUS_STATUS.BASE_FARES | Array of bus fares |
-| BUS_STATUS.BASE_FARES | Array of bus fares |
+| DISPLAY_BUS_TYPE | Type of the bus (Ex: seater, AC etc)|
+| DISCOUNT_AMT | Amount could be dicountable | 
+| COMPANY_SUFFIX | Short name of the bus company  |
+| TO_NAME | Destination |
+| FROM_NAME | Origin  |
+| TO_NAME | Destination |
+| CHART_CODE | Chart code of the destination | 
+| DURATION | Duration of the journey |
+| BUS_LABEL | Label of the bus|
+| COMPANY_NAME | Name of the bus company |
+| ARRIVAL_TIME | Arrival time of the bus to the destination |
+| DEPARTURE_TIME | Departure time of the from the origin |
+| TRIP_ID | Travelyaari ID for the trip |
 
 ## Response Body 
 ```
@@ -116,3 +125,5 @@
         ],
         "amenities": [$AMENITIES]
     }
+
+
