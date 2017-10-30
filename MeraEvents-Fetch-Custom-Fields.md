@@ -1,4 +1,4 @@
-## 1.1 Fetch Custom Fields
+## 1.4 Fetch Custom Fields
 
 ## Intent
 `fetch_custom_fields`
