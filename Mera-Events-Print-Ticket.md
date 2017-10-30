@@ -1,7 +1,7 @@
-## 1.1 Print Pass
+## 1.1 Print ticket
 
 ## Intent
-`print_pass`
+`print_ticket`
 
 ## Request Params Description
 
