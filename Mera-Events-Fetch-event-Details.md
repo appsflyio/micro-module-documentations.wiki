@@ -1,7 +1,7 @@
 ## 1.1 Fetch Event Details
 
 ## Intent
-`event_details`
+`fetch_event_details`
 
 ## Request Params Description
 
