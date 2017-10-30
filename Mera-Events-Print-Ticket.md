@@ -1,4 +1,4 @@
-## 1.1 Print ticket
+## 1.6 Print ticket
 
 ## Intent
 `print_ticket`
