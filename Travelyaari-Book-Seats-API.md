@@ -4,7 +4,6 @@
 `book_seats`
 
 ## Request Params Description
-
 | KEYWORD | DESCRIPTION |
 | ---|--- |
 | HOLD_ID | Travel yaari ID for holding seats|
@@ -14,7 +13,7 @@
 {
   "HoldId": $HOLD_ID
 }
-
+```
 ## Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
