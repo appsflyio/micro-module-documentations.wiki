@@ -4,7 +4,6 @@
 `book_seats`
 ​
 ## Request Params Description
-​
 | KEYWORD | DESCRIPTION |
 | ---|--- |
 | HOLD_ID | Hold id of booking|
