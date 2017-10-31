@@ -1,6 +1,6 @@
 ## 1.6 Booking Seats
 ## Intent
-`book_seats`
+  `book_seats`
 ​
 ## Request Params Description
 | KEYWORD | DESCRIPTION |
