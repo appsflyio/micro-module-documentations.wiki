@@ -1,5 +1,4 @@
 ## 1.6 Booking Seats
-​
 ## Intent
 `book_seats`
 ​
@@ -35,7 +34,6 @@
 ​
 ## Error messages
 Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
-​
 | Status | Error message | Description |
 | ---| ---|--- |
-| 400| holdId | Hold Id is missing.|
+| 400 | holdId | Hold Id is missing.|
