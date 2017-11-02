@@ -11,14 +11,14 @@ Context Required:Lat and Long, categories
 
 ## Data Description
 
-| KEYWORD | DESCRIPTION | MANDATORY
+| KEYWORD | DESCRIPTION | MANDATORY | TYPE
 | ---|---|--- |
-| LAT | Latitude value of the location| Yes
-| LONG | Longitude value of the location| Yes
-| USERNAME | User's name| No
-| PHONE | User's phone number| No
-| EMAIL | User's Email ID| No
-| ADDRESS | User's address| No
+| LAT | Latitude value of the location| Yes | String
+| LONG | Longitude value of the location| Yes | String
+| USERNAME | User's name| No | String
+| PHONE | User's phone number| No | String
+| EMAIL | User's Email ID| No | String
+| ADDRESS | User's address| No | String
 
 ```
 {
