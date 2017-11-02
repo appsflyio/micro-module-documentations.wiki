@@ -12,7 +12,7 @@ Context Required:Lat and Long, categories
 ## Data Description
 
 | KEYWORD | DESCRIPTION | MANDATORY | TYPE
-| ---|---|--- |
+| ---|---|---|--- |
 | LAT | Latitude value of the location| Yes | String
 | LONG | Longitude value of the location| Yes | String
 | USERNAME | User's name| No | String
