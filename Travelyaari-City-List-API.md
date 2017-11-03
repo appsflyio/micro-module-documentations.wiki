@@ -13,14 +13,17 @@ None
 | ---|--- |
 | CITYID | City Id for a city |
 | CITY | City name |
+| STATE | State name |
+
 
 
 ## Response Body 
 ```
 [
   {
-    "cityId": "$CITYID",
-    "city": "$CITY"
+    "CityId": "$CITYID",
+    "City": "$CITY",
+    "State": "$STATE"
   }
 ]
 
