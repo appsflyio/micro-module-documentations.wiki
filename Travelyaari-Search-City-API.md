@@ -7,7 +7,7 @@
 
 | KEYWORD | DESCRIPTION |
 | ---|--- |
-| FROM_CITY_ID | pick-up city name|
+| CITY_NAME | city name to search|
 
 ## Response Params Description
 
@@ -16,8 +16,6 @@
 | CITYID | City Id for a city |
 | CITY | City name |
 | STATE | State name |
-
-
 
 ## Response Body 
 ```
