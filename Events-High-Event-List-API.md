@@ -32,39 +32,17 @@
 | VENUE_NAME | Venue name of the event |
 | VENUE_ADDRESS | Venue address of the event |
 | LATITUDE | Latitude of the location |
-| LATITUDE | Latitude of the location |
-
-
-
-
-
-
+| LONGITUDE | Longitude of the location |
 | PRICE | A JSON Array of different pricing tiers for an event |
-| PRICE.ID | EventsHigh ID of one of the occurrence |
-| PRICE.EID | EventsHigh ID of an event |
-| PRICE.NAME | Name of the price tier |
-| PRICE.CURRENCY | Currency of price. Default is INR |
-| PRICE.VALUE | The ticket price value |
-| PRICE.DISCOUNT_PCT | The discount percentage. Default is 0 |
-| PRICE.DISCOUNT_VALUE | If discount_pct>0, this represents the new ticket price value. |
-| PRICE.VALIDITY_START | This price tier is valid from this specified start date |
-| PRICE.VALIDITY_END | This price tier is valid till this specified end date |
-| PRICE.NOTE | A more descriptive note about the price tier. It is mandatory to display the note when available.|
-| PRICE.CAPACITY | Total capacity for this price tier. 0 means capacity is unbounded. Note: capacity does not mean remaining inventory, it means total capacity available |
-| PRICE.IS_MULTI | Ignore this field |
-| PRICE.IS_INDIVIDUAL | Ignore this field |
-| PRICE.DATE | The next upcoming date when this price tier is applicable  |
-| PRICE.TIME | The next upcoming time when this price tier is applicable |
-| PRICE.ALL_OCCURRENCE | The total occurrences for this event for which this price tier is applicable. Same as price.occurrences.size() |
-| PRICE.TIME | The next upcoming time when this price tier is applicable |
-| PRICE.OCCURRENCES | List of all date/time occurrences of this event for which this price tier is applicable. |
-| BOOKING_URL | Ticketing end point for this event for users to buy tickets |
-| BOOKING_ENQUIRY_URL | Any Booking related enquiry for this event for users to buy tickets |
+| PRICE.TICKET_ID| EventsHigh ID of an event |
+| PRICE.TICKET_TYPE | Name of the price tier |
+| PRICE.TICKET_PRICE | The ticket price value |
+| PRICE.DISCOUNTED_PRICE | If discount_pct>0, this represents the new ticket price value. |
+ enquiry for this event for users to buy tickets |
 
 
 ## Response Body 
 ```
-
  {
         "event_id": "$EVENT_ID",
         "city" : "$CITY"
@@ -81,7 +59,7 @@
         "venueName": "$VENUU_NAME",
         "venueAddress": "$VENUE_ADDRESS",
         "latitude": $LATITUDE,
-        "longitude": $LON,
+        "longitude": $LONGITUDE,
         "prices": [
             {
                 "ticket_id": $TICKET_ID,
