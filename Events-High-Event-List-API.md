@@ -20,23 +20,25 @@
 
 | KEY | DESCRIPTION |
 | ---|--- |
-| EVENTS | Lists of all the events |
-| ID | EventsHigh ID for an event |
+| EVENT_ID | EventsHigh ID for an event |
 | CITY | Event City |
 | TITLE | Event Title |
-| DESCRIPTION | Event Description |
-| IMG_URL | Primary Event Image URL |
+| BANNER_IMAGE | Primary Event Image URL |
+| EVENT_URL | URL gives complete details about the event|
 | UPCOMING_OCCURENCE | List of all upcoming occurrences for the event |
-| UPCOMING_OCCURENCE.OCCURRENCE_ID | EventsHigh ID for an upcoming event |
-| UPCOMING_OCCURENCE.DATE | Date of an upcoming occurrence of the event |
-| UPCOMING_OCCURENCE.START_TIME | Start time an upcoming occurrence of the event |
-| UPCOMING_OCCURENCE.END_TIME | End time an upcoming occurrence of the event |
-| UPCOMING_OCCURENCE.SINGLE_OCCURENCE | Count of single occurrence of the event |
+| UPCOMING_OCCURENCE.START_DATE | Start date of an upcoming occurrence of the event with time|
+| UPCOMING_OCCURENCE.END_DATE | End date an upcoming occurrence of the event with time |
 | UPCOMING_OCCURENCE.TIME_ZONE | Name of the time zone |
-| UPCOMING_OCCURENCE.ENABLE_TICKETING | True or False (True represents ticket can be enable and false represents ticket cannot be enable) |
-| URL | URL gives complete details about the event|
-| CATS | JSON Array of list of categories associated with this event |
-| VENUE | Event Venue JSON Object. Includes venue name, address, latitude, longitude, and city|
+| VENUE_NAME | Venue name of the event |
+| VENUE_ADDRESS | Venue address of the event |
+| LATITUDE | Latitude of the location |
+| LATITUDE | Latitude of the location |
+
+
+
+
+
+
 | PRICE | A JSON Array of different pricing tiers for an event |
 | PRICE.ID | EventsHigh ID of one of the occurrence |
 | PRICE.EID | EventsHigh ID of an event |
@@ -62,93 +64,34 @@
 
 ## Response Body 
 ```
-{
-  [
-    "id": "$ID",
-      "city": "$CITY",
-      "title": "$TITLE",
-      "description": "$DESCRIPTION",
-      "img_url": "$IMG_URL",
-      "upcoming_occurrences": [
-      {
-        "occurrence_id": $OCCURRENCE_ID,
-        "date": "$DATE",
-        "start_time": "$START_TIME",
-        "end_time": "$END_TIME",
-        "end_date": "$END_DATE",
-        "single_occurrence": $SINGLE_OCCURANCE,
-        "timezone": "$TIMEZONE",
-        "enable_ticketing": $ENABLE_TICKETING
-      },
-     ...
-     ],
-     "url":"$URL",
-     "cats": [
-      "$CATS",
-      ...  
-    ],
-    "venue": {
-      "name": "$NAME",
-      "address": "$ADDRESS",
-      "lat": $LATITUDE,
-      "lon": $LONGITUDE,
-      "city": "$CITY"
-    },
-    "price": [
-                {
-                    "id": $ID,
-                    "eid": "$EID",
-                    "name": "$NAME",
-                    "currency": "$CURRENCY",
-                    "value": $VALUE,
-                    "discount_pct": $DISCOUNT_PCT,
-                    "discount_value": $DISCOUNT_VALUE,
-                    "validity_start": $VALIDITY_START,
-                    "validity_end": $VALIDITY_END,
-                    "note": "$NOTE",
-                    "capacity": $CAPACITY,
-                    "min_quantity": $MIN_QUANTITY,
-                    "is_multi": $IN_MULTI,
-                    "is_individual": $IS_INDIVIDUAL,
-                    "date": "$DATE",
-                    "time": "$TIME",
-                    "all_occurrences": $ALL_OCCURRENCES,
-                    "rank": $RANK,
-                    "occurrence_id": $OCCURRENCE_ID,
-                    "end_date": "$END_DATE",
-                    "end_time": "$END_TIME",
-                    "donation_ticket": $DONATION_TICKET,
-                    "extra_data": {},
-                    "group_id": "$GROUP_ID",
-                    "group_name": "$GROUP_NAME",
-                    "group_note": "$GROUP_NOTE",
-                    "group_icon": "$GROUP_ICON",
-                    "is_valid": "$IS_VALID",
-                    "tax": {
-                        "taxes": []
-                    },
-                    "occurrences": [
-                        {
-                            "date": "$DATE",
-                            "time": "$TIME",
-                            "end_date": "$END_DATE",
-                            "end_time": "$END_TIME",
-                            "occurrence_id": $OCCURRENCE_ID,
-                            "group_id": "$GROUP_ID",
-                            "is_valid": "$IS_VALID",
-                            "id": $ID
-                        }, 
-                      ...
-                     ]
-                  "convenience_fees": $CONVENIENCE_FEES,
-                    "cgst": $CGST,
-                    "sgst": $SGST
-                 }
-            "booking_url": "$BOOKING_URL",
-            "booking_enquiry_url": "$BOOKING_ENQUIRY_URL""
+
+ {
+        "event_id": "$EVENT_ID",
+        "city" : "$CITY"
+        "title": "$TITLE",
+        "bannerImage": "$BANNER_IMAGE",
+        "eventUrl": "$EVENT_URL",
+        "upcoming_occurrences": [
+            {
+                "startDate": "$START_DATE",
+                "endDate": "$END_DATE",
+                "timezone": "$TIME_ZONE"
+            }
         ],
-       ...
-   }
+        "venueName": "$VENUU_NAME",
+        "venueAddress": "$VENUE_ADDRESS",
+        "latitude": $LATITUDE,
+        "longitude": $LON,
+        "prices": [
+            {
+                "ticket_id": $TICKET_ID,
+                "ticket_type": "$TICKET_TYPE",
+                "ticket_price": $TICKET_PRICE,
+                "discounted_price": $DISCOUNTED_PRICE
+            }...,
+        ]
+    }....
+]
 
 ```
 
