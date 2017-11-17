@@ -38,7 +38,6 @@
 | PRICE.TICKET_TYPE | Name of the price tier |
 | PRICE.TICKET_PRICE | The ticket price value |
 | PRICE.DISCOUNTED_PRICE | If discount_pct>0, this represents the new ticket price value. |
- enquiry for this event for users to buy tickets |
 
 
 ## Response Body 
