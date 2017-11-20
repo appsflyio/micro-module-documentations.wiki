@@ -30,11 +30,15 @@
 | KEY | DESCRIPTION |
 | ---|--- |
 | ok | 200 OK response code is returned. |
+| response | Ticket Availability |
+| totalTicketAmount | Price of the ticket  |
 
 ## Response Body 
 ```
 {
-  "ok": 1
+    "ok": 1,
+    "response": "$RESPONSE",
+    "totalTicketAmount": "$TOTAL_TICKET_AMOUNT"
 }
 
 ```
