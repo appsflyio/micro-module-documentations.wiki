@@ -20,17 +20,19 @@
 ## Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
-| ttd | Contains True/False based on availability in the corresponding city |
-| fnb | Contains True/False based on availability in the corresponding city |
+| CITY_NAME | Name of the city searched |
+| TTD | Contains True/False based on availability in the corresponding city |
+| FNB | Contains True/False based on availability in the corresponding city |
 
 ## Response Body
 ```
 [
-"CITY_NAME": {
+
+    "$CITY_NAME": {
         "ttd": $TTD,
-        "count": $COUNT,
         "fnb": $FNB
-    },
+    }
+
     ...
 ]
  ```
