@@ -78,13 +78,13 @@
 ### Response Body 
 ```
 {
-	"isGstApplicable": $IS_GST_APPLICABLE,
+	"is_gst_applicable": $IS_GST_APPLICABLE,
 	"images": [{
       		"order_no": "$ORDER_NO",
       		"image": "$IMAGE"
    	}..],
-	"activityId": $ACTIVITY_ID,
-  	"activityName": "$ACTIVITY_NAME",
+	"activity_id": $ACTIVITY_ID,
+  	"activity_name": "$ACTIVITY_NAME",
 	"inclusions": [
         		"$INCLUSIONS",
                       ...
@@ -102,9 +102,9 @@
         	   "city_id": $CITY_ID,
                    "locality_name": "$LOCALITY_NAME"
     },
-    "childAgeRestriction": "$CHILD_AGE_RESTRICTION",
+    "chld_age_hgt_res": "$CHILD_AGE_RESTRICTION",
     "description": "$DESCRIPTION"
-    "singleLineDescription": "$SINGLE_LINE_DESCRIPTION",
+    "one_line_description": "$SINGLE_LINE_DESCRIPTION",
     "ratings": {
         "bad": [],
         "review": $REVIEW,
@@ -113,11 +113,11 @@
         "good": [],
         "reviews_count": $REVIEW_COUNT
     },
-     "publishedTime": "$PUBLISHED_TIME",
-    "meetingPoint": $MEETING_POINT,
-    "pickUpPoints": $PICKUP_POINTS,
+     "published_time": "$PUBLISHED_TIME",
+    "meeting_point": $MEETING_POINT,
+    "pick_up_points": $PICKUP_POINTS,
     "open_activity": $OPEN_ACTIVITY,
-    "dressCode": [
+    "dress_code_recommendation": [
     	${DRESS_CODE}
         ...,
     ],
@@ -155,9 +155,9 @@
     "highlights": [$HIGHLIGHTS
         ...,
     ],
-    "minPrice": $MIN_PRICE,
-    "variationId": $VARIATION_ID,
-    "groupActivity": $GROUP_ACTIVITY    
+    "min_price": $MIN_PRICE,
+    "variation_id": $VARIATION_ID,
+    "group_activity": $GROUP_ACTIVITY    
 }
 ```
 
@@ -166,5 +166,6 @@ Some error messages, you might get for an invalid search request. The HTTP respo
 
 | Status | Error message | Description |
 | ---| ---|--- |
-| 300 | Please specify the city | city-id is missing. |
+| 400 | city_id & variation_id are required field | city_id & variation_id are  missing. |
+| 400 | variation_id is  required field | variation_id is missing. |
 | 400 | Please specify the variant id | variant-id is a required field. |
