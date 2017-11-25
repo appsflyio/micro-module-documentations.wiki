@@ -2,7 +2,7 @@
 
 ## Intent
 
-`check_activity_available_slots`
+`fetch_activity_availability_slots`
 
 ## Request Params Description
 
@@ -13,7 +13,7 @@
 ## Payload
 ```
 {
-  "rateId":"$RATE_ID"
+  "rate_id":"$RATE_ID"
 }
 
 ```
@@ -46,4 +46,4 @@ Some error messages, you might get for an invalid search request. The HTTP respo
 
 |Status| Error message | Description |
 | ---| ---|--- |
-|400| Please specify the rate id | rate-id is a required field.|
+|400| rate_id is required field | rate_id is missing |
