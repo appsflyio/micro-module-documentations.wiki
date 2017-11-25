@@ -11,7 +11,7 @@
 #### Payload
 ```
 {
-	"cityName":"$CITY_NAME"   
+	"city_name":"$CITY_NAME"   
 }
 ```
 
@@ -30,9 +30,9 @@
  {
     "image": "$IMAGE",
     "count": $COUNT,
-    "collectionName": "$COLLECTION_NAME",
-    "collectionId": $COLLECTION_ID,
-    "cityId": $CITY_ID
+    "collection_name": "$COLLECTION_NAME",
+    "collection_id": $COLLECTION_ID,
+    "city_id": $CITY_ID
   },
   ...
 ]
