@@ -168,4 +168,4 @@ Some error messages, you might get for an invalid search request. The HTTP respo
 | ---| ---|--- |
 | 400 | city_id & variation_id are required field | city_id & variation_id are  missing. |
 | 400 | variation_id is  required field | variation_id is missing. |
-| 400 | Please specify the variant id | variant-id is a required field. |
+| 400 | city_id is  required field| city_id is missing. |
