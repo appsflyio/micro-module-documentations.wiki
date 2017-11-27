@@ -8,20 +8,20 @@
 
 | KEYWORD | DESCRIPTION |
 | ---|--- |
-| ITINERARYDATA | Object with required itinerary data |
-| ITINERARYDATA.DATE | Date of the activity  |
-| ITINERARYDATA.ACTIVITY_ID | Cleartrip ID for the activity |
-| ITINERARYDATA.PRICING | Pricing type (adults / children / units) |
+| ITINERARY_DATA | Object with required itinerary data |
+| ITINERARY_DATA.DATE | Date of the activity  |
+| ITINERARY_DATA.ACTIVITY_ID | Cleartrip ID for the activity |
+| ITINERARY_DATA.PRICING | Pricing type (adults / children / units) |
 | NO_OF_CHILDREN/ NO_OF_ADULTS / NO_OF_UNITS | No of (adults / children / units) |
-| ITINERARYDATA.RATE_ID | Cleartrip ID for rate (In response of activity Details) |
-| ITINERARYDATA.VARIANTID |Cleartrip ID for the variant  |
-| ITINERARYDATA.SCR | Currency of country ex -  INR (India) |
-| ITINERARYDATA.SCT | City initials ex - IN (India) |
+| ITINERARY_DATA.RATE_ID | Cleartrip ID for rate (In response of activity Details) |
+| ITINERARY_DATA.VARIANTID |Cleartrip ID for the variant  |
+| ITINERARY_DATA.SCR | Currency of country ex -  INR (India) |
+| ITINERARY_DATA.SCT | City initials ex - IN (India) |
 
 ## Payload
 ```
 {
-  "$ITINERARYDATA":{
+  "$ITINERARY_DATA":{
   		 "date":"$DATE",
 		 "activityId":$ACTIVITY_ID,
 		 "pricing":"$PRICING",
