@@ -16,8 +16,8 @@
 ```
 {
   	"city_id":"$CITY_ID",
-  	"variationId":"$VARIATION_ID",
-  	"activityId":"$ACTIVITY_ID"
+  	"variation_id":"$VARIATION_ID",
+  	"activity_id":"$ACTIVITY_ID"
 }
 
 ```
@@ -30,6 +30,7 @@
 | IMAGES | URL path of image for this eatout or variant |
 | IMAGES.IMAGE | URL path for this eatout or variant |
 | ACTIVITY_ID | Cleartrip ID for an eatout |
+| VARIATION_NAME | Name of the variation |
 | CUISINE | Name of cuisine |
 | INCLUSIONS | List of inclusions  |
 | ADDRESS | Restaurant Address Information Object |
@@ -69,26 +70,28 @@
 ## Response Body 
 ```
 {	
-    "isGstApplicable": $IS_GST_APPLICABLE,
+    "is_gst_applicable": $IS_GST_APPLICABLE,
     "images": [
         {
             "order_no": "$ORDER_NO",
             "image": "$IMAGE"
         }..],
-    "activityId": $ACTIVITY_ID,
+    "activity_id": $ACTIVITY_ID,
+    "variation_name": $VARIATION_NAME,
+
     "cuisine": [
         "$CUISINE"
          ...
       ],
-    "oneLineDescription": "$ONE_LINE_DESCRIPTION",
+    "one_line_description": "$ONE_LINE_DESCRIPTION",
     "inclusions": [$INCLUSIONS],
-    "isVeg": $IS_VEG,
-    "isNonVeg": $IS_NON_VEG,
+    "is_veg": $IS_VEG,
+    "is_non_veg": $IS_NON_VEG,
     "highlights": [
      $HIGHLIGHTS
       ...
      ]
-    "minPrice": $MINPRICE,
+    "min_price": $MINPRICE,
     "rates": [
         {
             "cheapest_rates": {
@@ -120,8 +123,8 @@
        
         }
     ],
-    "variationId": $VARIATION_ID,
-    "eatOutName": "$EATOUT_NAME",
+    "variation_id": $VARIATION_ID,
+    "eatout_name": "$EATOUT_NAME",
     "address": {
         "country": "$COUNTRY",
         "address_type": "$ADDRESS_TYPE",
@@ -144,6 +147,6 @@ Some error messages, you might get for an invalid search request. The HTTP respo
 
 |Status| Error message | Description |
 |---| ---|--- |
-|400| Please specify the city | city-id is missing.|
-|400| Please specify the variant id | variant-id is a required field.|
-|400| Please specify the activity id | activity-id is a required field.|
+|400| city_id is required field | city_id is missing.|
+|400| variation_id is required field | variation_id is missing.|
+|400| activity_id is required field | activity_id is  required field.|
