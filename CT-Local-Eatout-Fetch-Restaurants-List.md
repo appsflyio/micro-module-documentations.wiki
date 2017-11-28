@@ -1,7 +1,7 @@
 ## 2.3 Fetch Restaurants List
 
 ## Intent
-`fetch_eatout_restaurants`
+`fetch_restaurants_collections`
 
 ## Request Params Description
 
