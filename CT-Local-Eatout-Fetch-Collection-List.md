@@ -43,5 +43,5 @@ Some error messages, you might get for an invalid search request. The HTTP respo
 
 |Status| Error message | Description |
 |---| ---|--- |
-|400| Please specify the city | City is missing. |
+|400| city_name is required field | city_name is missing. |
  
