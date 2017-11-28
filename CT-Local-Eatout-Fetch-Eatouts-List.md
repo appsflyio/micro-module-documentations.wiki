@@ -1,4 +1,4 @@
-## 2.3 Fetch Restaurants List
+## 2.3 Fetch Eatouts List
 
 ## Intent
 `fetch_eatouts`
