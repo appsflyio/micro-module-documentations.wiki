@@ -1,7 +1,7 @@
 ## 2.3 Fetch Restaurants List
 
 ## Intent
-`fetch_restaurants_collections`
+`fetch_eatouts`
 
 ## Request Params Description
 
@@ -13,8 +13,8 @@
 ### Payload
 ```
 {
-  	"cityId":"$CITY_ID,
-  	"collectionId":"$COLLECTION_ID"
+  	"city_id":"$CITY_ID,
+  	"collection_id":"$COLLECTION_ID"
 }
 ```
 ### Response Params Description
@@ -40,20 +40,20 @@
    {
     "chain_image": "$CHAIN_IMAGE",
     "price": $PRICE,
-    "chainName": "$CHAIN_NAME",
-    "activityId": $ACTIVITY_ID,
+    "chain_name": "$CHAIN_NAME",
+    "activity_id": $ACTIVITY_ID,
     "rating": "$RATING",
-    "cityId": "$CITY_ID",
+    "city_id": "$CITY_ID",
     "locality": "$LOCALITY",
     "variants": [
       {
         "image": "$IMAGE",
         "price": $PRICE,
-        "name": "$NAME",
+        "variation_name": "$NAME",
         "cuisine": [
           "$CUISINE"
         ],
-        "variationId": $VARIATION_ID
+        "variation_id": $VARIATION_ID
       }
     ]
   },
