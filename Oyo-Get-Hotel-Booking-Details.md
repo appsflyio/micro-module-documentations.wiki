@@ -45,11 +45,15 @@
 | invoice | Unique Booking String, Communication voucher has this booking reference id. |
 | no_of_guest | No Of Guest |
 | roomCount | Count Of rooms |
+| final_amount | Final Amount for the booking that will be collected by OYO from affiliate.In case of pay at hotel booking this amount will be paid by guest at Hotel |
 | status | Status of booking. "Saved" - For provisional booking. "Confirm Booking" - For confirmed booking. |
 | guest_name | Name of Guest |
+| guest_phone | Phone Number of Guest |
+| guest_email | Email of Guest |
 | country_name | Category of hotel ( Static Text ) |
 | currency_symbol | Currency Symbol |
-| cancellation_charge | Cancellation Charges |
+| external_reference_id | Unique reference id for booking passed via affiliate. |
+
 
 ## Response Body 
 ```
