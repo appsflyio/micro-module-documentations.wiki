@@ -1,5 +1,5 @@
 
-## 1.3 Fetch Activity List
+## 1.1 Get Hotels Listing
 
 ## Intent
 `get_hotel_list`
