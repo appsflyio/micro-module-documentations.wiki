@@ -39,25 +39,17 @@
 
 | Response Key | Description |
 | ---|--- |
-| Confirm Booking | Confirmed Booking |  
-| Checked In | Checked In booking |
-| Checked Out | Checked Out Booking |
-| Cancelled Booking | Cancelled Booking |
-| No Show | Booking guest did not turn up on checkin date |
-| Provisional Booking | (valid for 10 minutes from booking creation) |
-| Void Booking | Auto Cancelled provisional booking. |
-
-
-
-
-
-
-
-
-
-
-
-
+| id | Unique Booking Id |  
+| checkin | Checkin Date format (yyyy-mm-dd) |
+| checkout | Checkout Date format (yyyy-mm-dd) |
+| invoice | Unique Booking String, Communication voucher has this booking reference id. |
+| no_of_guest | No Of Guest |
+| roomCount | Count Of rooms |
+| status | Status of booking. "Saved" - For provisional booking. "Confirm Booking" - For confirmed booking. |
+| guest_name | Name of Guest |
+| country_name | Category of hotel ( Static Text ) |
+| currency_symbol | Currency Symbol |
+| cancellation_charge | Cancellation Charges |
 
 ## Response Body 
 ```
@@ -75,7 +67,3 @@
   "cancellation_charge": 0
 }
 ```
-
-
-
-
