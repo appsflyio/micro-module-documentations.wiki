@@ -18,24 +18,6 @@
 ```
 
 ## Response Params Description
-```
-{
-    "id": $id,
-    "checkin": "$checkin",
-    "checkout": "$checkin",
-    "invoice": "$invoice",
-    "no_of_guest": $no_of_guest,
-    "roomCount": $roomCount,
-    "final_amount": $final_amount,
-    "status": "$status",
-    "guest_name": "$guest_name",
-    "guest_phone": "$guest_phone",
-    "guest_email": "$guest_email",
-    "country_name": "$country_name",
-    "currency_symbol": "$currency_symbol",
-    "external_reference_id": "$external_reference_id"
-}
-```
 
 | Response Key | Description |
 | ---|--- |
@@ -58,16 +40,19 @@
 ## Response Body 
 ```
 {
-  "id": 1181859,
-  "checkin": "2015-12-06",
-  "checkout": "2015-12-07",
-  "invoice": "MGVX3258",
-  "no_of_guest": 2,
-  "roomCount": 1,
-  "status": "Confirm Booking",
-  "guest_name": "Abc",
-  "country_name": "India",
-  "currency_symbol": "₹",
-  "cancellation_charge": 0
+    "id": $id,
+    "checkin": "$checkin",
+    "checkout": "$checkin",
+    "invoice": "$invoice",
+    "no_of_guest": $no_of_guest,
+    "roomCount": $roomCount,
+    "final_amount": $final_amount,
+    "status": "$status",
+    "guest_name": "$guest_name",
+    "guest_phone": "$guest_phone",
+    "guest_email": "$guest_email",
+    "country_name": "$country_name",
+    "currency_symbol": "$currency_symbol",
+    "external_reference_id": "$external_reference_id"
 }
 ```
