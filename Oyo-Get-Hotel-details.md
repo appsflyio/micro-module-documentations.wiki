@@ -8,8 +8,14 @@
 
 | KEYWORD | DESCRIPTION |
 | ---|--- |
-| no_of_entry | default value = 1 if no_of_entry > 20 we limit it to 20  |
-| page | default value = 1 | 
+| HotelID | Oyo ID for a hotel  |
+| City | City Name | 
+| checkInDate | Check In Date | 
+| checkOutDate | Check Out Date | 
+| adults | No of Adults | 
+| children | No of Children | 
+| child_1_age | Age of 1st child | 
+| rooms | No of Rooms | 
 
 ## Payload
 ```
@@ -22,6 +28,7 @@
     "children":$children,
     "child_1_age": $child_1_age,
     "child_2_age": $child_2_age,
+    ......
     "rooms": $rooms
 }
 ```
