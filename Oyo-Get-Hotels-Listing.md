@@ -24,8 +24,10 @@
 | hotels | List of JSON hash for hotel details |
 
 ## Response Params Description
-| id | Hotel identifier |  
+
+| Response Key | Description |
 | ---|--- |
+| id | Hotel identifier |  
 | name | Name of the hotel |
 | description | Details about hotel This is a formatted HTML with sections like Location, How To Reach, Facilities.No section is mandatory to be present and depends on the detailed data available. |
 | address | Long address |
