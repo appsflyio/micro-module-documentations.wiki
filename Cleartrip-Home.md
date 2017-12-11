@@ -14,7 +14,7 @@
 2. [Local Eatout](#local-eatout)
     * [Local Eatout Fetch City List](https://github.com/appsflyio/micro-module-documentations/wiki/CT-Local-Eatout-Fetch-City-List)
     * [Local Eatout Fetch Collections List](https://github.com/appsflyio/micro-module-documentations/wiki/CT-Local-Eatout-Fetch-Collection-List)
-    * [Local Eatout Fetch Restaurants List](https://github.com/appsflyio/micro-module-documentations/wiki/CT-Local-Eatout-Fetch-Restaurants-List)
+    * [Local Eatout Fetch Restaurants List](https://github.com/appsflyio/micro-module-documentations/wiki/CT-Local-Eatout-Fetch-Eatouts-List)
     * [Local Eatout Fetch Eatout Details](https://github.com/appsflyio/micro-module-documentations/wiki/CT-Local-Eatouts-Fetch-Eatout-Details-API)
     * [Local Eatout Search City](https://github.com/appsflyio/micro-module-documentations/wiki/CT-Local-Eatouts-Search-City)
     * [Local Eatout Check Availability](https://github.com/appsflyio/micro-module-documentations/wiki/CT-Local-Eatouts-Check-Availability)
