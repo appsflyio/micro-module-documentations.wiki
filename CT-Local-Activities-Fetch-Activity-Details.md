@@ -13,8 +13,8 @@
 ## Payload
 ```
 {
-  	"cityId":"$CITY_ID,
-  	"variationId":"$VARIATION_ID"
+  	"city_id":"$CITY_ID,
+  	"variation_id":"$VARIATION_ID"
 }
 
 ```
@@ -166,6 +166,6 @@ Some error messages, you might get for an invalid search request. The HTTP respo
 
 | Status | Error message | Description |
 | ---| ---|--- |
-| 400 | city_id & variation_id are required field | city_id & variation_id are  missing. |
-| 400 | variation_id is  required field | variation_id is missing. |
-| 400 | city_id is  required field| city_id is missing. |
+| 400 | city_id & variation_id are required fields | city_id & variation_id are missing. |
+| 400 | variation_id is required field | variation_id is missing. |
+| 400 | city_id is required field| city_id is missing. |
