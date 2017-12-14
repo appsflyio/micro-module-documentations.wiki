@@ -51,5 +51,5 @@ Some error messages, you might get for an invalid search request. The HTTP respo
 
 |Status| Error message | Description |
 | ---| ---|--- |
+| 400 | Itinerary ID not found. Invalid Itinerary ID| Invalid Itinerary Id or Itinerary id is missing |
 | 400 | Booking failed | Booking failed |
-| 400 | Itinerary ID not found. Invalid Itinerary ID | Itinerary Id is missing or wrong itinerary id |
