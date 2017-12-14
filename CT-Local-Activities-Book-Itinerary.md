@@ -6,7 +6,7 @@
 ## Request Params Description
 | KEYWORD | DESCRIPTION |
 | ---|--- |
-| ITINERARY_ID | Itinerary Id |
+| ITINERARY_ID | Itinerary Id fro create itinerary API |
 | USER_DETAILS | Object containing User Details |
 | TITLE | User Title Ex: Mr or Ms or Mrs |
 | FIRS_TNAME | User's first name |
