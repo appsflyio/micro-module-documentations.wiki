@@ -6,7 +6,7 @@
 ## Request Params Description
 | KEYWORD | DESCRIPTION |
 | ---|--- |
-| TRIP_ID | trip id from book itinerary api |
+| TRIP_ID | Trip id from book itinerary api |
 
 ## Payload
 ```
