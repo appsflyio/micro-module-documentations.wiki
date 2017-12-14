@@ -12,9 +12,11 @@
 | ITINERARY_DATA.DATE | Date of the activity  |
 | ITINERARY_DATA.ACTIVITY_ID | Cleartrip ID for the activity |
 | ITINERARY_DATA.PRICING | Pricing type (adults / children / units) |
-| NO_OF_CHILDREN/ NO_OF_ADULTS / NO_OF_UNITS | No of (adults / children / units) |
+| ITINERARY_DATA.NO_OF_CHILDREN | No of adults |
+| ITINERARY_DATA.NO_OF_ADULTS | No of children |
+| ITINERARY_DATA.NO_OF_UNITS| No of units |
 | ITINERARY_DATA.RATE_ID | Cleartrip ID for rate (In response of activity Details) |
-| ITINERARY_DATA.VARIANTID |Cleartrip ID for the variant  |
+| ITINERARY_DATA.VARIANTION_ID |Cleartrip ID for the variant  |
 | ITINERARY_DATA.SCR | Currency of country ex -  INR (India) |
 | ITINERARY_DATA.SCT | City initials ex - IN (India) |
 
@@ -26,7 +28,7 @@
 		 "activity_id":$ACTIVITY_ID,
 		 "pricing":"$PRICING",
 		 "rate_id":$RATE_ID,
-		 "variant_id":$VARIANTID,
+		 "variantion_id":$VARIANTION_ID,
 		 "scr":"$SCR",
 		 "sct":"$SCT",
 		 "no_of_children":$NO_OF_CHILDREN,
@@ -71,8 +73,10 @@ Some error messages, you might get for an invalid search request. The HTTP respo
 
 | Status| Error message | Description |
 | --- | ---|--- |
-| 400 | Please specify the date | Date is required |
-| 400 | Please specify the activity id | Missing activity id |
-| 400 | Please specify the pricing | Missing pricing |
-| 400 | Please specify the rate id | Missing rate id |
-| 400 | Please specify the variant id | Missing variant id |
+| 400 | Fields are missing | If request params are missing |
+| 400 | Date is required field | Date is missing |
+| 400 | Missing activity_id | Activity id is missing |
+| 400 | One of the parameters adults  or children is required | no_of_children or no_of_adults is missing|
+| 400 | Missing pricing category | Pricing is missing  |
+| 400 | Missing rate_id | Rate id is missing |
+| 400 | Missing variantion_id | Variant id is missing |
