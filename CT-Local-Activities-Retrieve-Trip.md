@@ -11,7 +11,7 @@
 ## Payload
 ```
 {
-  	"tripid": "$TRIP_ID"
+  	"trip_id": "$TRIP_ID"
 }
 ```
 ## Response Params Description
@@ -107,4 +107,5 @@ Some error messages, you might get for an invalid search request. The HTTP respo
 
 |Status| Error message | Description |
 |---| ---|--- |
+|400| Missing trip_id | Trip Id is missing |
 |400| Booking failed | Booking failed |
