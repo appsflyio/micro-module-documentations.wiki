@@ -6,6 +6,7 @@
 ## Request Params Description
 | KEYWORD | DESCRIPTION |
 | ---|--- |
+| ITINERARY_ID | Itinerary Id |
 | USER_DETAILS | Object containing User Details |
 | TITLE | User Title Ex: Mr or Ms or Mrs |
 | FIRS_TNAME | User's first name |
@@ -17,6 +18,7 @@
 ## Payload
 ```
 {
+  "itinerary_id":"$ITINERARY_ID",
   "$USER_DETAILS":{
   	 	"title" : "$TITLE",
 		"firstName": "$FIRST_NAME",
@@ -50,3 +52,4 @@ Some error messages, you might get for an invalid search request. The HTTP respo
 |Status| Error message | Description |
 | ---| ---|--- |
 | 400 | Booking failed | Booking failed |
+| 400 | Itinerary ID not found. Invalid Itinerary ID | Itinerary Id is missing or wrong itinerary id |
