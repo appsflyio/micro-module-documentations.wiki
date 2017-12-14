@@ -36,3 +36,9 @@
     ...
 ]
  ```
+## Error messages
+Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
+
+| Status | Error message | Description |
+| ---| ---|--- |
+|400| There are no cities found | If search results is empty |
