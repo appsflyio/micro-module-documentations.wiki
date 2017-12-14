@@ -6,12 +6,12 @@
 ## Request Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
-| CITYNAME | Name of city |
+| CITY_NAME | Name of city |
 
 ## Payload
 ```
 {
-	"cityName":"$CITYNAME"   
+	"city_name":"$CITY_NAME"   
 }
 ```
 
@@ -43,5 +43,7 @@ Some error messages, you might get for an invalid search request. The HTTP respo
 
 |Status | Error message | Description |
 | ---| ---|--- |
-|400 | Please specify the city | City is missing. |
+| 400 | city_name is required field | City is missing. |
+| 400 | There are no collections available. Please try another city | Collections List is not available for searched city or wrong city name. |
+ 
  
