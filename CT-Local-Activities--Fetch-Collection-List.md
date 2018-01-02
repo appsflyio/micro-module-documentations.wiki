@@ -18,7 +18,7 @@
 ## Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
-| IMAGE | URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base url)|
+| IMAGE | URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base URL)|
 | COUNT | Number of activities available for the collection |
 | COLLECTION_NAME| Name of the collection of activities |
 | COLLECTION_ID | Cleartrip ID for a collection  |
@@ -39,7 +39,7 @@
 ```
 
 ## Error messages
-Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
+Some error messages, you might get an invalid search request. The HTTP response code, in this case, will be 400.
 
 |Status | Error message | Description |
 | ---| ---|--- |
