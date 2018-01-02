@@ -21,7 +21,7 @@
 
 | KEY | DESCRIPTION |
 | ---|--- |
-| IMAGE| URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base url)|
+| IMAGE| URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base URL)|
 | PRICE | Activity price in requested currency format |
 | ACTIVITY_NAME | Name of the activity |
 | ACTIVITY_ID |Cleartrip ID for an activity |
@@ -46,7 +46,7 @@
 ```
 
 ## Error messages
-Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
+Some error messages, you might get an invalid search request. The HTTP response code, in this case, will be 400.
 
 | Status | Error message | Description |
 | ---| ---|--- |
