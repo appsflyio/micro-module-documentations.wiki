@@ -18,9 +18,9 @@
 ## Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
-| IMAGE |URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base url)|
-| COUNT | Number of eatouts available for the collections |
-| COLLECTION_NAME| Name of the collection of eatouts |
+| IMAGE |URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base URL)|
+| COUNT | Number of eat-outs available for the collections |
+| COLLECTION_NAME| Name of the collection of eat-outs |
 | COLLECTION_ID | Cleartrip ID for a collection |
 | CITY_ID | Cleartrip ID for a city |
 
@@ -39,9 +39,10 @@
 ```
 
 ## Error messages
-Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
+Some error messages, you might get an invalid search request. The HTTP response code, in this case, will be 400.
 
 |Status| Error message | Description |
 |---| ---|--- |
-|400| city_name is required field | city_name is missing. |
+| 400 | city_name is required field | City is missing. |
+| 400 | There are no collections available. Please try another city | Collections List is not available for searched city or wrong city name. |
  
