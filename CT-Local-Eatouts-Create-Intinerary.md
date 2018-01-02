@@ -67,12 +67,15 @@
  ```
 
 ## Error messages
-Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
+Some error messages, you might get an invalid search request. The HTTP response code, in this case, will be 400.
 
 | Status| Error message | Description |
 | --- | ---|--- |
-| 400 | Please specify the date | Date is required |
-| 400 | Please specify the activity id | Missing activity id |
-| 400 | Please specify the pricing | Missing pricing |
-| 400 | Please specify the rate id | Missing rate id |
-| 400 | Please specify the variant id | Missing variant id |
+| 400 | Fields are missing | If request params are missing |
+| 400 | Date is required field | Date is missing |
+| 400 | Missing activity_id | Activity id is missing |
+| 400 | One of the parameters adults or children is required | no_of_children or no_of_adults is missing|
+| 400 | Missing pricing category | Pricing is missing  |
+| 400 | Missing rate_id | Rate id is missing |
+| 400 | Missing variantion_id | Variant id is missing |
+
