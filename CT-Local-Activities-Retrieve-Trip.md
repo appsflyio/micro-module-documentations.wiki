@@ -6,7 +6,7 @@
 ## Request Params Description
 | KEYWORD | DESCRIPTION |
 | ---|--- |
-| TRIP_ID | Trip id from book itinerary api |
+| TRIP_ID | Trip id from book itinerary API |
 
 ## Payload
 ```
@@ -36,7 +36,7 @@
 | TRIP.TRAVELLERS_DETAILS | List of the Travellers  |
 | TRIP.ACTIVITIES_BOOKINGS | List of the Activity Locations  |
 | TRIP.ACTIVITIES_BOOKINGS.ACTIVITY_INFOS | List of activity Booking related information  |
-| TRIP.ACTIVITIES_BOOKINGS.ACTIVITY_ORGANISER_DETAILS | List of details about organiser of the activity  |
+| TRIP.ACTIVITIES_BOOKINGS.ACTIVITY_ORGANISER_DETAILS | List of details about organizer of the activity  |
 
 ## Response Body
 ```
@@ -103,7 +103,7 @@
 ```
 
 ## Error messages
-Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
+Some error messages, you might get an invalid search request. The HTTP response code, in this case, will be 400.
 
 |Status| Error message | Description |
 |---| ---|--- |
