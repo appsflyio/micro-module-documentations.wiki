@@ -147,7 +147,7 @@ Some error messages, you might get an invalid search request. The HTTP response 
 
 |Status| Error message | Description |
 |---| ---|--- |
-| 400 | fields are required | city_id,variation_id aand activity_id is missing. |
+| 400 | fields are required | city_id, variation_id and activity_id are missing. |
 | 400 | city_id is required field | city_id is missing.|
 | 400 | variation_id is required field | variation_id is missing. |
 | 400 | activity_id is required field| activity_id is missing. |
