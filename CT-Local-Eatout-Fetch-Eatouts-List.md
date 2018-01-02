@@ -20,17 +20,17 @@
 ### Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
-| CHAIN_IMAGE| URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base url) |
+| CHAIN_IMAGE| URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base URL) |
 | PRICE | Eatout price in requested currency format |
-| CHAIN_NAME | Name of an eatout |
-| RATING | Rating of eatout |
+| CHAIN_NAME | Name of an eat out |
+| RATING | Rating of eat out |
 | VARIATION_ID | Cleartrip ID of the variant |
 | CITY_ID | Cleartrip ID of the city |
-| LOCALITY | locality name of eatout |
-| VARIANTS | List of Variats of eatout |
+| LOCALITY | locality name of eat out |
+| VARIANTS | List of Variants of eat out |
 | VARIANTS.IMAGE | URL path of the image of Variants|
-| VARIANTS.PRICE | Price of Variants of an eatout |
-| VARIANTS.NAME | Name of Variants of an eatout |
+| VARIANTS.PRICE | Price of Variants of an eat out |
+| VARIANTS.NAME | Name of Variants of an eat out |
 | VARIANTS.CUISINE | List of cuisines in variant |
 | VARIANTS.VARIATION_ID | Cleartrip ID of the Variant.  |
 
@@ -62,9 +62,10 @@
 ```
 
 ## Error messages
-Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
+Some error messages, you might get an invalid search request. The HTTP response code, in this case, will be 400.
 
 |Status| Error message | Description |
 |---| ---|--- |
-|400| city_id is required field | city_id is missing.|
+|400| city_id & collection_id are required field | city_id and collection_id are missing |
 |400| collection_id is required field | collection_id is missing.|
+|400| city_id is required field | city_id is missing.|
