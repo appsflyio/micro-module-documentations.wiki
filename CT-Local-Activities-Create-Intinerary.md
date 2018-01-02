@@ -18,7 +18,7 @@
 | ITINERARY_DATA.RATE_ID | Cleartrip ID for rate (In response of activity Details) |
 | ITINERARY_DATA.VARIANTION_ID |Cleartrip ID for the variant  |
 | ITINERARY_DATA.SCR | Currency of country ex -  INR (India) |
-| ITINERARY_DATA.SCT | City initials ex - IN (India) |
+| ITINERARY_DATA.SCT | City initials ex-IN (India) |
 
 ## Payload
 ```
@@ -69,14 +69,14 @@
  ```
 
 ## Error messages
-Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
+Some error messages, you might get an invalid search request. The HTTP response code, in this case, will be 400.
 
 | Status| Error message | Description |
 | --- | ---|--- |
 | 400 | Fields are missing | If request params are missing |
 | 400 | Date is required field | Date is missing |
 | 400 | Missing activity_id | Activity id is missing |
-| 400 | One of the parameters adults  or children is required | no_of_children or no_of_adults is missing|
+| 400 | One of the parameters adults or children is required | no_of_children or no_of_adults is missing|
 | 400 | Missing pricing category | Pricing is missing  |
 | 400 | Missing rate_id | Rate id is missing |
 | 400 | Missing variantion_id | Variant id is missing |
