@@ -20,9 +20,9 @@
 ## Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
-| DATE | Available dates for an eatout |
-| ADT_PRICE | Adult price for an eatout |
-| CHD_PRICE | Child price for an eatout |
+| DATE | Available dates for an eat out |
+| ADT_PRICE | Adult price for an eat out |
+| CHD_PRICE | Child price for an eat out |
 | MIN_QUANTITY| Minimum count of people for an eatout|
 | MAX_QUANTITY | Maximum count of people for an eatout|
 
@@ -41,7 +41,7 @@
  ```
 
 ## Error messages
-Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
+Some error messages, you might get an invalid search request. The HTTP response code, in this case, will be 400.
 
 |Status| Error message | Description |
 | ---| ---|--- |
