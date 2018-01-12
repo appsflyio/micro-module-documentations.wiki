@@ -16,7 +16,7 @@
 {
   	"city" : "$CITY",
 	"event_id": "$EVENT_ID",
-        "occurrence_id": $OCCURENCE_ID,
+        "occurrence_id": $OCCURENCE_ID
 }
 ```
 ## Response Params Description
