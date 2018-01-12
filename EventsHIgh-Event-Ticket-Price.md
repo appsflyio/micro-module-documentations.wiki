@@ -9,7 +9,7 @@
 | ---|--- |
 | CITY | city name to get list of events|
 | EVENT_ID | Events Id for the event |
-| OCCURENCE_ID | OCCURENCE ID from the selected occurence |
+| OCCURENCE_ID | Occurence Id from the selected occurence (Optional, only required when multiple occurrences present in the event )|
 
 ## Payload
 ```
