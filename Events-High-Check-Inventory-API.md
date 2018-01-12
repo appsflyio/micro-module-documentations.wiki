@@ -8,7 +8,8 @@
 | KEYWORD | DESCRIPTION |
 | ---|--- |
 | EVENTID | Unique identifier for an event|
-| PRICE | Final price of the ticket as visible to the user. If the ticket price is discounted, it should be equal to the discounted price as given in the Event JSON. Otherwise, this should be exactly same as ticket-original-price.|
+| TICKET_TYPE | The label of Ticket Selected|
+| PRICE | The Final price of the ticket as visible to the user. If the ticket price is discounted, it should be equal to the discounted price as given in the Event JSON. Otherwise, this should be exactly same as ticket-original-price.|
 | ORIGINAL_PRICE| The actual, non-discounted price of the ticket|
 | QUANTITY| Quantity of the ticket selected. Must be non-zero.|
 | OCCURRENCE_STARTDATE| The occurrence start date of the ticket |
@@ -18,11 +19,15 @@
 ```
 {
   	"eventID" : "$EVENTID",
-        "price" : "$PRICE",
-        "originalPrice" : "$ORIGINAL_PRICE",
-        "quantity" : "$QUANTITY",
-        "occurence_startDate" : "$OCCURRENCE_STARTDATE",
-
+        "tickets" : [
+           {
+              "ticket_type" : "$TICKET_TYPE"
+              "price" : "$PRICE",
+              "originalPrice" : "$ORIGINAL_PRICE",
+              "quantity" : "$QUANTITY",
+              "occurence_startDate" : "$OCCURRENCE_STARTDATE"
+           }
+        ]
 }
 ```
 ## Response Params Description
