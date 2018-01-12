@@ -8,14 +8,15 @@
 | KEYWORD | DESCRIPTION |
 | ---|--- |
 | CITY | city name to get list of events|
-| EVENT_ID | EventsHigh Id for the event |
-
+| EVENT_ID | Events Id for the event |
+| OCCURENCE_ID | OCCURENCE ID from the selected occurence |
 
 ## Payload
 ```
 {
   	"city" : "$CITY",
-	"event_id": "$EVENT_ID"
+	"event_id": "$EVENT_ID",
+        "occurrence_id": $OCCURENCE_ID,
 }
 ```
 ## Response Params Description
