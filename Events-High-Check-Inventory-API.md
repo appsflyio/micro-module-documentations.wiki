@@ -12,7 +12,7 @@
 | PRICE | The Final price of the ticket as visible to the user. If the ticket price is discounted, it should be equal to the discounted price as given in the Event JSON. Otherwise, this should be exactly same as ticket-original-price.|
 | ORIGINAL_PRICE| The actual, non-discounted price of the ticket|
 | QUANTITY| Quantity of the ticket selected. Must be non-zero.|
-| OCCURRENCE_STARTDATE| The occurrence start date of the ticket |
+| OCCURRENCE_START_DATE| The occurrence start date of the ticket |
 
 
 ## Payload
@@ -25,7 +25,7 @@
               "price" : "$PRICE",
               "originalPrice" : "$ORIGINAL_PRICE",
               "quantity" : "$QUANTITY",
-              "occurence_startDate" : "$OCCURRENCE_STARTDATE"
+              "occurence_startDate" : "$OCCURRENCE_START_DATE"
            }
         ]
 }
@@ -34,9 +34,9 @@
 
 | KEY | DESCRIPTION |
 | ---|--- |
-| ok | 200 OK response code is returned. |
-| response | Ticket Availability |
-| totalTicketAmount | Price of the ticket  |
+| OK | 200 OK response code is returned. |
+| RESPONSE | Ticket Availability |
+| TOTAL_TICKET_AMOUNT | Price of the ticket  |
 
 ## Response Body 
 ```
@@ -49,7 +49,7 @@
 ```
 
 ## Error messages
-Some error messages, you might get for an invalid search request.
+Some error messages, you might get an invalid search request.
 
 | Status | Error message | Description |
 | ---| ---|--- |
