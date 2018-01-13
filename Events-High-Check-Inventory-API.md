@@ -26,7 +26,7 @@
               "originalPrice" : "$ORIGINAL_PRICE",
               "quantity" : "$QUANTITY",
               "occurence_startDate" : "$OCCURRENCE_START_DATE"
-           }
+           }...,
         ]
 }
 ```
