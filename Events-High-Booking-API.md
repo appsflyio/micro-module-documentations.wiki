@@ -86,9 +86,12 @@
 ```
 
 ## Error messages
-Some error messages, you might get for an invalid search request. The HTTP response code in this case will be 400.
+Some error messages, you might get an invalid search request. The HTTP response code in this case will be 400.
 
 | Status | Error message | Description |
 | ---| ---|--- |
 | 400 | Please specify the event id | Event id is missing.|
+| 400 | Please pass ticket info | Tickets JSON is missing|
+| 400 | Please pass attendees info | Attendees array is missing|
+| 400 | Please pass params | Params object is missing|
 | 500 | Internal Server Error |
