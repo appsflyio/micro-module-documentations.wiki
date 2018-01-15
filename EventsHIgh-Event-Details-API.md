@@ -73,4 +73,5 @@ Some error messages, you might get for an invalid search request. The HTTP respo
 | Status | Error message | Description |
 | ---| ---|--- |
 |400| Please specify the city | city is missing.|
-|401| Please specify the event_id | event_id is missing.|
+|401| Please specify the event Id | event_id is missing.|
+|402| Event not available | event_id doesn't exist.|
