@@ -61,4 +61,6 @@ Some error messages, you might get an invalid search request.
 |202| invalid_request | Request has missing information. |
 |500| Internal Server Error. |
 |400| Bad Request Response. |
-
+|401| Please specify the eventID | eventId is missing |
+|402| Please specify the tickets | tickets are missing |
+|403| Please specify the tickets data | One or more parameters in tickets are missing |
