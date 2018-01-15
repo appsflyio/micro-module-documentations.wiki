@@ -87,8 +87,10 @@ Some error messages, you might get an invalid search request. The HTTP response 
 
 | Status | Error message | Description |
 | ---| ---|--- |
-| 400 | Please specify the event id | Event id is missing.|
-| 400 | Please pass ticket info | Tickets JSON is missing|
-| 400 | Please pass attendees info | Attendees array is missing|
-| 400 | Please pass params | Params object is missing|
 | 500 | Internal Server Error |
+| 401 | Please specify the eventID | eventId is missing |
+| 402 | Please specify the tickets | tickets are missing |
+| 403 | Please specify the tickets info | One or more parameters in tickets are missing |
+| 404 | Please specify the attendees | attendees are missing |
+| 405 | Please specify the attendees info | One or more parameters in attendees are missing |
+| 406 | Please specify the params info | One or more parameters in params are missing |
