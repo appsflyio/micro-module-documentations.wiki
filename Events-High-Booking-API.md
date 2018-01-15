@@ -20,7 +20,6 @@
 | PARAMS | Object specifies some extra information about overall transaction |
 | PARAMS.CLIENT_PAYMENT_ID | A unique confirmation Id from the client side that can be mapped to the payment transaction done by the user. |
 | PARAMS.SRC | Optional. Short version of the client name |
-| PARAMS.PAYMODE | Online |
 | PARAMS.REFERER | Your website |
 
 
@@ -44,7 +43,8 @@
     ],
     "params": {
     	"clientPaymentId": "$CLIENT_PAYMENT_ID",
-    	"src": "$SRC"  	
+    	"src": "$SRC",
+  	"referrer": "$REFERRER"
     }
 }
 ```
