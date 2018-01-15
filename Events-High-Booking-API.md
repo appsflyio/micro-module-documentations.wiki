@@ -94,3 +94,4 @@ Some error messages, you might get an invalid search request. The HTTP response 
 | 404 | Please specify the attendees | attendees are missing |
 | 405 | Please specify the attendees info | One or more parameters in attendees are missing |
 | 406 | Please specify the params info | One or more parameters in params are missing |
+| 407 | Booking Failed | Ticket(s) for the selected event and occurrence could not be booked |
