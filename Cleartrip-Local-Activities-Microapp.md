@@ -75,11 +75,33 @@ You can also view all the details regarding the activity, and also book the sele
   offlinePayment :
                   {
                         “payload”: {
-                         }
+
+                         },
                        “amount”:"9999" ,
                        “activityName”: “abcd”,
                        “rateName”: “xyz"
                     } ;
+
+```
+## How to handle Booking if not bundles in microapp?
+   In case Booking is not handled through microapp which will be taken care as follows. Send a JSON object as follows while leaving the microapp i.e while creating an itinerary.
+
+```
+  bookingInfo :
+                  {
+                        “payload”: {
+
+                         },
+                      “itinerary_id”: Itinerary Id which we get from the previous API i.e Create Itinerary API,
+                      “user_details”: {
+                                  “title”: “Mr”,
+                                  “firstName”: “ABCDEF”,
+                                  “lastName”: “XYZ”,
+                                  “userName”: “test@gmail.com”,
+                                  “mobileNumber”: “9999999999",
+                                  "bookingRef": Uniq id from the transaction
+                                }
+                        } ;
 
 ```
 
