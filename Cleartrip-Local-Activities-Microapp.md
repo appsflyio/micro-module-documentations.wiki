@@ -4,3 +4,6 @@ Cleartrip Activities is a microapp where you can view activities available in a 
 You can also view all the details regarding the activity, and also book the selected activity.
 
 ## What does each intent does? What data did it require?
+   1. fetch_cities: This intent launches the city listing page.
+
+
