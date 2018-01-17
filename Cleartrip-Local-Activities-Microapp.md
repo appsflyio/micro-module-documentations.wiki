@@ -88,21 +88,20 @@ You can also view all the details regarding the activity, and also book the sele
 
 ```
   bookingInfo :
-                  {
-                        “payload”: {
+              {
+                “payload”: {
 
-                         },
-                      “itinerary_id”: Itinerary Id which we get from the previous API i.e Create Itinerary API,
-                      “user_details”: {
-                                  “title”: “Mr”,
-                                  “firstName”: “ABCDEF”,
-                                  “lastName”: “XYZ”,
-                                  “userName”: “test@gmail.com”,
-                                  “mobileNumber”: “9999999999",
-                                  "bookingRef": Uniq id from the transaction
-                                }
+                           },
+                “itinerary_id”: Itinerary Id which we get from the previous API i.e Create Itinerary API,
+                “user_details”: {
+                                “title”: “Mr”,
+                                “firstName”: “ABCDEF”,
+                                “lastName”: “XYZ”,
+                                “userName”: “test@gmail.com”,
+                                “mobileNumber”: “9999999999",
+                                "bookingRef": Uniq id from the transaction
+                             }
                         } ;
-
 ```
 
 
