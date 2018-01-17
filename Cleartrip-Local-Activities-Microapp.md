@@ -24,6 +24,7 @@ You can also view all the details regarding the activity, and also book the sele
      contactDetails which is JSON Object as follows,
         
 ```
+  city_name = "Banglore"
   contactDetails :
                  {
                         title : "Mr",
