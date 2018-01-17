@@ -18,3 +18,25 @@ You can also view all the details regarding the activity, and also book the sele
 
 ```
 
+ 2. fetch_activities_collections: This intent takes the city from the parent application and launches the collection listing screen
+
+      * Parameters Required : city_name , 
+     contactDetails which is JSON Object as follows,
+        
+```
+  contactDetails :
+                 {
+                        title : "Mr",
+                        name: "John",
+                        email: "Alice",
+                        phone: "9999999999",
+                    } ;
+
+```
+
+
+
+
+
+
+
