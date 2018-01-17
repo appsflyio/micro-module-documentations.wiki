@@ -35,14 +35,29 @@ You can also view all the details regarding the activity, and also book the sele
 
 ```
  3. fetch_activities: This intent takes the City and Collection Id from the parent application and launches the Activity listing screen
-
-
       * Parameters Required : city_name , collection_id
      contactDetails which is JSON Object as follows,
         
 ```
   city_name = "Banglore";
   collection_id = "12345";
+  contactDetails :
+                 {
+                        title : "Mr",
+                        name: "John",
+                        email: "Alice",
+                        phone: "9999999999",
+                    } ;
+
+```
+
+ 4. fetch_activity_details: This intent takes the City and Activity Id from the parent application and gives the Activity Details.
+      * Parameters Required : city_id , collection_id
+     contactDetails which is JSON Object as follows,
+        
+```
+  city_id = "12345";
+  selected_activity(activity_id) = "12345";
   contactDetails :
                  {
                         title : "Mr",
