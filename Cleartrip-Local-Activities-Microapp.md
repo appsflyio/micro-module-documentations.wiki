@@ -1,2 +1,3 @@
+`**What is Cleartrip Activities?**`
 Cleartrip Activities is a microapp where you can view activities available in a particular selected city.
 You can also view all the details regarding the activity, and also book the selected activity.
