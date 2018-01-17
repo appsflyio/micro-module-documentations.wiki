@@ -68,6 +68,27 @@ You can also view all the details regarding the activity, and also book the sele
 
 ```
 
+## What if payments are not bundled with Microapp?
+   In case payments are not handled through microapp which will be taken care as follows. Send a JSON object as follows while leaving the microapp i.e while creating an itinerary.
+
+```
+  offlinePayment :
+                  {
+                        “payload”: {
+                         }
+                       “amount”:"9999" ,
+                       “activityName”: “abcd”,
+                       “rateName”: “xyz"
+                    } ;
+
+```
+
+
+
+
+
+
+
 
 
 
