@@ -5,7 +5,13 @@ You can also view all the details regarding the activity, and also book the sele
 
 ## What does each intent does? What data did it require?
    1. fetch_cities: This intent launches the city listing page.
-      * Parameters Required:contactDetails
+      * Parameters Required: contactDetails which is JSON Object as follows,
+        contactDetails : {
+                        title : "Mr",
+                        name: "John",
+                        email: "Alice",
+                        phone: "9999999999",
+                    } ;
 
 
 
