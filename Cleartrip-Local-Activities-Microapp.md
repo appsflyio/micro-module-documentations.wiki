@@ -83,7 +83,7 @@ You can also view all the details regarding the activity, and also book the sele
                     } ;
 
 ```
-## How to handle Booking if not bundles in microapp?
+## How to handle Booking if not bundled in microapp?
    In case Booking is not handled through microapp which will be taken care as follows. Send a JSON object as follows while leaving the microapp i.e while creating an itinerary.
 
 ```
@@ -105,15 +105,4 @@ You can also view all the details regarding the activity, and also book the sele
               
 ```
 
-
-
-
-
-
-
-
-
-
-
-
-
+Which will get the response from Booking API which has trip id and other info. 
