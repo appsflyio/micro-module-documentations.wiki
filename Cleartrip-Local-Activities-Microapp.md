@@ -83,6 +83,8 @@ You can also view all the details regarding the activity, and also book the sele
                     } ;
 
 ```
+This set of data microapp will send before it leaves the parent app. Payment will be processed having this and which inturn hit the booking API.
+
 ## How to handle Booking if not bundled in microapp?
    In case Booking is not handled through microapp which will be taken care as follows. Send a JSON object as follows while leaving the microapp i.e while creating an itinerary.
 
