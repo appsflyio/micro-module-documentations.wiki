@@ -7,8 +7,8 @@ fetch_cities
 | KEY | DESCRIPTION |
 | ---|--- |
 | CITY_NAME | Name of city |
-| TTD | True or false ( True represents 'Things To Do' available is the city ) |
-| FNB | True or false ( True represents 'Food And Beverage' available is the city ) |
+| TTD | 'true' or 'false' ( True represents 'Things To Do' available is the city ) |
+| FNB | 'true' or 'false' ( True represents 'Food And Beverage' available is the city ) |
 
 ## Response Body
 ```
