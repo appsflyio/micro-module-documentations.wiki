@@ -1,0 +1,50 @@
+##  3.1 Fetch Oneway Flights
+
+##  Intent
+`oneway_flight_search`
+
+## Request Params Description
+| KEY | DESCRIPTION |
+| ---|--- |
+| ORIGIN | Name of city |
+| ORIGIN | Name of city |
+
+## Payload
+```
+{
+	"city_name":"$CITY_NAME"   
+}
+```
+
+## Response Params Description
+| KEY | DESCRIPTION |
+| ---|--- |
+| IMAGE | URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base URL)|
+| COUNT | Number of activities available for the collection |
+| COLLECTION_NAME| Name of the collection of activities |
+| COLLECTION_ID | Cleartrip ID for a collection  |
+| CITY_ID | Cleartrip ID for a city |
+
+## Response Body 
+```
+[
+ {
+    "image": "$IMAGE",
+    "count": $COUNT,
+    "collection_name": "$COLLECTION_NAME",
+    "collection_id": $COLLECTION_ID,
+    "city_id": $CITY_ID
+  },
+   ...
+]
+```
+
+## Error messages
+Some error messages, you might get an invalid search request. The HTTP response code, in this case, will be 400.
+
+|Status | Error message | Description |
+| ---| ---|--- |
+| 400 | city_name is required field | City is missing. |
+| 400 | There are no collections available. Please try another city | Collections List is not available for searched city or wrong city name. |
+ 
+ 
