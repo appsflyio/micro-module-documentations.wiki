@@ -11,7 +11,7 @@
     * [Local Activities Book Itinerary](https://github.com/appsflyio/micro-module-documentations/wiki/CT-Local-Activities-Book-Itinerary)
     * [Local Activities Retrieve Trip](https://github.com/appsflyio/micro-module-documentations/wiki/CT-Local-Activities-Retrieve-Trip)
   
-2. [Local Eatout](#local-eatout)
+2. [Local Eatout](#local-flights)
     * [Local Eatout Fetch City List](https://github.com/appsflyio/micro-module-documentations/wiki/CT-Local-Eatout-Fetch-City-List)
     * [Local Eatout Fetch Collections List](https://github.com/appsflyio/micro-module-documentations/wiki/CT-Local-Eatout-Fetch-Collection-List)
     * [Local Eatout Fetch Restaurants List](https://github.com/appsflyio/micro-module-documentations/wiki/CT-Local-Eatout-Fetch-Eatouts-List)
