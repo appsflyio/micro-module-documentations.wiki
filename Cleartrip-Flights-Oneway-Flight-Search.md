@@ -7,36 +7,112 @@
 | KEY | DESCRIPTION |
 | ---|--- |
 | ORIGIN | Name of city |
-| ORIGIN | Name of city |
+| DESTINATION | Name of city |
+| JOURNEY_DATE | Name of city |
+| ADULTS | Name of city |
+| CHILDREN | Name of city |
+| INFANTS | Name of city |
+
 
 ## Payload
 ```
 {
-	"city_name":"$CITY_NAME"   
+	"Origin":"$ORIGIN",
+        "Destination":"$DESTINATION",
+        "JourneyDate":"$JOURNEY_DATE",
+        "adults":"$ADULTS",
+        "children":"$CHILDREN",
+        "infants":"$INFANTS"
 }
 ```
 
 ## Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
-| IMAGE | URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base URL)|
-| COUNT | Number of activities available for the collection |
-| COLLECTION_NAME| Name of the collection of activities |
-| COLLECTION_ID | Cleartrip ID for a collection  |
-| CITY_ID | Cleartrip ID for a city |
+| fare | The fare breakup for each segment. Each segment is identified by a unique number.|
+| R or N | R stands for 'Refundable' and N stands for the 'Non-Refundable' |
+| HBAG | hand baggage Fare details.|
+| SPLRT | Special round-trip fare|
+| TTF | ttf |
+| SF | Service Fee |
+| AGC | Agency Commission |
+| AGC | Agency Commission |
+| AGC | Agency Commission |
+| AGC | Agency Commission |
 
 ## Response Body 
 ```
-[
- {
-    "image": "$IMAGE",
-    "count": $COUNT,
-    "collection_name": "$COLLECTION_NAME",
-    "collection_id": $COLLECTION_ID,
-    "city_id": $CITY_ID
-  },
-   ...
-]
+ "fare": {
+        "1": {
+            "R": {
+                "ttf": $TTF,
+                "sf": $SF,
+                "agc": $AGC,
+                "fs": $FS,
+                "otd": $OTD,
+                "udf_arr": $UDF_ARR,
+                "agt": $AGT,
+                "jnf": $JNF,
+                "pv": $PV,
+                "sbc": $SBC,
+                "kiwiintlrout": $KIWIINTLROUT,
+                "oct": $OCT,
+                "sbct": $SBCT,
+                "adfee": $ADFEE,
+                "pc": $PC,
+                "ncib": $NCIB,
+                "bc": "$BC",
+                "pr": $PR,
+                "agm": $AGM,
+                "agtf": $AGTF,
+                "fk": "$FK",
+                "fb": "$FB",
+                "ft": "$FT",
+                "nf": $NF,
+                "st": $ST,
+                "cns": "$CNS",
+                "bp": $BP,
+                "abp": $ABP,
+                "agtft": $AGTFT,
+                "kiwibagrecheck": $KIWIBAGRECHECK,
+                "rtd": $RTD,
+                "gst": $GST,
+                "t": $T,
+                "adf": $ADF,
+                "ctf": $CTF,
+                "cfee": $CFEE,
+                "udf_dep": $UDF_DEP,
+                "psf": $PSF,
+                "adtbp": $ADTBP,
+                "cf": $CF,
+                "agc_gst": $AGC_GST,
+                "oc": $OC,
+                "ds": $DS
+            },
+            "dfd": "$DFD"
+        }....,
+          "passengers": "$PASSENGERS",
+    "jsons": {
+             "newGdsSplrtFare": true,
+             "minDuration": 2,
+             "sgNewCCLogic": false,
+             "searchType": {
+             "roundTrip": false,
+             "displayCurrencyText": "Rs.",
+      "isIntl": false,
+      "multiCity": false,
+      "disp_currency": "INR",
+      "sellingCountry": "IN",
+      "currJsonPath": "/json/currency.INR.v20180221.js",
+      "BLR": "IN",
+      "DEL": "IN",
+      "flexiSearch": false,
+      "sellCurr": "INR"
+    },
+
+
+
+}
 ```
 
 ## Error messages
