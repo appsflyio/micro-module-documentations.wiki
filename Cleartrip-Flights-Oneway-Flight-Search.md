@@ -139,24 +139,53 @@
         }....,
           "passengers": "$PASSENGERS",
     "jsons": {
-             "newGdsSplrtFare": true,
-             "minDuration": 2,
-             "sgNewCCLogic": false,
+             "newGdsSplrtFare": $NEW_GDS_SPLRT_FARE,
+             "minDuration": $MIN_DURATION,
+             "sgNewCCLogic": $SG_NEW_CC_LOGIC,
              "searchType": {
-             "roundTrip": false,
-             "displayCurrencyText": "Rs.",
-      "isIntl": false,
-      "multiCity": false,
-      "disp_currency": "INR",
-      "sellingCountry": "IN",
-      "currJsonPath": "/json/currency.INR.v20180221.js",
-      "BLR": "IN",
-      "DEL": "IN",
-      "flexiSearch": false,
-      "sellCurr": "INR"
+             "roundTrip": $ROUNDTRIP,
+             "displayCurrencyText": "$DISPLAY_CURRENCY_TEXT",
+             "isIntl": $IS_INTL,
+             "multiCity": $MULTI_CITY,
+             "disp_currency": "$DISP_CURRENCY",
+             "sellingCountry": "$SELLING_COUNTRY",
+             "currJsonPath": "$CURR_JSONS_PATH",
+             "BLR": "$BLR",
+             "DEL": "$DEL",
+             "flexiSearch": $FLEX_SEARCH,
+             "sellCurr": "$SELL_CURR"
     },
-
-
+    "expiredSuppliers": {
+      
+    },
+    "cbc": $CBC,
+    "emiJson": "{}",
+    "deadLinkForKiwi": "$DEAD_LINK_FOR_KIWI",
+    "cfilter": $CFILTER,
+    "msfilter": $MSFILTER,
+    "zrcb": $ZRCB,
+    "minLayoverTime": $MIN_LAYOVER_TIME,
+    "ap": {
+      "$AIRPORT_CODE": {
+        "c": "$AIRPORT_CITY",
+        "n": "$AIRPORT_NAME"
+      }...,
+    },
+    "airline_names": {
+    },
+    "topLevelRateRules": "$TOP_LEVEL_RATE_RULES",
+    "cbt": $CBT,
+    "maxLayoverTime": $MAX_LAYOVER_TIME,
+    "rememberfilter": $REMEMBER_FILTER,
+    "sessionfilter": $SESSION_FILTER,
+    "jsonVer": "$JSONVER",
+    "fanf": $FANF,
+    "faof": $FAOF,
+    "maxDuration": $MAX_DURATION,
+    "nbs": "$NBS"
+  },
+  "sid": "$SID",
+  "expiredSupplier": $EXPIRED_SUPPLIER,
 
 }
 ```
