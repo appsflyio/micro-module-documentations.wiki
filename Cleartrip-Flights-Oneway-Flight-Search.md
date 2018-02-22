@@ -33,12 +33,58 @@
 | R or N | R stands for 'Refundable' and N stands for the 'Non-Refundable' |
 | HBAG | hand baggage Fare details.|
 | SPLRT | Special round-trip fare|
-| TTF | ttf |
-| SF | Service Fee |
-| AGC | Agency Commission |
-| AGC | Agency Commission |
-| AGC | Agency Commission |
-| AGC | Agency Commission |
+| ABP |	Adult Base Price |
+| ADF |	Airport Development Fee |
+| ADFEE | Air Dev Fee |
+| ADTBP | Original Adult Base Fare |
+| AGC |	Agency Commission |
+| AGM |	Agency Service Fee |
+| AGT |	Agency Commission Tax |
+| AGTF |Agency Transaction Fee |
+| AGTFT |Agency Transaction Fee Tax |
+| BC |	Booking Class |
+| BP |	Base Price |
+| CB |	Total Cash Back |
+| CF |	Congestion Fee |
+| CTF |	Cute Fee |
+| DS| 	Discount |
+| FB| 	Fare Basis Code |
+| FK| 	Fare Key |
+| FS| 	Fuel Surcharge |
+| FT| 	Fare Type |
+| JNF| 	JN fee |
+| NCIB| No Check In Baggage Allowed |
+| NF| 	Next Fare |
+| OC| 	Other Charges |
+| OCT| 	Other Charges And Taxes |
+| OTD| 	Onward Total Duration |
+| PC| 	Promo Code |
+| PR| 	Total Price |
+| PSF| 	Passenger Service Fee |
+| PV| 	Policy Violated |
+| RTD| 	Return Total Duration |
+| SF |	Service Fee |
+| ST |	Service Tax |
+| T |	Total Tax |
+| TTF |	ttf |
+| UDF_ARR | User Dev Fee Arrival |
+| UDF_DEP | User Dev Fee|
+| CNF |	Cheapest Normal Fare |
+| PCL |	Promo Codes List |
+| CP |	Cheapest Fare |
+| OP |	Original Price |
+| CC |	Combo Code |
+| BSFL |Bs Filtered |
+| CHPL |Change Planes |
+| INTLCHPL |Intl Change Planes |
+| CID |	Credential Id |
+| RRS |	Rate Rules |
+| BW |	Baggage Weight |
+| SBC |	Swacha Bharat Cess |
+| SBCT |Cleartrip Swacha Bharat Cess |
+| CFEE |Convinience Fee |
+| CORP |CORP Fare|
+| MR |	Mini Rule |
 
 ## Response Body 
 ```
