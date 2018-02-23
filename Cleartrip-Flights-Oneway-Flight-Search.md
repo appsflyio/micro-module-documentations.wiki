@@ -117,6 +117,65 @@
 | DFD |	Default Display |
 | OAC |	Operating Airline Code |
 | BG |	Free Baggage Info |
+|MAPPING| Mapping provides the details for mapping of the segments with the fare to build the solution for onward|
+|MAPPING.ONWARD|Mapping will be onward in case of domestic one-way |
+|MAPPING.ONWARD.NO_OF_LEGS|No of Stops in the total journey. EX: Non-stop, 1 stop etc. |
+|MAPPING.ONWARD.SID|Cleartrip Id for the Supplier|
+|MAPPING.ONWARD.START_TIME|Start time of the journey |
+|MAPPING.ONWARD.END_TIME|End time of the journey |
+|MAPPING.ONWARD.SOURCE_CITY|Source City of the journey |
+|MAPPING.ONWARD.DESTINATION_CITY|Destination City of the journey |
+|MAPPING.ONWARD.SOURCE_CITY_CODE|Source City Code of the journey |
+|MAPPING.ONWARD.DESTINATION_CITY_CODE|Destination City Code of the journey |
+|MAPPING.ONWARD.CONTENT_DETAILS| Array. Details of onward flights in mapped with content |
+|MAPPING.ONWARD.CONTENT_DETAILS.CONTENT_ID| Cleartrip ID for the content |
+|MAPPING.ONWARD.CONTENT_DETAILS.ITINERARY| Via details for the flight |
+|MAPPING.ONWARD.CONTENT_DETAILS.SRC| Source of the journey |
+|MAPPING.ONWARD.CONTENT_DETAILS.DEST|Destination of the journey |
+|MAPPING.ONWARD.CONTENT_DETAILS.SRC_AIRPORT_NAME| Source airport name of the journey |
+|MAPPING.ONWARD.CONTENT_DETAILS.DEST_AIRPORT_NAME | Destination airport name of the journey |
+|MAPPING.ONWARD.CONTENT_DETAILS.ARR_TIME | Arrival Time of the journey |
+|MAPPING.ONWARD.CONTENT_DETAILS.FLIGHT_KEY | Flight Key of the flight |
+|MAPPING.ONWARD.CONTENT_DETAILS.DURATION | Duration of the journey |
+|MAPPING.ONWARD.CONTENT_DETAILS.DEPARTURE_DATE | Departure Date of the journey |
+|MAPPING.ONWARD.CONTENT_DETAILS.SOURCE_CITY | Source City of the journey |
+|MAPPING.ONWARD.CONTENT_DETAILS.DESTINATION_CITY | Destination City of the journey |
+|MAPPING.ONWARD.CONTENT_DETAILS.AIRLINE_CODE | Airline Code of the airline |
+|MAPPING.ONWARD.CONTENT_DETAILS.AIRLINE | Airline Name |
+|MAPPING.ONWARD.CONTENT_DETAILS.FLIGHT_IMAGE | Airline Image |
+|MAPPING.ONWARD.CONTENT_DETAILS.FLIGHT_NUMBER | Flight Number of the flight |
+|MAPPING.ONWARD.CONTENT_DETAILS.DEPT_TIME | Departure Time of the flight |
+|MAPPING.ONWARD.CONTENT_DETAILS.LAYOFFTIME | Layover Time of the Journey |
+|MAPPING.ONWARD.FARE_DETAILS| Object. Details of fare of flights by mapping with fare |
+|MAPPING.ONWARD.FARE_DETAILS.FARE_KEY| Fare key of the fare|
+|MAPPING.ONWARD.FARE_DETAILS.TICKET_AMOUNT| Ticket Price of the journey |
+|MAPPING.ONWARD.FARE_DETAILS.REFUNDABLE_STATUS| 'Refundable' if the amount is refundable else 'Non-Refundable'|
+
+
+
+ "contentId": "$CONTENT_ID",
+            "itinerary": "$ITINERARY",
+            "src": "$SRC",
+            "dest": "$DEST",
+            "srcAirportName": "$SRC_AIRPORT_NAME",
+            "destAirportName": "$DEST_AIRPORT_NAME",
+            "arrTime": "$ARR_TIME",
+            "flightKey": "$FLIGHT_KEY",
+            "duration": $DURATION,
+            "departureDate": "$DEPARTURE_DATE",
+            "sourceCity": "$SOURCE_CITY",
+            "destinationCity": "$DESTINATION_CITY",
+            "supplier": "$SUPPLIER",
+            "airlineCode": "$AIRLINE_CODE",
+            "airline": "$AIRLINE",
+            "flightNumber": "$FLIGHT_NUMBER",
+            "flightImage": "$FLIGHT_IMAGE",
+            "deptTime": "$DEPT_TIME",
+            "layOffTime": "$LAYOFFTIME"
+          }...,
+
+
+
 
 
 
@@ -248,7 +307,7 @@
         "fareDetails": {
           "fareKey": "$FARE_KEY",
           "ticketAmount": $TICKET_AMOUNT,
-          "refundableStatus": "$REFUNDABLE_STATUS"
+          "refundableStatus": "$REFUNDABLE_STATUS" 
         },
         "noOfLegs": "$NO_OF_LEGS",
         "sid": "$SID",
