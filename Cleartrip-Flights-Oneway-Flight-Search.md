@@ -6,12 +6,12 @@
 ## Request Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
-| ORIGIN | Name of city |
-| DESTINATION | Name of city |
-| JOURNEY_DATE | Name of city |
-| ADULTS | Name of city |
-| CHILDREN | Name of city |
-| INFANTS | Name of city |
+| ORIGIN | Name of origin city |
+| DESTINATION | Name of destination city |
+| JOURNEY_DATE | Travel Date |
+| ADULTS | No. of Adults |
+| CHILDREN | No. of Children |
+| INFANTS | No. of Innfants |
 
 
 ## Payload
@@ -84,9 +84,42 @@
 | SBCT |Cleartrip Swacha Bharat Cess |
 | CFEE |Convinience Fee |
 | CORP |CORP Fare|
-| MR |	Mini Rule |
+| PASSENGERS |	No. of passengers |
+| JSONS | Object which has info about airline names, source, destination etc |
+| JSONS.SEARCH_TYPE | Object gives complete info the journey type, search type etc |
+| JSONS.SEARCH_TYPE.DIAPLAY_CURRENCY_TEXT | Tells the currency type text, Ex: Rs., etc |
+| JSONS.SEARCH_TYPE.IS_INTL | Refers boolean value |
+| JSONS.SEARCH_TYPE.MULTY_CITY | Refers the boolean value where 'true' represents the multi city and 'false' represents journey is not multi city |
+| JSONS.SEARCH_TYPE.DISP_CURRENCY | Type of the currency, Ex: INR, USD etc |
+| JSONS.SEARCH_TYPE.SRC | Source city code  |
+| JSONS.SEARCH_TYPE.DEST | Destination city code  |
+| JSONS.SEARCH_TYPE.COUNTRY | Where source and destination located |
+| JSONS.AP | Object which contains airport name, code and location |
+| JSONS.AP.AIRPORT_CODE | Airport code of the respective airports |
+| JSONS.AP.AIRPORT_CITY | City of the airport located |
+| SID | Cleartrip ID for Supplier |
+| A |	Arrival Time |
+| AD |	Arrival Date |
+| AT |	Arrival Terminal |
+| DD |	Day Difference |
+| DR |	Duration |
+| DT |	Departure terminal |
+| FK |	Flight Key |
+| FR |	From City |
+| OA |	Operating Airline |
+| SA |	Seats Available |
+| TO |	To City |
+| V |	Via Details |
+| OAL |	Opaque Airline |
+| C |	Domestic |
+| PCR |	Plating Carriers |
+| CT |	Cabin Type |
+| DFD |	Default Display |
+| OAC |	Operating Airline Code |
+| BG |	Free Baggage Info |
 
-## Response Body 
+
+
 ```
  "fare": {
         "1": {
@@ -150,9 +183,9 @@
              "disp_currency": "$DISP_CURRENCY",
              "sellingCountry": "$SELLING_COUNTRY",
              "currJsonPath": "$CURR_JSONS_PATH",
-             "BLR": "$BLR",
-             "DEL": "$DEL",
-             "flexiSearch": $FLEX_SEARCH,
+             "$SRC": "$COUNTRY",
+             "$DEST": "$COUNTRY",
+             "flexiSearch": $FLEXI_SEARCH,
              "sellCurr": "$SELL_CURR"
     },
     "expiredSuppliers": {
@@ -186,7 +219,66 @@
   },
   "sid": "$SID",
   "expiredSupplier": $EXPIRED_SUPPLIER,
-
+"mapping": {
+    "onward": [
+     {
+        "contentDetails": [
+          {
+            "contentId": "$CONTENT_ID",
+            "itinerary": "$ITINERARY",
+            "src": "$SRC",
+            "dest": "$DEST",
+            "srcAirportName": "$SRC_AIRPORT_NAME",
+            "destAirportName": "$DEST_AIRPORT_NAME",
+            "arrTime": "$ARR_TIME",
+            "flightKey": "$FLIGHT_KEY",
+            "duration": $DURATION,
+            "departureDate": "$DEPARTURE_DATE",
+            "sourceCity": "$SOURCE_CITY",
+            "destinationCity": "$DESTINATION_CITY",
+            "supplier": "$SUPPLIER",
+            "airlineCode": "$AIRLINE_CODE",
+            "airline": "$AIRLINE",
+            "flightNumber": "$FLIGHT_NUMBER",
+            "flightImage": "$FLIGHT_IMAGE",
+            "deptTime": "$DEPT_TIME",
+            "layOffTime": "$LAYOFFTIME"
+          }...,
+        ],
+        "fareDetails": {
+          "fareKey": "$FARE_KEY",
+          "ticketAmount": $TICKET_AMOUNT,
+          "refundableStatus": "$REFUNDABLE_STATUS"
+        },
+        "noOfLegs": "$NO_OF_LEGS",
+        "sid": "$SID",
+        "startTime": "$START_TIME",
+        "endTime": "$END_TIME",
+        "sourceCity": "$SOURCE_CITY",
+        "destinationCity": "$DESTINATION_CITY",
+        "sourceCityCode": "$SOURCE_CITY_CODE",
+        "destinationCityCode": "$DESTINATION_CITY_CODE"
+      }...,
+   ]
+},
+"content": {
+    "1": {
+      "sa": $SA,
+      "dd": $DD,
+      "tsa": $TSA,
+      "cpt": $CPT,
+      "cet": $CET,
+      "fr": "$FR",
+      "to": "$FR",
+      "fk": "$FK",
+      "v": "$V",
+      "ad": "$AD",
+      "at": "$AT,
+      "oa": "$OA",
+      "a": "$A",
+      "dr": $DR
+    }...,
+ }
 }
 ```
 
@@ -195,7 +287,6 @@ Some error messages, you might get an invalid search request. The HTTP response 
 
 |Status | Error message | Description |
 | ---| ---|--- |
-| 400 | city_name is required field | City is missing. |
-| 400 | There are no collections available. Please try another city | Collections List is not available for searched city or wrong city name. |
- 
+| 400 | Depart-date date can not be less than todays date | Depart date should be same as or greater than current date |
+| 400 | Total number of passengers in a booking cannot exceed 9. | No of adults, children and infants should not be greater than 9 |
  
