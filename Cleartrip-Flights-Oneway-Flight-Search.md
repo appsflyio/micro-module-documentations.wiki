@@ -151,34 +151,6 @@
 |MAPPING.ONWARD.FARE_DETAILS.TICKET_AMOUNT| Ticket Price of the journey |
 |MAPPING.ONWARD.FARE_DETAILS.REFUNDABLE_STATUS| 'Refundable' if the amount is refundable else 'Non-Refundable'|
 
-
-
- "contentId": "$CONTENT_ID",
-            "itinerary": "$ITINERARY",
-            "src": "$SRC",
-            "dest": "$DEST",
-            "srcAirportName": "$SRC_AIRPORT_NAME",
-            "destAirportName": "$DEST_AIRPORT_NAME",
-            "arrTime": "$ARR_TIME",
-            "flightKey": "$FLIGHT_KEY",
-            "duration": $DURATION,
-            "departureDate": "$DEPARTURE_DATE",
-            "sourceCity": "$SOURCE_CITY",
-            "destinationCity": "$DESTINATION_CITY",
-            "supplier": "$SUPPLIER",
-            "airlineCode": "$AIRLINE_CODE",
-            "airline": "$AIRLINE",
-            "flightNumber": "$FLIGHT_NUMBER",
-            "flightImage": "$FLIGHT_IMAGE",
-            "deptTime": "$DEPT_TIME",
-            "layOffTime": "$LAYOFFTIME"
-          }...,
-
-
-
-
-
-
 ```
  "fare": {
         "1": {
