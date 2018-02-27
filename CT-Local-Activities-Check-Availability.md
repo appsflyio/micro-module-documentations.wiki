@@ -8,7 +8,7 @@
 
 | KEYWORD | DESCRIPTION |
 | ---|--- |
-| RATE_ID | Rate id from activity details API |
+| RATE_ID | Rate id (rate_id) from activity details API |
 
 ## Payload
 ```
