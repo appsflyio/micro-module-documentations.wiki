@@ -1,4 +1,4 @@
-##  3.2 Fetch Oneway Flights
+##  3.2 Fetch Roundtrip Flights
 
 ##  Intent
 `roundtrip_flight_search`
