@@ -54,11 +54,7 @@
         }
       ]
     }
-
-  }
-
-
-
+```
 ## Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
