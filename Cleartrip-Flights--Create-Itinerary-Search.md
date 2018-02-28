@@ -188,4 +188,4 @@ Some error messages, you might get an invalid search request. The HTTP response 
 
 |Status | Error message | Description |
 | ---| ---|--- |
-| 512 | The flight you were trying to book is no longer available. Please pick a different flight option.| Depart date should be same as or greater than current date |
+| 512 | The flight you were trying to book is no longer available. Please pick a different flight option.| Flight is not avaliable |
