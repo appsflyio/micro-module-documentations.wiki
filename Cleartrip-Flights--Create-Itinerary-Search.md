@@ -182,8 +182,14 @@
     }
 }
 ```
+
 ## Error messages
 Some error messages, you might get an invalid search request. The HTTP response code, in this case, will be 400.
-| Status | Error message | Description |
+
+|Status | Error message | Description |
 | ---| ---|--- |
-| 512 | | |
+| 400 | Depart-date date cannot be less than today's date | Depart date should be same as or greater than current date |
+| 400 | Total number of passengers in a booking cannot exceed 9. | No of adults, children and infants should not be greater than 9 |
+| 400 |Origin is a required field. | Origin is missing |
+| 400 |Destination is a required field. | Destination is missing |
+ 
