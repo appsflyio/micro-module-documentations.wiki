@@ -186,4 +186,4 @@
 Some error messages, you might get an invalid search request. The HTTP response code, in this case, will be 400.
 | Status | Error message | Description |
 | ---| ---|--- |
-| 512 | The flight you were trying to book is no longer available. Please pick a different flight option|No flights avilable |
+| 512 | | |
