@@ -19,7 +19,7 @@
 ```
 {
   "itinerary_id":"$ITINERARY_ID",
-  "$USER_DETAILS":{
+  "$user_details":{
   	 	"title" : "$TITLE",
 		"firstName": "$FIRST_NAME",
 		"lastName" : "$LAST_NAME",
