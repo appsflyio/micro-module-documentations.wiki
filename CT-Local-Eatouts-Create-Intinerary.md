@@ -47,6 +47,8 @@
 | END_TIME | End time of this activity |
 | TOT | Total price of this activity |
 | DISPLAY_NAMES | Display name for this activity |
+| WEB_URL | Cleartrip website page for create Itinerary |
+
 
 
 ## Response Body
@@ -62,7 +64,8 @@
 	dur_d : "$DUR_D",
 	dur_h : "$DUR_H",
 	crc : "$CRC",
-	displayNames : "$DISPLAY_NAMES"
+	displayNames : "$DISPLAY_NAMES", 
+        "web_url": "$WEB_URL"
 }
  ```
 
