@@ -32,7 +32,9 @@
 | VARIANTS.PRICE | Price of Variants of an eat out |
 | VARIANTS.NAME | Name of Variants of an eat out |
 | VARIANTS.CUISINE | List of cuisines in variant |
-| VARIANTS.VARIATION_ID | Cleartrip ID of the Variant.  |
+| VARIANTS.VARIATION_ID | Cleartrip ID of the Variant.|
+| WEB_URL | Cleartrip website page for activity list |
+
 
 ### Response Body 
 ```
@@ -58,7 +60,9 @@
     ]
   },
  ....
-]
+{
+   "web_url": "$WEB_URL"
+}]
 ```
 
 ## Error messages
