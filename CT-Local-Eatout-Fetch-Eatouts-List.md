@@ -33,7 +33,7 @@
 | VARIANTS.NAME | Name of Variants of an eat out |
 | VARIANTS.CUISINE | List of cuisines in variant |
 | VARIANTS.VARIATION_ID | Cleartrip ID of the Variant.|
-| WEB_URL | Cleartrip website page for activity list |
+| WEB_URL | Cleartrip website page for eatout list |
 
 
 ### Response Body 
