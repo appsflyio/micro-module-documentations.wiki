@@ -19,7 +19,6 @@
 | itinerary_data.VARIANTION_ID |Cleartrip ID for the variant  |
 | itinerary_data.SCR | Currency of country ex -  INR (India) |
 | itinerary_data.SCT | City initials ex-IN (India) |
-| itinerary_data.WEB_URL | Cleartrip website page for create Itinerary |
 
 ## Payload
 ```
@@ -52,6 +51,7 @@
 | END_TIME | End time of this activity |
 | TOT | Total price of this activity |
 | DISPLAY_NAMES | Display name for this activity |
+| WEB_URL | Cleartrip website page for create Itinerary |
 
 
 ## Response Body
