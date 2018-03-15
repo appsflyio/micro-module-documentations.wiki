@@ -19,6 +19,7 @@
 | itinerary_data.VARIANTION_ID |Cleartrip ID for the variant  |
 | itinerary_data.SCR | Currency of country ex -  INR (India) |
 | itinerary_data.SCT | City initials ex-IN (India) |
+| itinerary_data.WEB_URL | Cleartrip website page for create Itinerary |
 
 ## Payload
 ```
@@ -32,7 +33,9 @@
 		 "scr":"$SCR",
 		 "sct":"$SCT",
 		 "no_of_children":$NO_OF_CHILDREN,
-		 "no_of_adults":$NO_OF_ADULTS
+		 "no_of_adults":$NO_OF_ADULTS,
+                 "web_url": "$WEB_URL"
+
   	}
 }
 ```
