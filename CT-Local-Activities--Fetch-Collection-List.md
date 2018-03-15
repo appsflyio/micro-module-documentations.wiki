@@ -18,6 +18,7 @@
 ## Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
+| WEB_URL| Cleartrip website URL.|
 |collections| Array with all available collection list for the city.|
 |editorials| Array with all available collection list for the city for an editor choice.|
 | collections.IMAGE | URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base URL)|
@@ -33,6 +34,7 @@
 ## Response Body 
 ```
 {
+ "web_url": "$WEB_URL",
  "$collections": [
         {
              "image": "$IMAGE",
