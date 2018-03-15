@@ -7,11 +7,19 @@
 | KEYWORD | DESCRIPTION |
 | ---|--- |
 | TRIP_ID | Trip id from book itinerary API |
-
+| contactDetails | Object with name and email |
+| contactDetails.EMAIL | Email of the user where booking information will be sent |
+| contactDetails.NAME | Name of the user |
+| PAYMENT_METHOD | Mode of the payment specified by the user |
 ## Payload
 ```
 {
-  	"trip_id": "$TRIP_ID"
+  	"trip_id": "$TRIP_ID",
+  	"$contactDetails":{
+  		"email":"$EMAIL",
+  		"name":"$NAME"
+  	},
+  	"payment_method":"$PAYMENT_METHOD"
 }
 ```
 ## Response Params Description
