@@ -18,6 +18,8 @@
 ## Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
+|collections| Array with all available collection list for the city.|
+|editorials| Array with all available collection list for the city for an editor choice.|
 | IMAGE | URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base URL)|
 | COUNT | Number of activities available for the collection |
 | COLLECTION_NAME| Name of the collection of activities |
@@ -26,16 +28,25 @@
 
 ## Response Body 
 ```
-[
- {
-    "image": "$IMAGE",
-    "count": $COUNT,
-    "collection_name": "$COLLECTION_NAME",
-    "collection_id": $COLLECTION_ID,
-    "city_id": $CITY_ID
-  },
-   ...
-]
+{
+ "$collections": [
+        {
+             "image": "$IMAGE",
+             "count": $COUNT,
+             "collection_name": "$COLLECTION_NAME",
+             "collection_id": $COLLECTION_ID,
+             "city_id": $CITY_ID
+        },..
+    ],
+    "$editorials":[
+        {
+             "image": "$IMAGE",
+             "collection_name": "$COLLECTION_NAME",
+             "collection_id": $COLLECTION_ID,
+             "city_id": $CITY_ID
+        }...,      
+     ]
+}
 ```
 
 ## Error messages
