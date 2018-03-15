@@ -20,11 +20,15 @@
 | ---|--- |
 |collections| Array with all available collection list for the city.|
 |editorials| Array with all available collection list for the city for an editor choice.|
-| IMAGE | URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base URL)|
-| COUNT | Number of activities available for the collection |
-| COLLECTION_NAME| Name of the collection of activities |
-| COLLECTION_ID | Cleartrip ID for a collection  |
-| CITY_ID | Cleartrip ID for a city |
+| collections.IMAGE | URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base URL)|
+| collections.COUNT | Number of activities available for the collection |
+| collections.COLLECTION_NAME| Name of the collection of activities |
+| collections.COLLECTION_ID | Cleartrip ID for a collection  |
+| collections.CITY_ID | Cleartrip ID for a city |
+| editorials.IMAGE | URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base URL)|
+| editorials.COLLECTION_NAME| Name of the collection of activities |
+| editorials.COLLECTION_ID | Cleartrip ID for a collection  |
+| editorials.CITY_ID | Cleartrip ID for a city |
 
 ## Response Body 
 ```
