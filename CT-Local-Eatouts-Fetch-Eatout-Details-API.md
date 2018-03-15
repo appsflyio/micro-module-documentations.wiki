@@ -66,6 +66,8 @@
 | RATES.WHEN.TIMINGS | Timings of an eat out |
 | RATES.INCLUSIONS | Inclusions for an eat out |
 | RATES.RATE_NAME | Name of the rates |
+| WEB_URL | Cleartrip website page for Eatout details  |
+
 
 ## Response Body 
 ```
@@ -138,7 +140,9 @@
         "city_id": $CITY_ID,
         "locality_name": "$LOCALITY_NAME"
     },
-    "ratings": {$RATINGS}   
+    "ratings": {$RATINGS},
+    "web_url": "$WEB_URL"
+   
 }
 ```
 
