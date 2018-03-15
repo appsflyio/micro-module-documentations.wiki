@@ -28,6 +28,7 @@
 | VARIATION_ID | Cleartrip ID for a variant |
 | CITY_ID | Cleartrip ID for a city |
 | LOCALITY | locality name of the activity |
+| WEB_URL | Cleartrip website page for activity list |
 
 ## Response Body 
 ```
@@ -41,8 +42,10 @@
     "city_id": "$CITY_ID",
     "locality": "$LOCALITY"
   },
-  ...  
-]
+  ...
+{
+   "web_url": "$WEB_URL"
+}]
 ```
 
 ## Error messages
