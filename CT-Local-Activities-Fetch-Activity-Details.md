@@ -70,11 +70,11 @@
 | RATES.RATE_NAME | Name of the rates |
 | RATES.ORDER | Order of the rates |
 | RATES.ABOUT | About the rates |
-| HIGHLGHTS | List of highlights for an activity |
-| MIN_PRICE | Minimun price of an activity |
+| HIGHLIGHTS | List of highlights for an activity |
+| MIN_PRICE | Minimum price of an activity |
 | VARIATION_ID |Cleartrip ID for a variation(null if no variation exists) |
 | GROUP_ACTIVITY | True or false (true represents activity is a group activity and false represents activity is not a group activity)|
-
+| WEB_URL | Cleartrip website page for activity details  |
 ### Response Body 
 ```
 {
@@ -157,7 +157,8 @@
     ],
     "min_price": $MIN_PRICE,
     "variation_id": $VARIATION_ID,
-    "group_activity": $GROUP_ACTIVITY    
+    "group_activity": $GROUP_ACTIVITY,
+    "web_url": "$WEB_URL"
 }
 ```
 
