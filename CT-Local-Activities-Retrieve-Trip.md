@@ -25,30 +25,29 @@
 ## Response Params Description
 | KEY | DESCRIPTION |
 | ---|--- |
-| TRIP | JSON object with the trip's details |
-| TRIP.ACTIVITY | Number of the activities selected |
-| TRIP.BOOKING_STATUS | Status of Booking.(Pass/Fail)(P/F) |
-| TRIP.CREATED_AT | Time of booking |
-| TRIP.CURRENCY | The currency in which the prices of activities are displayed |
-| TRIP.END_DATE_TIME | Activities end date and time |
-| TRIP.EXPRESS_CHECKOUT | Express Checkout availability.Returns null if not available|
-| TRIP.HAS_WALLET_PROMOTION | Wallet promotion availability.Returns null if not available |
-| TRIP.HOTEL | Number of hotels for the activity(if exists) |
-| TRIP.ITINERARY_ID | Cleartrip ID for generated itinerary ID |
-| TRIP.START_DATE_TIME | Activity start date and time |
-| TRIP.TRIP_KEY | Cleartrip Key for the trip |
-| TRIP.TRIP_NAME | Name of the trip  |
-| TRIP.TRIP_REF | Cleartrip Reference for the trip  |
-| TRIP.TRIP_TYPE | Type of the trip  |
+| ACTIVITY | Number of the activities selected |
+| BOOKING_STATUS | Status of Booking.(Pass/Fail)(P/F) |
+| CREATED_AT | Time of booking |
+| CURRENCY | The currency in which the prices of activities are displayed |
+| END_DATE_TIME | Activities end date and time |
+| EXPRESS_CHECKOUT | Express Checkout availability.Returns null if not available|
+| HAS_WALLET_PROMOTION | Wallet promotion availability.Returns null if not available |
+| HOTEL | Number of hotels for the activity(if exists) |
+| ITINERARY_ID | Cleartrip ID for generated itinerary ID |
+| START_DATE_TIME | Activity start date and time |
+| TRIP_KEY | Cleartrip Key for the trip |
+| TRIP_NAME | Name of the trip  |
+| TRIP_REF | Cleartrip Reference for the trip  |
+| TRIP_TYPE | Type of the trip  |
 | TRIP.CONTACT_DETAILS |  Contact details Provided at itinerary creation  |
-| TRIP.TRAVELLERS_DETAILS | List of the Travellers  |
-| TRIP.ACTIVITIES_BOOKINGS | List of the Activity Locations  |
-| TRIP.ACTIVITIES_BOOKINGS.ACTIVITY_INFOS | List of activity Booking related information  |
-| TRIP.ACTIVITIES_BOOKINGS.ACTIVITY_ORGANISER_DETAILS | List of details about organizer of the activity  |
+| TRAVELLERS_DETAILS | List of the Travellers  |
+| ACTIVITIES_BOOKINGS | List of the Activity Locations  |
+| ACTIVITIES_BOOKINGS.ACTIVITY_INFOS | List of activity Booking related information  |
+| ACTIVITIES_BOOKINGS.ACTIVITY_ORGANISER_DETAILS | List of details about organizer of the activity  |
 
 ## Response Body
 ```
-{  "trip": {
+{ 
                 "activity": $ACTIVITY,
                 "amount": "$AMOUNT",
                 "booking_status": "$BOOKING_STATUS",
@@ -106,7 +105,7 @@
                     "inclusions": "$INCLUSIONS",
                     "longitude": "$LONGITUDE"
                 }
-            }
+            
 }
 ```
 
