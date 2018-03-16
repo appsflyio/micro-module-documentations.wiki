@@ -34,7 +34,7 @@
 | VARIANTS.CUISINE | List of cuisines in variant |
 | VARIANTS.VARIATION_ID | Cleartrip ID of the Variant.|
 | WEB_URL | Cleartrip website page for eatout list |
-
+| EATOUT_DETAIL_URL | Cleartrip website page for eatout details page |
 
 ### Response Body 
 ```
@@ -55,7 +55,8 @@
         "cuisine": [
           "$CUISINE"
         ],
-        "variation_id": $VARIATION_ID
+        "variation_id": $VARIATION_ID,
+         "eatout_detail_url": "$EATOUT_DETAIL_URL"
       }
     ]
   },
