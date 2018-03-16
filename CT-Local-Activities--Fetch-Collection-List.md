@@ -26,10 +26,12 @@
 | collections.COLLECTION_NAME| Name of the collection of activities |
 | collections.COLLECTION_ID | Cleartrip ID for a collection  |
 | collections.CITY_ID | Cleartrip ID for a city |
+| collections.COLLECTION_URL| Web URL for collection |
 | editorials.IMAGE | URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base URL)|
 | editorials.COLLECTION_NAME| Name of the collection of activities |
 | editorials.COLLECTION_ID | Cleartrip ID for a collection  |
 | editorials.CITY_ID | Cleartrip ID for a city |
+| editorials.COLLECTION_URL| Web URL for collection |
 
 ## Response Body 
 ```
@@ -41,7 +43,9 @@
              "count": $COUNT,
              "collection_name": "$COLLECTION_NAME",
              "collection_id": $COLLECTION_ID,
-             "city_id": $CITY_ID
+             "city_id": $CITY_ID,
+             "collection_url": "$COLLECTION_URL"
+
         },..
     ],
     "$editorials":[
@@ -49,7 +53,8 @@
              "image": "$IMAGE",
              "collection_name": "$COLLECTION_NAME",
              "collection_id": $COLLECTION_ID,
-             "city_id": $CITY_ID
+             "city_id": $CITY_ID,
+             "collection_url": "$COLLECTION_URL"
         }...,      
      ]
 }
