@@ -54,8 +54,10 @@
              "collection_name": "$COLLECTION_NAME",
              "collection_id": $COLLECTION_ID,
              "city_id": $CITY_ID,
-             "collection_url": "$COLLECTION_URL"
-
+             "collection_url": "$COLLECTION_URL",
+             "categories": [
+               "$CATEGORY_ID",...
+             ]
         },..
     ],
 "featured": [
