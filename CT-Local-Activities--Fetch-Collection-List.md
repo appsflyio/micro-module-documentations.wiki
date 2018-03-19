@@ -47,7 +47,7 @@
 ```
 {
  "web_url": "$WEB_URL",
- "$collections": [
+ "collections": [
         {
              "image": "$IMAGE",
              "count": $COUNT,
@@ -58,7 +58,7 @@
 
         },..
     ],
- "$featured": [
+"featured": [
         {
              "image": "$IMAGE",
              "collection_name": "$COLLECTION_NAME",
@@ -67,7 +67,7 @@
              "collection_url": "$COLLECTION_URL"
         },..
     ],
-    "$editorials":[
+"editorials":[
         {
              "image": "$IMAGE",
              "collection_name": "$COLLECTION_NAME",
@@ -76,7 +76,7 @@
              "collection_url": "$COLLECTION_URL"
         }...,      
      ],
-    "$categories":[
+"categories":[
         {
              "name": "$CATEGORY_NAME",
              "rank": $CATEGORY_RANK,
