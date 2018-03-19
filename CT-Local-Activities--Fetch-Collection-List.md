@@ -21,18 +21,22 @@
 | WEB_URL| Cleartrip website URL.|
 |collections| Array with all available collection list for the city.|
 |editorials| Array with all available collection list for the city for an editor choice.|
+|categories| Array with all available categories list for the city.|
 | collections.IMAGE | URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base URL)|
 | collections.COUNT | Number of activities available for the collection |
 | collections.COLLECTION_NAME| Name of the collection of activities |
 | collections.COLLECTION_ID | Cleartrip ID for a collection  |
 | collections.CITY_ID | Cleartrip ID for a city |
 | collections.COLLECTION_URL| Web URL for collection |
+| collections.CATEGORIES| Array of categories linked with current Collection. |
 | editorials.IMAGE | URL path of the image (Image can be obtained by prefixing "http://ui.cltpstatic.com/" or "http://apistaging.cleartrip.com/" as base URL)|
 | editorials.COLLECTION_NAME| Name of the collection of activities |
 | editorials.COLLECTION_ID | Cleartrip ID for a collection  |
 | editorials.CITY_ID | Cleartrip ID for a city |
 | editorials.COLLECTION_URL| Web URL for collection |
-
+| categories.NAME| Name of the category |
+| categories.RANK| Rank of the category |
+| categories.ID| Id of the category, also present in collection linked with the current category |
 ## Response Body 
 ```
 {
@@ -55,6 +59,13 @@
              "collection_id": $COLLECTION_ID,
              "city_id": $CITY_ID,
              "collection_url": "$COLLECTION_URL"
+        }...,      
+     ],
+    "$categories":[
+        {
+             "name": "$CATEGORY_NAME",
+             "rank": $CATEGORY_RANK,
+             "id": "$CATEGORY_ID"
         }...,      
      ]
 }
