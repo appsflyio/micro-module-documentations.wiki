@@ -15,10 +15,6 @@
 ```
 {
   	"trip_id": "$TRIP_ID",
-  	"$contactDetails":{
-  		"email":"$EMAIL",
-  		"name":"$NAME"
-  	},
   	"payment_method":"$PAYMENT_METHOD"
 }
 ```
