@@ -33,22 +33,21 @@
 
 ## Response Body 
 ```
-[
-   {
-    "image": "$IMAGE",
-    "price": $PRICE,
-    "activity_name": "$NAME",
-    "activity_id": $ACTIVITY_ID,
-    "variation_id": $VARIATION_ID,
-    "city_id": "$CITY_ID",
-    "locality": "$LOCALITY",
-     "activity_detail_url": "$ACTIVITY_DETAIL_URL"
-
-  },
-  ...
 {
-   "web_url": "$WEB_URL"
-}]
+  "activity_list": [
+    {
+      "image": "$IMAGE",
+      "price": $PRICE,
+      "activity_name": "$ACTIVITY_NAME",
+      "activity_id": $ACTIVITY_ID,
+      "variation_id": $VARIATION_ID,
+      "city_id": "$CITY_ID",
+      "locality": "$LOCALITY",
+      "activity_detail_url": "$ACTIVITY_DETAIL_URL"
+    },..
+  ],
+  "web_url": "$WEB_URL"
+}
 ```
 
 ## Error messages
