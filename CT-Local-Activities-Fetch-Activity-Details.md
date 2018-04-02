@@ -48,6 +48,15 @@
 | RATINGS.REVIEW_COUNT | Total count of reviews |
 | RATINGS.REVIEW | Array of reviews |
 | PUBLISHED_TIME | Date and time of an activity published |
+| supplier_details | JSON Object with supplier details |
+| supplier_details.IMAGE | Image of the supplier|
+| supplier_details.NAME | Name of the supplier |
+| supplier_details.RATING | Rating of the supplier |
+| supplier_details.DESCRIPTION |Description of the supplier |
+| supplier_details.ID | Id of the supplier|
+| supplier_details.ACTIVITY_PROVIDER_NAME | Activity Provider Name |
+| supplier_details.IS_VERIFIED | True or False value. 'true' represents verified supplier where 'false' represents supplier is not verified|
+| supplier_details.EMAIL | Email of the supplier |
 | MEETING_POINT | Meeting points of the activity if available else null |
 | PICKUP_POINTS | Pickup points of the activity if available else null |
 | OPEN_ACTIVITY | True or false (true represent unschedule activity and false represent schedule activity) |
@@ -60,7 +69,7 @@
 | RATES.CANCELLATION.CHARGE_TYPE | 1 or 2, 1 represents flat cancellation charge in a given currency and 2 represent flat cancellation in percentage. |
 | RATES.CANCELLATION.LEAD_HOUR | Refund Time slots (From 0 to given hour value) |
 | RATES.CANCELLATION.VALUE | Cancellation value depends on charge_type currency or percentage |
-| RATES.PRICES | List of pricing available for an activity (weekday and weekends price) |
+| RATES.PRICES | List of the pricing available for an activity (weekday and weekends price) |
 | RATES.WHEN | List of time and duration|
 | RATES.WHEN.DURATION | Duration of the activity |
 | RATES.WHEN.IS_AVALIABLE_TODAY | True or false (true represents activity is available for the current date and false represent activity is not available) |
@@ -114,6 +123,17 @@
         "reviews_count": $REVIEW_COUNT
     },
      "published_time": "$PUBLISHED_TIME",
+     "supplier_details": {
+        "image": $IMAGE,
+        "phone": "$PHONE",
+        "name": "$NAME",
+        "rating": "$RATING",
+        "description": "$DESCRIPTION",
+        "id": $ID,
+        "activity_provider_name": "$ACTIVITY_PROVIDER_NAME",
+        "is_verified": $IS_VERIFIED,
+        "email": "$EMAIL"
+    },
     "meeting_point": $MEETING_POINT,
     "pick_up_points": $PICKUP_POINTS,
     "open_activity": $OPEN_ACTIVITY,
